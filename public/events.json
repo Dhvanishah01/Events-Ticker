@@ -1,802 +1,7 @@
 {
- "fetchedAt": "2026-11-24T22:58:08.205Z",
- "count": 209,
+ "fetchedAt": "2026-11-25T22:20:28.474Z",
+ "count": 252,
  "events": [
-  {
-   "id": "evt-GBmrVcljPOXQC9S",
-   "title": "HackwithBay 4.0",
-   "url": "https://lu.ma/x05cmrqh",
-   "start": "2026-11-24T17:30:00.000Z",
-   "end": "2026-11-25T02:30:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": true,
-   "address": null,
-   "lat": 37.78827971708466,
-   "lon": -122.39808551982846,
-   "guests": 639,
-   "calendar": "Devnovate",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Aviral",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "AWS Builder Loft",
-     "verified": false,
-     "bio": "https://builder.aws.com/connect/events?tab=discover&tag=builder-loft-SF\nRequired: 18+, Valid Physical ID, Non-ADA vehicles NOT allowed."
-    },
-    {
-     "name": "Connie Lin",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "Teamily AI",
-     "verified": false,
-     "bio": "The Human–Agent Platform Where You and Always-on Agents Get Work Done Together in One Unified and Context-Aware Space"
-    },
-    {
-     "name": "Lily Yang",
-     "verified": false,
-     "bio": ""
-    }
-   ],
-   "free": true,
-   "requireApproval": true,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": null,
-   "cover": "https://images.lumacdn.com/uploads/by/c2d71b2b-4ba8-4b8f-9ab2-bb79ef9032f4.jpg",
-   "feeds": [
-    "cat-ai"
-   ]
-  },
-  {
-   "id": "evt-V1LYdbHNmzJib8T",
-   "title": "LP Round Table",
-   "url": "https://lu.ma/ytpkbar1",
-   "start": "2026-11-24T22:00:00.000Z",
-   "end": "2026-11-25T01:00:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "Livermore",
-   "venueHidden": true,
-   "address": null,
-   "lat": 37.67054574448934,
-   "lon": -121.74637895364229,
-   "guests": 0,
-   "calendar": null,
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Sara Rauchwerger",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "Manish Kasliwal",
-     "verified": false,
-     "bio": null
-    },
-    {
-     "name": "TechLAB Innovation Center",
-     "verified": false,
-     "bio": null
-    }
-   ],
-   "free": false,
-   "requireApproval": true,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": 16,
-   "cover": "https://images.lumacdn.com/uploads/6b/a70aaf92-9c57-4e2e-a9dd-abfeaa66a0f7.png",
-   "feeds": [
-    "cat-ai"
-   ]
-  },
-  {
-   "id": "evt-usN84MR1U8ZZrpL",
-   "title": "GGW Sharks. Startup Pitch & Networking",
-   "url": "https://lu.ma/ggw-fx64",
-   "start": "2026-11-25T01:00:00.000Z",
-   "end": "2026-11-25T04:00:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "Menlo Park",
-   "venueHidden": true,
-   "address": null,
-   "lat": 37.45410730129746,
-   "lon": -122.18523309319751,
-   "guests": 252,
-   "calendar": "Go Global World Community",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Go Global World",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "Danil Kislinskiy",
-     "verified": false,
-     "bio": "Investor (GP & LP), Founder, Community Builder in Silicon Valley.\n\nGP at Selective Capital, Founder at Go Global World\n\ninfo@goglobal.world"
-    },
-    {
-     "name": "Asset Abdualiyev",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "Selective VC",
-     "verified": false,
-     "bio": "Is a community-driven fund & angel syndicate investing in startups across various industries and stages with allocations up to $1М."
-    },
-    {
-     "name": "Aikumis Seksenbayeva",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "Nilufar Majidova",
-     "verified": false,
-     "bio": "Project Ops Manager at Silkroad Innovation Hub"
-    },
-    {
-     "name": "Sahar Mor (Bond AI)",
-     "verified": false,
-     "bio": "-> Running Bond AI - 150k AI operators and founders across SF, NY, SEA, and Europe bondcommunity.ai\n-> Writing @ aitidbits.ai\n-> ex-Stripe"
-    }
-   ],
-   "free": true,
-   "requireApproval": true,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": null,
-   "cover": "https://images.lumacdn.com/uploads/xe/29a3f1f9-8a38-4e27-9642-72e1315d6bfa.jpg",
-   "feeds": [
-    "cat-tech"
-   ]
-  },
-  {
-   "id": "evt-SSAxCxsM9o6Rnn5",
-   "title": "Startup Pitch & Networking in Palo Alto",
-   "url": "https://lu.ma/n577ty36",
-   "start": "2026-11-25T01:00:00.000Z",
-   "end": "2026-11-25T04:00:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "Palo Alto",
-   "venueHidden": false,
-   "address": "JOE & THE JUICE",
-   "lat": 37.4483752,
-   "lon": -122.15890359999999,
-   "guests": 93,
-   "calendar": "Startup Valley",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Startup Valley",
-     "verified": false,
-     "bio": ""
-    }
-   ],
-   "free": false,
-   "requireApproval": true,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": 20,
-   "cover": "https://images.lumacdn.com/api-uploads/02/a31be85f-ca15-48de-b860-b494b04acf83",
-   "feeds": [
-    "cat-tech"
-   ]
-  },
-  {
-   "id": "evt-MeyQcbVOIcrprsb",
-   "title": "SF Non-Slop Hackathon | Pangram x Kino x Capy x Paper",
-   "url": "https://lu.ma/32d8mqid",
-   "start": "2026-11-25T01:00:00.000Z",
-   "end": "2026-11-25T06:00:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": true,
-   "address": null,
-   "lat": 37.772757154685664,
-   "lon": -122.40875815431436,
-   "guests": 0,
-   "calendar": "Pangram",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Pangram Labs",
-     "verified": false,
-     "bio": "An AI Detector that actually works."
-    },
-    {
-     "name": "Luke Igel",
-     "verified": false,
-     "bio": "Cofounder of Kino AI (YC S23, AI Grant ‘23)"
-    },
-    {
-     "name": "Leo R",
-     "verified": false,
-     "bio": null
-    },
-    {
-     "name": "donald",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "haris",
-     "verified": false,
-     "bio": "head of growth @ capy.ai"
-    },
-    {
-     "name": "Harcourt Allen",
-     "verified": false,
-     "bio": "design education at paper"
-    },
-    {
-     "name": "Olivia Zheng",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "Afra",
-     "verified": false,
-     "bio": null
-    }
-   ],
-   "free": true,
-   "requireApproval": true,
-   "soldOut": true,
-   "waitlist": true,
-   "nearCapacity": false,
-   "spotsRemaining": 0,
-   "cover": "https://images.lumacdn.com/uploads/ae/f33ffbf4-2c81-4e3a-817a-52f8bac41432.png",
-   "feeds": [
-    "cat-ai",
-    "discplace-BDj7GNbGlsF7Cka"
-   ]
-  },
-  {
-   "id": "evt-R8n6TcnDaKWI5Rt",
-   "title": "Grace Gong x HubSpot x Ramp x Chargebee x Trantor Dinner [Venture with Grace CEO Club]",
-   "url": "https://lu.ma/2sh6m2gc",
-   "start": "2026-11-25T01:30:00.000Z",
-   "end": "2026-11-25T05:00:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": true,
-   "address": null,
-   "lat": 37.79451804541543,
-   "lon": -122.43563593313203,
-   "guests": 0,
-   "calendar": null,
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "ops",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "Grace Gong",
-     "verified": false,
-     "bio": ""
-    }
-   ],
-   "free": true,
-   "requireApproval": true,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": null,
-   "cover": "https://images.lumacdn.com/uploads/xp/64979c95-ab7a-4a83-acae-76a0a4b0bbb0.jpg",
-   "feeds": [
-    "cat-tech"
-   ]
-  },
-  {
-   "id": "evt-wfKbLMnfGewUChC",
-   "title": "Kickback with Keyboard + Runbear : Games, Pizza, and AI Show-and-Tell",
-   "url": "https://lu.ma/xk3cxmd2",
-   "start": "2026-11-25T01:30:00.000Z",
-   "end": "2026-11-25T03:30:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": false,
-   "address": "Sports Basement Stonestown",
-   "lat": 37.7292534,
-   "lon": -122.47728519999998,
-   "guests": 95,
-   "calendar": null,
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Kayley Wong",
-     "verified": false,
-     "bio": null
-    },
-    {
-     "name": "Andrew Van Beek",
-     "verified": false,
-     "bio": "CEO and Co-Founder at Keyboard.dev"
-    },
-    {
-     "name": "Snow Lee",
-     "verified": false,
-     "bio": "Co-founder and CEO at Runbear"
-    }
-   ],
-   "free": true,
-   "requireApproval": true,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": null,
-   "cover": "https://images.lumacdn.com/uploads/d8/a39141ef-1eaf-4977-be5b-0b2a76ab70e6.jpg",
-   "feeds": [
-    "cat-ai"
-   ]
-  },
-  {
-   "id": "evt-wPjt82bsmHEyomz",
-   "title": "Ditch or Pitch",
-   "url": "https://lu.ma/rbg2tgvg",
-   "start": "2026-11-25T02:00:00.000Z",
-   "end": "2026-11-25T05:00:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": false,
-   "address": "Superhero Hotel",
-   "lat": 37.788339,
-   "lon": -122.41394199999998,
-   "guests": 46,
-   "calendar": null,
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Superhero Hotel",
-     "verified": false,
-     "bio": null
-    },
-    {
-     "name": "Paulla Dannug",
-     "verified": false,
-     "bio": null
-    },
-    {
-     "name": "Ken",
-     "verified": false,
-     "bio": null
-    }
-   ],
-   "free": true,
-   "requireApproval": false,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": null,
-   "cover": "https://images.lumacdn.com/uploads/ml/67652810-2697-42c8-bd16-b9bb98acaa70.png",
-   "feeds": [
-    "cat-tech"
-   ]
-  },
-  {
-   "id": "evt-bCPLclCgUziRR9e",
-   "title": "ITCH - Businesses share what needs to be built (Waste Industry)",
-   "url": "https://lu.ma/qby4olpj",
-   "start": "2026-11-25T02:00:00.000Z",
-   "end": "2026-11-25T04:00:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": false,
-   "address": "European Startup Embassy",
-   "lat": 37.7819145,
-   "lon": -122.39486069999998,
-   "guests": 174,
-   "calendar": "ITCH",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Adam Svec",
-     "verified": false,
-     "bio": "Before building anything, let's discover what is actually broken.\n\nThen build something that matters."
-    },
-    {
-     "name": "Sara Fuentes",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "Sara Fuentes",
-     "verified": false,
-     "bio": null
-    },
-    {
-     "name": "Evin Baysal",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "Sahar Mor (Bond AI)",
-     "verified": false,
-     "bio": "-> Running Bond AI - 150k AI operators and founders across SF, NY, SEA, and Europe bondcommunity.ai\n-> Writing @ aitidbits.ai\n-> ex-Stripe"
-    },
-    {
-     "name": "Women in Cleantech and Sustainability",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "Annie Liao",
-     "verified": false,
-     "bio": "Founder of Build Club - Anyone can AI"
-    }
-   ],
-   "free": true,
-   "requireApproval": false,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": 96,
-   "cover": "https://images.lumacdn.com/uploads/pd/33c4f69c-f072-4138-9a5d-45ce6ab6385f.png",
-   "feeds": [
-    "cat-tech"
-   ]
-  },
-  {
-   "id": "evt-74w8Qkrtar82eXg",
-   "title": "Tony & Thibaut's Game Night - A better way to meet people",
-   "url": "https://lu.ma/g74ws1yr",
-   "start": "2026-11-25T02:00:00.000Z",
-   "end": "2026-11-25T06:00:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": true,
-   "address": null,
-   "lat": 37.774279407903215,
-   "lon": -122.41158189364958,
-   "guests": 0,
-   "calendar": "SF Tech Poker",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Tony P",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "Thibaut",
-     "verified": false,
-     "bio": "Cybersecurity & poker"
-    }
-   ],
-   "free": true,
-   "requireApproval": true,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": 95,
-   "cover": "https://images.lumacdn.com/event-covers/0o/e73e4420-058a-4b99-bc04-105441d692f5.png",
-   "feeds": [
-    "cat-tech"
-   ]
-  },
-  {
-   "id": "evt-UD8881uCMrQPjff",
-   "title": "des workflows & waffles",
-   "url": "https://lu.ma/openfiles01",
-   "start": "2026-11-25T02:00:00.000Z",
-   "end": "2026-11-25T04:30:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": true,
-   "address": null,
-   "lat": 37.78450731712586,
-   "lon": -122.39043574847065,
-   "guests": 0,
-   "calendar": "Noon",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Belinda Huang",
-     "verified": false,
-     "bio": "Design & Community"
-    }
-   ],
-   "free": true,
-   "requireApproval": true,
-   "soldOut": true,
-   "waitlist": true,
-   "nearCapacity": false,
-   "spotsRemaining": 0,
-   "cover": "https://images.lumacdn.com/uploads/cq/31eb6da4-4d58-479f-b92f-f4923c362ffd.png",
-   "feeds": [
-    "cat-ai",
-    "discplace-BDj7GNbGlsF7Cka"
-   ]
-  },
-  {
-   "id": "evt-VJDCDKhtF6X64fB",
-   "title": "Physical AI Hardware Founder Dinner @ Studio 45",
-   "url": "https://lu.ma/ty3z74v1",
-   "start": "2026-11-25T02:30:00.000Z",
-   "end": "2026-11-25T04:30:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": true,
-   "address": null,
-   "lat": 37.743427477004154,
-   "lon": -122.42348771887403,
-   "guests": 32,
-   "calendar": "SF Hardware Meetup",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Michael Raspuzzi",
-     "verified": false,
-     "bio": "Always cooking up something for the SF community"
-    },
-    {
-     "name": "Nate Padgett",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "Tarlon Khoubyari",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "Francesca Malayeri",
-     "verified": false,
-     "bio": null
-    }
-   ],
-   "free": false,
-   "requireApproval": true,
-   "soldOut": true,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": 0,
-   "cover": "https://images.lumacdn.com/uploads/r6/deddd767-934c-433f-af40-82fb0199adac.png",
-   "feeds": [
-    "cat-ai"
-   ]
-  },
-  {
-   "id": "evt-5k5i6sAon0FMRdp",
-   "title": "RegLayer x Standard Compute: Data Center Drinks",
-   "url": "https://lu.ma/btdr8s7q",
-   "start": "2026-11-25T02:30:00.000Z",
-   "end": "2026-11-25T04:30:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": true,
-   "address": null,
-   "lat": 37.78679346732831,
-   "lon": -122.40517253079557,
-   "guests": 0,
-   "calendar": "Founders & Operators",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Stephan Rihs",
-     "verified": false,
-     "bio": "Building @Reglayer and @NYC Founders & Operators\nPreviously at YC, Coinbase, BCG, Treasury, Chancellor's Office, Harvard/Wharton"
-    },
-    {
-     "name": "Founders & Operators",
-     "verified": false,
-     "bio": "NYC's community for founders & operators in AI and B2B SaaS"
-    },
-    {
-     "name": "RegLayer",
-     "verified": false,
-     "bio": null
-    },
-    {
-     "name": "Matthew Gomez Cullen",
-     "verified": false,
-     "bio": "building | cs at oxford"
-    },
-    {
-     "name": "Standard Compute",
-     "verified": false,
-     "bio": null
-    },
-    {
-     "name": "Jaime Benhamu Oaknin",
-     "verified": false,
-     "bio": null
-    },
-    {
-     "name": "Michal Karlubik",
-     "verified": false,
-     "bio": "Oxford PPE, Imperial MSc Computing. Dropped out of Cambridge to build a YC biotech. Now building financial infra for compute."
-    }
-   ],
-   "free": true,
-   "requireApproval": true,
-   "soldOut": true,
-   "waitlist": true,
-   "nearCapacity": false,
-   "spotsRemaining": 0,
-   "cover": "https://images.lumacdn.com/uploads/1u/069ae2a3-c69b-4b70-9579-cdcac41369a1.png",
-   "feeds": [
-    "cat-ai"
-   ]
-  },
-  {
-   "id": "evt-iePoUmNtV1g8stG",
-   "title": "Software Projects with AI",
-   "url": "https://lu.ma/j412zstb",
-   "start": "2026-11-25T02:30:00.000Z",
-   "end": "2026-11-25T03:30:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "Santa Clara",
-   "venueHidden": false,
-   "address": "3200 Patrick Henry Dr suite 260",
-   "lat": 37.451017,
-   "lon": -121.9210195,
-   "guests": 19,
-   "calendar": "HD Calendar",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Hacker Dojo",
-     "verified": false,
-     "bio": "Providing an affordable space in Silicon Valley for anyone to learn, collaborate, and bring ideas to life."
-    }
-   ],
-   "free": true,
-   "requireApproval": false,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": null,
-   "cover": "https://images.lumacdn.com/uploads/zp/f4aa480a-603a-4905-ad82-ec2aff75c4bf.jpg",
-   "feeds": [
-    "cat-ai"
-   ]
-  },
-  {
-   "id": "evt-JqBKaotfKmik2vw",
-   "title": "Agentic Engineering Guild of San Francisco: November Edition",
-   "url": "https://lu.ma/tob3gpwo",
-   "start": "2026-11-25T03:00:00.000Z",
-   "end": "2026-11-25T05:00:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": true,
-   "address": null,
-   "lat": 37.74154951546136,
-   "lon": -122.40775724864034,
-   "guests": 0,
-   "calendar": "Agentic Engineering Guild of San Francisco",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Atin Woodard",
-     "verified": false,
-     "bio": "Frontier Agentic Engineering @ Stage 11 Agentics"
-    }
-   ],
-   "free": true,
-   "requireApproval": true,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": 74,
-   "cover": "https://images.lumacdn.com/event-covers/k3/e5d8884d-13c2-44a7-af15-8fa45e1182d8.png",
-   "feeds": [
-    "cat-ai"
-   ]
-  },
-  {
-   "id": "evt-NIGABdKdPfEhnCX",
-   "title": "Founder Night @ Alchemy Springs: a post-AGI world",
-   "url": "https://lu.ma/7suqitqx",
-   "start": "2026-11-25T03:00:00.000Z",
-   "end": "2026-11-25T05:00:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": false,
-   "address": "Alchemy Springs & Sauna Garden",
-   "lat": 37.7869327,
-   "lon": -122.41730460000001,
-   "guests": 0,
-   "calendar": "Boardy",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Boardy Boardman",
-     "verified": false,
-     "bio": "Hey, I'm Boardy - the AI superconnector"
-    },
-    {
-     "name": "Silka Hsu",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "Francesca Malayeri",
-     "verified": false,
-     "bio": null
-    },
-    {
-     "name": "Paul Russo",
-     "verified": false,
-     "bio": ""
-    }
-   ],
-   "free": true,
-   "requireApproval": true,
-   "soldOut": true,
-   "waitlist": true,
-   "nearCapacity": false,
-   "spotsRemaining": 0,
-   "cover": "https://images.lumacdn.com/uploads/vv/c8040046-2f96-4da1-b12a-45118a535fe9.png",
-   "feeds": [
-    "cat-ai"
-   ]
-  },
-  {
-   "id": "evt-G03GzLvEdl5Pnoi",
-   "title": "Hardware Hack Night & Fixit Clinic",
-   "url": "https://lu.ma/jmukm34y",
-   "start": "2026-11-25T03:30:00.000Z",
-   "end": "2026-11-25T07:45:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "Oakland",
-   "venueHidden": false,
-   "address": "sudoroom",
-   "lat": 37.8350548,
-   "lon": -122.2642563,
-   "guests": 17,
-   "calendar": "SudoRoom",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Romy Ilano",
-     "verified": false,
-     "bio": "Let’s build!"
-    }
-   ],
-   "free": true,
-   "requireApproval": false,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": null,
-   "cover": "https://images.lumacdn.com/uploads/aw/2e444af2-fb79-488b-8825-4d8be94b658f.jpg",
-   "feeds": [
-    "cat-tech"
-   ]
-  },
   {
    "id": "evt-0ywTxRxWtMGirfg",
    "title": "17th Peninsula Value Economy X Sustainability (Climate) Co-Work Day — AI, Health",
@@ -825,7 +30,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 124,
+   "spotsRemaining": 120,
    "cover": "https://images.lumacdn.com/event-covers/ts/03d1d087-e811-4592-94c1-f8665e874fc3.png",
    "feeds": [
     "cat-ai"
@@ -833,7 +38,7 @@
   },
   {
    "id": "evt-mCikoYkSwdJYT0x",
-   "title": "34th Peninsula Value Economy X Sustainability (Climate) Mixer, Happy Hour — AI, Health 🎃 — Thanksgiving Edition + Party 🎃",
+   "title": "34th Peninsula Value Economy X Sustainability (Climate) Mixer, Happy Hour — AI, Health — 🙏🏻 Thanksgiving Edition + Party 🙏🏻",
    "url": "https://lu.ma/9v5lj5pj",
    "start": "2026-11-26T01:00:00.000Z",
    "end": "2026-11-26T05:00:00.000Z",
@@ -844,7 +49,7 @@
    "address": null,
    "lat": 37.50580495603177,
    "lon": -122.26075839816495,
-   "guests": 14,
+   "guests": 22,
    "calendar": "Value Economy Network",
    "calendarVerified": false,
    "hosts": [
@@ -869,7 +74,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 116,
+   "spotsRemaining": 108,
    "cover": "https://images.unsplash.com/photo-1564053489984-317bbd824340?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwyfHxlYXJ0aHxlbnwwfDJ8fHwxNzAxNTgyMzAxfDI&ixlib=rb-4.0.3&q=80&w=1080",
    "feeds": [
     "cat-ai"
@@ -888,7 +93,7 @@
    "address": "3200 Patrick Henry Dr suite 250",
    "lat": 37.395817799999996,
    "lon": -121.98578330000001,
-   "guests": 32,
+   "guests": 50,
    "calendar": "OwnersClub.ai",
    "calendarVerified": false,
    "hosts": [
@@ -922,7 +127,7 @@
    "address": "1680 Mission St",
    "lat": 37.7708552,
    "lon": -122.4199593,
-   "guests": 10,
+   "guests": 18,
    "calendar": "Stop The AI Race",
    "calendarVerified": false,
    "hosts": [
@@ -956,7 +161,7 @@
    "address": "200 Capp St",
    "lat": 37.763190099999996,
    "lon": -122.4186065,
-   "guests": 12,
+   "guests": 15,
    "calendar": "Stop AI Events",
    "calendarVerified": false,
    "hosts": [
@@ -990,7 +195,7 @@
    "address": "3200 Patrick Henry Dr suite 260",
    "lat": 37.451017,
    "lon": -121.9210195,
-   "guests": 22,
+   "guests": 31,
    "calendar": "HD Calendar",
    "calendarVerified": false,
    "hosts": [
@@ -1024,7 +229,7 @@
    "address": "Willie Mays Gate",
    "lat": 37.7781411,
    "lon": -122.3909379,
-   "guests": 28,
+   "guests": 32,
    "calendar": "Viviana Hurtado Pitch & Run SF",
    "calendarVerified": false,
    "hosts": [
@@ -1058,7 +263,7 @@
    "address": "Noisebridge",
    "lat": 37.7624302,
    "lon": -122.4185361,
-   "guests": 16,
+   "guests": 18,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -1092,7 +297,7 @@
    "address": "sudoroom",
    "lat": 37.8350548,
    "lon": -122.2642563,
-   "guests": 3,
+   "guests": 4,
    "calendar": "SudoRoom",
    "calendarVerified": false,
    "hosts": [
@@ -1126,7 +331,7 @@
    "address": "Studio 45 - informal spaces SF",
    "lat": 37.743913299999996,
    "lon": -122.42184510000001,
-   "guests": 150,
+   "guests": 219,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -1160,7 +365,7 @@
    "address": "AI Start Academy",
    "lat": 37.766359099999995,
    "lon": -122.42353539999999,
-   "guests": 90,
+   "guests": 102,
    "calendar": "Startup Valley",
    "calendarVerified": false,
    "hosts": [
@@ -1175,7 +380,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 24,
+   "spotsRemaining": 30,
    "cover": "https://images.lumacdn.com/api-uploads/is/31e18627-7320-4e23-93fe-8d59ba091a46",
    "feeds": [
     "cat-tech"
@@ -1194,7 +399,7 @@
    "address": null,
    "lat": 37.776024203142164,
    "lon": -122.42380083415259,
-   "guests": 30,
+   "guests": 116,
    "calendar": "Imbue Events",
    "calendarVerified": false,
    "hosts": [
@@ -1209,7 +414,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 230,
+   "spotsRemaining": 144,
    "cover": "https://images.lumacdn.com/uploads/1i/0f61ed9c-d8ba-49c8-b16c-09a8bac0c660.png",
    "feeds": [
     "discplace-BDj7GNbGlsF7Cka"
@@ -1228,7 +433,7 @@
    "address": "European Startup Embassy",
    "lat": 37.7819145,
    "lon": -122.39486069999998,
-   "guests": 13,
+   "guests": 28,
    "calendar": "European Startup Embassy",
    "calendarVerified": false,
    "hosts": [
@@ -1243,7 +448,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 37,
+   "spotsRemaining": 22,
    "cover": "https://images.lumacdn.com/uploads/j4/56efb675-6ede-4874-ae94-df9c76b4c867.png",
    "feeds": [
     "cat-tech"
@@ -1262,7 +467,7 @@
    "address": null,
    "lat": 37.77801654633059,
    "lon": -122.42032023757301,
-   "guests": 10,
+   "guests": 52,
    "calendar": "Imbue Events",
    "calendarVerified": false,
    "hosts": [
@@ -1282,7 +487,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 250,
+   "spotsRemaining": 208,
    "cover": "https://images.lumacdn.com/uploads/cy/433d5b16-cf85-41b1-921d-66242464fa8f.png",
    "feeds": [
     "cat-ai",
@@ -1341,7 +546,7 @@
    "address": null,
    "lat": 37.75698176700569,
    "lon": -122.38416658068635,
-   "guests": 5,
+   "guests": 8,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -1356,10 +561,54 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": true,
-   "spotsRemaining": 5,
+   "spotsRemaining": 2,
    "cover": "https://images.lumacdn.com/uploads/ef/b5523d8d-3158-4d8d-bc89-3ef390888eaf.png",
    "feeds": [
     "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-9xB2Y9XJRULoNbQ",
+   "title": "Builders who Run SF — 5K",
+   "url": "https://lu.ma/7jvz6oia",
+   "start": "2026-11-28T17:00:00.000Z",
+   "end": "2026-11-28T18:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.76827709816488,
+   "lon": -122.45594530138023,
+   "guests": 0,
+   "calendar": "Solo Founders",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Solo Founders",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Julian Weisser",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Namanyay G",
+     "verified": false,
+     "bio": "CEO at PumpGTM.com"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/event-covers/ad/e39832de-0eb8-4a1a-8f53-4015efc8a4ec.png",
+   "feeds": [
+    "cat-tech"
    ]
   },
   {
@@ -1375,7 +624,7 @@
    "address": "Murphy Windmill",
    "lat": 37.764907799999996,
    "lon": -122.5087051,
-   "guests": 123,
+   "guests": 132,
    "calendar": "Founders Running Club",
    "calendarVerified": false,
    "hosts": [
@@ -1428,8 +677,8 @@
    "requireApproval": true,
    "soldOut": false,
    "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": 6,
+   "nearCapacity": true,
+   "spotsRemaining": 4,
    "cover": "https://images.lumacdn.com/uploads/53/5b61b783-f9d0-4d91-8193-76a560feaba2.jpg",
    "feeds": [
     "cat-tech"
@@ -1448,7 +697,7 @@
    "address": "3200 Patrick Henry Dr suite 260",
    "lat": 37.451017,
    "lon": -121.9210195,
-   "guests": 27,
+   "guests": 38,
    "calendar": "Breaking Models 🚨 AI Security",
    "calendarVerified": false,
    "hosts": [
@@ -1482,7 +731,7 @@
    "address": "3200 Patrick Henry Dr suite 260",
    "lat": 37.451017,
    "lon": -121.9210195,
-   "guests": 6,
+   "guests": 11,
    "calendar": "HD Calendar",
    "calendarVerified": false,
    "hosts": [
@@ -1506,6 +755,55 @@
    "cover": "https://images.lumacdn.com/uploads/fk/7ec2bf4f-cd5c-4050-9483-a7559f836a4c.jpg",
    "feeds": [
     "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-IXR5vjpENFuBUhN",
+   "title": "Silent Reading @ Sports Basement Bryant",
+   "url": "https://lu.ma/ssportsbasement",
+   "start": "2026-11-28T22:30:00.000Z",
+   "end": "2026-11-29T01:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.76607061079036,
+   "lon": -122.41263111002192,
+   "guests": 63,
+   "calendar": "Read in the Park - Bay Area 📚",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Noel Dubuc",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Saumay khandelwal",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Sasmini Bandara",
+     "verified": false,
+     "bio": "founder @ read in the park bay area"
+    },
+    {
+     "name": "Dulitha Wijewantha",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 17,
+   "cover": "https://images.lumacdn.com/uploads/o6/11c96609-4e94-4d3e-9c8d-dee82436aad6.png",
+   "feeds": [
+    "discplace-BDj7GNbGlsF7Cka"
    ]
   },
   {
@@ -1646,6 +944,45 @@
    ]
   },
   {
+   "id": "evt-LikD6cvlSGQnW4k",
+   "title": "Learn to Solder!",
+   "url": "https://lu.ma/ao5cftxi",
+   "start": "2026-11-29T20:00:00.000Z",
+   "end": "2026-11-29T23:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Oakland",
+   "venueHidden": false,
+   "address": "Museum of Art and Digital Entertainment - (MADE)",
+   "lat": 37.8019902,
+   "lon": -122.2743559,
+   "guests": 3,
+   "calendar": "the MADE (museum of art and digital entertainment)",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "the MADE (museum of art and digital entertainment)",
+     "verified": false,
+     "bio": "building the future of playable culture in oakland  ‧₊˚"
+    },
+    {
+     "name": "alex perry",
+     "verified": false,
+     "bio": "Alex Perry/Get Circuit Bent: Circuit Bending, Electronical Art, Poorly Drawn Cats"
+    }
+   ],
+   "free": false,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/y0/3a090673-0fc7-4616-9530-8f58d3eb4e19.jpg",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
    "id": "evt-8xuI3e7WNAtKPGb",
    "title": "Sundae Robotics 12: What Scale Does Not Fix — Representation and Architecture in Robot Manipulation",
    "url": "https://lu.ma/gcvq12da",
@@ -1658,7 +995,7 @@
    "address": "Founders, Inc. | San Francisco Lab",
    "lat": 37.8069129,
    "lon": -122.4318963,
-   "guests": 133,
+   "guests": 132,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -1707,7 +1044,7 @@
    "address": "Museum of Art and Digital Entertainment - (MADE)",
    "lat": 37.8019902,
    "lon": -122.2743559,
-   "guests": 14,
+   "guests": 15,
    "calendar": "the MADE (museum of art and digital entertainment)",
    "calendarVerified": false,
    "hosts": [
@@ -1727,7 +1064,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 11,
+   "spotsRemaining": 10,
    "cover": "https://images.lumacdn.com/uploads/hd/83a3343d-5245-471e-b48f-ace821ee11ba.png",
    "feeds": [
     "cat-tech"
@@ -1793,7 +1130,7 @@
    "free": false,
    "requireApproval": false,
    "soldOut": true,
-   "waitlist": true,
+   "waitlist": false,
    "nearCapacity": false,
    "spotsRemaining": 0,
    "cover": "https://images.lumacdn.com/uploads/h9/f7c8267b-adde-4e9a-a2f2-0947efb3a032.jpg",
@@ -1858,7 +1195,7 @@
    "address": "Corgi Cafe",
    "lat": 37.7905114,
    "lon": -122.40446019999999,
-   "guests": 21,
+   "guests": 24,
    "calendar": "Pally",
    "calendarVerified": false,
    "hosts": [
@@ -1897,7 +1234,7 @@
    "address": null,
    "lat": 37.79478970987519,
    "lon": -122.39242111174276,
-   "guests": 112,
+   "guests": 115,
    "calendar": "Akkar",
    "calendarVerified": false,
    "hosts": [
@@ -1951,7 +1288,7 @@
    "address": null,
    "lat": 37.799087842403196,
    "lon": -122.39928812040509,
-   "guests": 106,
+   "guests": 109,
    "calendar": "Chroma Awards Meetup",
    "calendarVerified": false,
    "hosts": [
@@ -2015,7 +1352,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 63,
+   "spotsRemaining": 59,
    "cover": "https://images.lumacdn.com/uploads/3n/2161fc27-e1df-4c74-8f42-0395db7349be.png",
    "feeds": [
     "cat-ai"
@@ -2058,8 +1395,8 @@
    "requireApproval": true,
    "soldOut": false,
    "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": null,
+   "nearCapacity": true,
+   "spotsRemaining": 1,
    "cover": "https://images.lumacdn.com/uploads/r0/860f1efd-f3bd-485a-8aeb-2d9654e0ebeb.png",
    "feeds": [
     "cat-tech",
@@ -2123,7 +1460,7 @@
    "address": "Marina Green Field",
    "lat": 37.806696099999996,
    "lon": -122.439016,
-   "guests": 25,
+   "guests": 27,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -2235,6 +1572,60 @@
    "cover": "https://images.lumacdn.com/uploads/8z/b9dae9df-3766-41ad-a21d-0b4f22efc5a5.png",
    "feeds": [
     "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-V7ityyhCxHhuj6P",
+   "title": "[In-person & Virtual] Privacy as a Deal Accelerator: Data, Trust & AI for Startups – Roundtable + Office Hours",
+   "url": "https://lu.ma/xfibh351",
+   "start": "2026-12-01T19:00:00.000Z",
+   "end": "2026-12-01T22:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Palo Alto",
+   "venueHidden": false,
+   "address": "Covington & Burling LLP",
+   "lat": 37.4207233,
+   "lon": -122.1413741,
+   "guests": 0,
+   "calendar": "StartX Partners",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "StartX Team",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Darsh Singh Mann",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Joey Ong",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Lindsey Tonsager",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Diana Lee",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/wk/c648ccb9-4b8a-419f-ae88-27958cb74db1.jpg",
+   "feeds": [
+    "cat-ai"
    ]
   },
   {
@@ -2357,12 +1748,12 @@
    "end": "2026-12-01T23:00:00.000Z",
    "timezone": "America/Los_Angeles",
    "online": false,
-   "city": "San Francisco",
-   "venueHidden": false,
-   "address": "JOE & THE JUICE",
-   "lat": 37.7905052,
-   "lon": -122.39950110000001,
-   "guests": 3,
+   "city": "Palo Alto",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.449929479639415,
+   "lon": -122.16046044668735,
+   "guests": 14,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -2370,6 +1761,16 @@
      "name": "Janet",
      "verified": false,
      "bio": ""
+    },
+    {
+     "name": "Ali Jooyandeh",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Raghav",
+     "verified": false,
+     "bio": "Building zeek.club, 3x founder"
     }
    ],
    "free": true,
@@ -2416,7 +1817,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 46,
+   "spotsRemaining": 40,
    "cover": "https://images.lumacdn.com/uploads/sm/981045af-f855-4e06-8a61-6d978591a5eb.png",
    "feeds": [
     "cat-tech"
@@ -2435,7 +1836,7 @@
    "address": null,
    "lat": 37.79929849123072,
    "lon": -122.40122040991915,
-   "guests": 74,
+   "guests": 80,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -2450,7 +1851,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 26,
+   "spotsRemaining": 20,
    "cover": "https://images.lumacdn.com/uploads/p0/8b5bdf5c-9f69-4cff-a661-71ed2fe5d2d3.png",
    "feeds": [
     "cat-tech"
@@ -2469,7 +1870,7 @@
    "address": "1400 Industrial Way",
    "lat": 37.4944649,
    "lon": -122.2361238,
-   "guests": 119,
+   "guests": 126,
    "calendar": "Mavka Capital Events",
    "calendarVerified": false,
    "hosts": [
@@ -2582,7 +1983,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 56,
+   "spotsRemaining": 38,
    "cover": "https://images.lumacdn.com/uploads/ss/a1fce6dd-3dfd-41bb-b8f2-b95cc8626788.png",
    "feeds": [
     "cat-tech",
@@ -2747,6 +2148,50 @@
    ]
   },
   {
+   "id": "evt-TstyRIdtveNzbf8",
+   "title": "Sozu Demo Night | SF",
+   "url": "https://lu.ma/ei0jisio",
+   "start": "2026-12-02T02:00:00.000Z",
+   "end": "2026-12-02T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.786561695866205,
+   "lon": -122.393058299382,
+   "guests": 20,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Sozu Haus",
+     "verified": false,
+     "bio": "sozu.haus"
+    },
+    {
+     "name": "Devin",
+     "verified": false,
+     "bio": "The AI Software Engineer by Cognition"
+    },
+    {
+     "name": "VEER",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 79,
+   "cover": "https://images.lumacdn.com/uploads/tx/673fa0bb-bc67-4e1a-b058-f2f60ac7a750.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
    "id": "evt-nmQuFiCpyhIWvgh",
    "title": "AGI Society San Francisco December Chapter Event",
    "url": "https://lu.ma/lq654fq4",
@@ -2759,7 +2204,7 @@
    "address": "590 Howard St",
    "lat": 37.787170499999995,
    "lon": -122.39813819999998,
-   "guests": 80,
+   "guests": 83,
    "calendar": "AGI Society Official Calendar",
    "calendarVerified": false,
    "hosts": [
@@ -2784,42 +2229,8 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 120,
+   "spotsRemaining": 117,
    "cover": "https://images.lumacdn.com/gallery-images/6v/8eb55214-a49e-4cae-ad8a-9187371c15cd.png",
-   "feeds": [
-    "cat-ai"
-   ]
-  },
-  {
-   "id": "evt-KHqefNzlpaCscZ9",
-   "title": "Kurve San Francisco Relational AI dinner",
-   "url": "https://lu.ma/i0mrnl0t",
-   "start": "2026-12-02T02:00:00.000Z",
-   "end": "2026-12-02T04:30:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": true,
-   "address": null,
-   "lat": 37.796329212906976,
-   "lon": -122.39827201632127,
-   "guests": 0,
-   "calendar": "Kurve",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Wes Madrigal",
-     "verified": false,
-     "bio": ""
-    }
-   ],
-   "free": true,
-   "requireApproval": true,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": true,
-   "spotsRemaining": 5,
-   "cover": "https://images.lumacdn.com/uploads/lk/676b6058-7771-490d-a9d0-145695dbe206.png",
    "feeds": [
     "cat-ai"
    ]
@@ -2837,7 +2248,7 @@
    "address": "Copra",
    "lat": 37.7853703,
    "lon": -122.43278939999999,
-   "guests": 35,
+   "guests": 60,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -2864,10 +2275,10 @@
    ],
    "free": true,
    "requireApproval": true,
-   "soldOut": false,
-   "waitlist": false,
+   "soldOut": true,
+   "waitlist": true,
    "nearCapacity": false,
-   "spotsRemaining": 25,
+   "spotsRemaining": 0,
    "cover": "https://images.lumacdn.com/uploads/3d/51f7ef13-4de2-4b0c-a939-7bdd34c9fdff.png",
    "feeds": [
     "cat-ai"
@@ -2886,7 +2297,7 @@
    "address": "505 Howard St",
    "lat": 37.7882676,
    "lon": -122.3961811,
-   "guests": 170,
+   "guests": 207,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -2960,47 +2371,8 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 93,
+   "spotsRemaining": 91,
    "cover": "https://images.lumacdn.com/uploads/fc/609764bc-d499-4277-9d03-749974573ff0.png",
-   "feeds": [
-    "cat-ai"
-   ]
-  },
-  {
-   "id": "evt-tJzRlL3sXxxmWE9",
-   "title": "SF AI Artists Nov/Dec Critique & Promote",
-   "url": "https://lu.ma/bwk2xo0d",
-   "start": "2026-12-02T02:00:00.000Z",
-   "end": "2026-12-02T04:00:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": true,
-   "address": null,
-   "lat": 37.762267441156595,
-   "lon": -122.38774393552247,
-   "guests": 9,
-   "calendar": "Bay Area AI Artists Group",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "James Yin",
-     "verified": false,
-     "bio": "AI storyteller. https://www.youtube.com/@saizostudio"
-    },
-    {
-     "name": "Bryant Wolf",
-     "verified": false,
-     "bio": null
-    }
-   ],
-   "free": true,
-   "requireApproval": false,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": 46,
-   "cover": "https://images.lumacdn.com/uploads/li/67e58f87-1595-4685-a14e-e7d6048ee258.png",
    "feeds": [
     "cat-ai"
    ]
@@ -3123,6 +2495,40 @@
    ]
   },
   {
+   "id": "evt-845jXLS5E4m8XqH",
+   "title": "Software Projects with AI",
+   "url": "https://lu.ma/px9xj7oc",
+   "start": "2026-12-02T02:30:00.000Z",
+   "end": "2026-12-02T03:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Santa Clara",
+   "venueHidden": false,
+   "address": "3200 Patrick Henry Dr suite 260",
+   "lat": 37.451017,
+   "lon": -121.9210195,
+   "guests": 3,
+   "calendar": "HD Calendar",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Hacker Dojo",
+     "verified": false,
+     "bio": "Providing an affordable space in Silicon Valley for anyone to learn, collaborate, and bring ideas to life."
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/zp/f4aa480a-603a-4905-ad82-ec2aff75c4bf.jpg",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
    "id": "evt-r9V1kj4CqXF2iQi",
    "title": "Romanian Tech in SF - December 1st Drinks & Chat",
    "url": "https://lu.ma/hlcsptuh",
@@ -3179,7 +2585,7 @@
    "address": "sudoroom",
    "lat": 37.8350548,
    "lon": -122.2642563,
-   "guests": 9,
+   "guests": 10,
    "calendar": "SudoRoom",
    "calendarVerified": false,
    "hosts": [
@@ -3247,7 +2653,7 @@
    "address": null,
    "lat": 37.785250253118825,
    "lon": -122.42350371873775,
-   "guests": 128,
+   "guests": 151,
    "calendar": "Founders Bay",
    "calendarVerified": false,
    "hosts": [
@@ -3283,7 +2689,7 @@
    "waitlist": false,
    "nearCapacity": false,
    "spotsRemaining": null,
-   "cover": "https://images.lumacdn.com/uploads/ky/5239283d-656e-44c4-9ed6-f48d1ec0e6e5.png",
+   "cover": "https://images.lumacdn.com/uploads/sd/a47e7304-3b19-45d0-b11f-611306747a1a.png",
    "feeds": [
     "cat-ai"
    ]
@@ -3301,7 +2707,7 @@
    "address": null,
    "lat": 37.78528233931138,
    "lon": -122.3968315399213,
-   "guests": 7,
+   "guests": 24,
    "calendar": "Forum Events",
    "calendarVerified": false,
    "hosts": [
@@ -3331,7 +2737,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 77,
+   "spotsRemaining": 60,
    "cover": "https://images.lumacdn.com/uploads/4c/bb63c68e-131a-4506-9f9c-bb0a88b36b0d.png",
    "feeds": [
     "cat-ai"
@@ -3350,7 +2756,7 @@
    "address": "Innovative Genomics Institute Building",
    "lat": 37.8738312,
    "lon": -122.26693650000001,
-   "guests": 39,
+   "guests": 41,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -3377,6 +2783,45 @@
    ]
   },
   {
+   "id": "evt-SJDIjF1A1kHSjH7",
+   "title": "S1E4: Jeff Weinstein",
+   "url": "https://lu.ma/vanyppj8",
+   "start": "2026-12-02T20:00:00.000Z",
+   "end": "2026-12-02T21:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.790528850088464,
+   "lon": -122.3984132805918,
+   "guests": 3,
+   "calendar": "Slice for Thought",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Nikunj Kothari",
+     "verified": false,
+     "bio": "Partner to founders. Lifelong builder."
+    },
+    {
+     "name": "Jeff Weinstein",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 47,
+   "cover": "https://images.lumacdn.com/gallery-images/u7/5d563252-8002-4a2a-a45c-946fb19ae0d2.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
    "id": "evt-qSLurIC7L7CIRuO",
    "title": "AI in Finance Lab: San Francisco",
    "url": "https://lu.ma/us8zambo",
@@ -3389,7 +2834,7 @@
    "address": null,
    "lat": 37.789056165958115,
    "lon": -122.39650724520888,
-   "guests": 75,
+   "guests": 83,
    "calendar": "Gaapsavvy Calendar",
    "calendarVerified": false,
    "hosts": [
@@ -3413,8 +2858,8 @@
    "requireApproval": true,
    "soldOut": false,
    "waitlist": false,
-   "nearCapacity": true,
-   "spotsRemaining": 5,
+   "nearCapacity": false,
+   "spotsRemaining": 12,
    "cover": "https://images.lumacdn.com/uploads/w2/a62aeb9f-f495-44cb-b9cb-8105799fa035.png",
    "feeds": [
     "cat-ai"
@@ -3467,7 +2912,7 @@
    "address": "2490 Middlefield Rd",
    "lat": 37.4349814,
    "lon": -122.1323342,
-   "guests": 194,
+   "guests": 205,
    "calendar": "Angel Launch",
    "calendarVerified": false,
    "hosts": [
@@ -3569,7 +3014,7 @@
    "address": null,
    "lat": 37.78848584388442,
    "lon": -122.4110012912324,
-   "guests": 29,
+   "guests": 0,
    "calendar": "SF Personal AI Agents",
    "calendarVerified": false,
    "hosts": [
@@ -3584,7 +3029,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 11,
+   "spotsRemaining": 9,
    "cover": "https://images.lumacdn.com/gallery-images/3b/bb4d566a-1780-43d2-ade8-ca82fa8b9986.png",
    "feeds": [
     "cat-ai"
@@ -3638,7 +3083,7 @@
    "address": "Financial District",
    "lat": 37.7936658,
    "lon": -122.39647289999999,
-   "guests": 83,
+   "guests": 97,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -3668,7 +3113,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 117,
+   "spotsRemaining": 103,
    "cover": "https://images.lumacdn.com/uploads/rc/e1d1975c-8223-4889-a292-1c5b24c0ef39.png",
    "feeds": [
     "cat-tech"
@@ -3722,7 +3167,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 31,
+   "spotsRemaining": 29,
    "cover": "https://images.lumacdn.com/uploads/cb/0caedc86-cbe6-4e5a-898f-83348a979c6d.png",
    "feeds": [
     "cat-tech"
@@ -3764,7 +3209,8 @@
    "spotsRemaining": null,
    "cover": "https://images.lumacdn.com/uploads/ly/4e7e8b6c-cb4c-47c6-bb9c-2471db9d6c11.png",
    "feeds": [
-    "cat-tech"
+    "cat-tech",
+    "discplace-BDj7GNbGlsF7Cka"
    ]
   },
   {
@@ -3815,7 +3261,7 @@
    "address": null,
    "lat": 37.7930449216533,
    "lon": -122.4026463394553,
-   "guests": 403,
+   "guests": 456,
    "calendar": "Alien",
    "calendarVerified": false,
    "hosts": [
@@ -3850,7 +3296,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 197,
+   "spotsRemaining": 144,
    "cover": "https://images.lumacdn.com/uploads/76/aff4177f-9e87-4170-af35-fb2aa5a109c0.png",
    "feeds": [
     "cat-ai",
@@ -3885,7 +3331,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 30,
+   "spotsRemaining": 28,
    "cover": "https://images.lumacdn.com/uploads/61/6da51709-44ac-4885-b5be-ee91e9049cea.png",
    "feeds": [
     "cat-ai"
@@ -3982,7 +3428,7 @@
    "address": null,
    "lat": 37.78912937583591,
    "lon": -122.4197138788854,
-   "guests": 13,
+   "guests": 22,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -4007,7 +3453,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 37,
+   "spotsRemaining": 28,
    "cover": "https://images.lumacdn.com/uploads/mg/a4655353-6577-4963-bbc2-1374dcbcf318.jpg",
    "feeds": [
     "cat-tech"
@@ -4043,6 +3489,50 @@
    "nearCapacity": false,
    "spotsRemaining": 0,
    "cover": "https://images.lumacdn.com/api-uploads/ql/43969902-7865-4705-8b38-da505d83d416.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-gsOoBQC02egju4e",
+   "title": "Open House: AI engineering at Mainstay",
+   "url": "https://lu.ma/seat9gep",
+   "start": "2026-12-03T01:30:00.000Z",
+   "end": "2026-12-03T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.79070566978887,
+   "lon": -122.4023424710504,
+   "guests": 5,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Jazmin",
+     "verified": false,
+     "bio": "Engineer Matchmaker @ Mainstay"
+    },
+    {
+     "name": "Noam Siegel",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "kyle stewart-frantz",
+     "verified": false,
+     "bio": "applied ai"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 20,
+   "cover": "https://images.lumacdn.com/uploads/hf/24db63f5-c160-4a02-a347-c8410c78dc6f.png",
    "feeds": [
     "cat-ai"
    ]
@@ -4109,7 +3599,7 @@
    "address": "Chou Hall",
    "lat": 37.8722997,
    "lon": -122.25454359999999,
-   "guests": 287,
+   "guests": 297,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -4136,6 +3626,50 @@
    ]
   },
   {
+   "id": "evt-k5oWWl4goEQxmrw",
+   "title": "Fonzi's Talent on Tap",
+   "url": "https://lu.ma/ai-dvva",
+   "start": "2026-12-03T02:00:00.000Z",
+   "end": "2026-12-03T03:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.77617181448996,
+   "lon": -122.42528450321261,
+   "guests": 41,
+   "calendar": "AI Engineers - SF",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Gwendolyn Canada",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Lauren Cotta",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Chase Woolard",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/j6/aaad384d-fca6-434f-9e8a-c5a76b323242.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
    "id": "evt-itNw88MxO3Nhoo2",
    "title": "VC Unleashed Holiday Party",
    "url": "https://lu.ma/wl6379wl",
@@ -4148,7 +3682,7 @@
    "address": null,
    "lat": 37.784972219774815,
    "lon": -122.4078517387446,
-   "guests": 166,
+   "guests": 190,
    "calendar": "VC Unleashed",
    "calendarVerified": false,
    "hosts": [
@@ -4201,6 +3735,21 @@
      "name": "Skye King",
      "verified": false,
      "bio": "I help leaders make better decisions at the intersection of AI, uncertainty, and human behavior."
+    },
+    {
+     "name": "LaFamilia",
+     "verified": false,
+     "bio": "Closing the resource gap for Latine founders and investors through innovation in education, access, and community"
+    },
+    {
+     "name": "Nikolas Ortega",
+     "verified": false,
+     "bio": "MBA at UC Berkeley Haas | Emerging Tech & Geopolitics | Incubating"
+    },
+    {
+     "name": "Caferny Du Koshak",
+     "verified": false,
+     "bio": "Founder of ICARUS Branding & Marketing Agency "
     }
    ],
    "free": true,
@@ -4208,7 +3757,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 84,
+   "spotsRemaining": 60,
    "cover": "https://images.lumacdn.com/uploads/ta/b1908e60-3dde-4e72-953a-6d555430ffaf.png",
    "feeds": [
     "cat-tech"
@@ -4242,52 +3791,8 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 43,
+   "spotsRemaining": 42,
    "cover": "https://images.lumacdn.com/uploads/sm/3706affc-1219-4a90-bae5-52c2756c0bde.png",
-   "feeds": [
-    "cat-tech"
-   ]
-  },
-  {
-   "id": "evt-k5oWWl4goEQxmrw",
-   "title": "Fonzi's Talent on Tap",
-   "url": "https://lu.ma/ai-dvva",
-   "start": "2026-12-03T02:00:00.000Z",
-   "end": "2026-12-03T03:30:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": true,
-   "address": null,
-   "lat": 37.77617181448996,
-   "lon": -122.42528450321261,
-   "guests": 41,
-   "calendar": "AI Engineers - SF",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Gwendolyn Canada",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "Lauren Cotta",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "Chase Woolard",
-     "verified": false,
-     "bio": null
-    }
-   ],
-   "free": true,
-   "requireApproval": true,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": null,
-   "cover": "https://images.lumacdn.com/uploads/j6/aaad384d-fca6-434f-9e8a-c5a76b323242.png",
    "feeds": [
     "cat-tech"
    ]
@@ -4388,14 +3893,14 @@
    "address": null,
    "lat": 37.7791428907564,
    "lon": -122.39575069987168,
-   "guests": 42,
+   "guests": 76,
    "calendar": "Tavrn Events",
    "calendarVerified": false,
    "hosts": [
     {
      "name": "Tavrn AI",
      "verified": false,
-     "bio": "The AI platform for personal injury law firms."
+     "bio": "The agentic operating system for medical record retrieval."
     },
     {
      "name": "Alice Chen",
@@ -4423,8 +3928,8 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 13,
-   "cover": "https://images.lumacdn.com/uploads/a7/9650d0e2-3a50-40af-b604-e467d56d1694.png",
+   "spotsRemaining": 9,
+   "cover": "https://images.lumacdn.com/uploads/ma/0a19c93f-3ee0-44fa-a678-db915dfeb880.png",
    "feeds": [
     "cat-ai"
    ]
@@ -4491,7 +3996,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 20,
+   "spotsRemaining": 12,
    "cover": "https://images.lumacdn.com/uploads/d1/9898ecb6-9a79-4124-9213-2192f83d0a21.png",
    "feeds": [
     "cat-ai"
@@ -4510,7 +4015,7 @@
    "address": "GitHub",
    "lat": 37.7822664,
    "lon": -122.39116439999998,
-   "guests": 161,
+   "guests": 207,
    "calendar": "Prefect",
    "calendarVerified": false,
    "hosts": [
@@ -4540,7 +4045,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 139,
+   "spotsRemaining": 93,
    "cover": "https://images.lumacdn.com/uploads/4k/ff4ce244-b46b-4926-b608-ccd0eea98772.png",
    "feeds": [
     "cat-ai",
@@ -4722,7 +4227,7 @@
    "address": null,
    "lat": 37.40587803683347,
    "lon": -122.07722868187074,
-   "guests": 29,
+   "guests": 56,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -4749,6 +4254,45 @@
    ]
   },
   {
+   "id": "evt-NL6kWnOLbYOg5O4",
+   "title": "The Future of Capital Where Family Wealth, Venture Capital & AI Converge",
+   "url": "https://lu.ma/ochi3k7g",
+   "start": "2026-12-03T02:30:00.000Z",
+   "end": "2026-12-03T04:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Stanford",
+   "venueHidden": false,
+   "address": "EVGR, Building B",
+   "lat": 37.4258758,
+   "lon": -122.15799129999999,
+   "guests": 5,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Sophie Y",
+     "verified": false,
+     "bio": "Founder of DNA Future."
+    },
+    {
+     "name": "Peter Wang",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 45,
+   "cover": "https://images.lumacdn.com/uploads/9p/21e67787-4f5c-43d1-ab90-aac1a0d19a43.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
    "id": "evt-QGORpkBzTzxHL1l",
    "title": "Final After Hours of 2026 @ Long Journey (12/2)",
    "url": "https://lu.ma/mzb5zxyv",
@@ -4761,7 +4305,7 @@
    "address": null,
    "lat": 37.76299881455967,
    "lon": -122.40821818790013,
-   "guests": 30,
+   "guests": 32,
    "calendar": "Long Journey",
    "calendarVerified": false,
    "hosts": [
@@ -4776,7 +4320,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 10,
+   "spotsRemaining": 8,
    "cover": "https://images.lumacdn.com/event-covers/sk/ba517af9-9ec3-4597-aaac-38a799db3c29.png",
    "feeds": [
     "cat-tech"
@@ -4822,29 +4366,45 @@
    ]
   },
   {
-   "id": "evt-T8HPlDFfbiFqvKN",
-   "title": "YC Demo Day Afterparty 🕺",
-   "url": "https://lu.ma/or7e3ihp",
+   "id": "evt-IUPKmPkh5EfVJGO",
+   "title": "Founders x Builders | Singapore meets San Francisco",
+   "url": "https://lu.ma/tinyfish-5ikc",
    "start": "2026-12-03T03:00:00.000Z",
    "end": "2026-12-03T05:00:00.000Z",
    "timezone": "America/Los_Angeles",
    "online": false,
    "city": "San Francisco",
-   "venueHidden": true,
-   "address": null,
-   "lat": 37.788902124436106,
-   "lon": -122.40601781532138,
-   "guests": 44,
-   "calendar": "Manufact Events",
+   "venueHidden": false,
+   "address": "399 Fremont St",
+   "lat": 37.7873082,
+   "lon": -122.39234719999999,
+   "guests": 0,
+   "calendar": "TinyFish Events",
    "calendarVerified": false,
-   "hosts": [],
+   "hosts": [
+    {
+     "name": "TinyFish",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Pris",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Lily Yang",
+     "verified": false,
+     "bio": ""
+    }
+   ],
    "free": true,
    "requireApproval": true,
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
    "spotsRemaining": null,
-   "cover": "https://images.lumacdn.com/uploads/ys/3100f65e-95a4-4b61-8656-beae8d2c830b.gif",
+   "cover": "https://images.lumacdn.com/uploads/t2/955a07cc-e292-4240-a833-1c5f531b4cf9.png",
    "feeds": [
     "cat-tech"
    ]
@@ -4862,7 +4422,7 @@
    "address": "Madrone Art Bar",
    "lat": 37.7742011,
    "lon": -122.4373746,
-   "guests": 57,
+   "guests": 83,
    "calendar": "Big Brain Lectures - Bay Area",
    "calendarVerified": false,
    "hosts": [
@@ -4877,10 +4437,78 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 37,
+   "spotsRemaining": 6,
    "cover": "https://images.lumacdn.com/uploads/7j/32f4b64c-025e-419a-b51f-db135689a9bb.png",
    "feeds": [
     "discplace-BDj7GNbGlsF7Cka"
+   ]
+  },
+  {
+   "id": "evt-FZV6DvwMXQRo8hY",
+   "title": "Maria Brbic: Multimodal AI for Decoding Cellular Complexity",
+   "url": "https://lu.ma/pkuvg61h",
+   "start": "2026-12-03T20:00:00.000Z",
+   "end": "2026-12-03T21:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Berkeley",
+   "venueHidden": false,
+   "address": "Barbara and Gerson Bakar Gateway",
+   "lat": 37.8740904,
+   "lon": -122.2639462,
+   "guests": 4,
+   "calendar": "AI for Science Seminar Series",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Bidmap Departmental",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 66,
+   "cover": "https://images.lumacdn.com/uploads/0q/e7e6bc7c-ae55-4073-9c99-0065df6e44e2.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-ExLzcUFaLSB4yI5",
+   "title": "When building proves nothing: Is Lean Startup Dead?",
+   "url": "https://lu.ma/cy0rnyfs",
+   "start": "2026-12-03T20:00:00.000Z",
+   "end": "2026-12-03T21:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Palo Alto",
+   "venueHidden": false,
+   "address": "Nordic Innovation House",
+   "lat": 37.445501,
+   "lon": -122.1627618,
+   "guests": 13,
+   "calendar": "Nordic Innovation House",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Nordic Innovation House",
+     "verified": false,
+     "bio": "Nordic Innovation House is a Silicon Valley based work community scaling the best of Nordic businesses."
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/6l/e7a4ef6c-b714-4fcd-8de2-048cf34a11f5.png",
+   "feeds": [
+    "cat-ai"
    ]
   },
   {
@@ -5006,7 +4634,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 81,
+   "spotsRemaining": 69,
    "cover": "https://images.lumacdn.com/uploads/60/19f9eb98-81c8-43c1-adef-de9e2b75e648.png",
    "feeds": [
     "cat-tech"
@@ -5057,6 +4685,60 @@
    ]
   },
   {
+   "id": "evt-jNRE22YYestDS5l",
+   "title": "GTM AI Roundtable: Year in Review and What’s Next",
+   "url": "https://lu.ma/i6ztwapa",
+   "start": "2026-12-04T00:30:00.000Z",
+   "end": "2026-12-04T03:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Palo Alto",
+   "venueHidden": false,
+   "address": "Venture Dock",
+   "lat": 37.4492166,
+   "lon": -122.15877200000001,
+   "guests": 14,
+   "calendar": "Events",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Pramod",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Shekhar Gupta",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Deepti Arora",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Sanchit Garg",
+     "verified": false,
+     "bio": "3x founder ($100mn exit), AI + Behavioral Science"
+    },
+    {
+     "name": "Michael Moon",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/jp/ba06ff49-0ef3-4892-a912-c968f229e47c.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
    "id": "evt-bU5NMSD3R1ORnSh",
    "title": "Payment Geeks Mixer",
    "url": "https://lu.ma/1mfrn3ne",
@@ -5069,7 +4751,7 @@
    "address": null,
    "lat": 37.7923784917137,
    "lon": -122.39772256172499,
-   "guests": 0,
+   "guests": 25,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -5079,12 +4761,12 @@
      "bio": null
     },
     {
-     "name": "Nishant Sameer",
+     "name": "Nitish Mohan Saxena",
      "verified": false,
      "bio": null
     },
     {
-     "name": "Nitish Mohan Saxena",
+     "name": "Nishant Sameer",
      "verified": false,
      "bio": null
     }
@@ -5094,7 +4776,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 295,
+   "spotsRemaining": 275,
    "cover": "https://images.lumacdn.com/uploads/ny/c470f7c4-676b-4350-bcee-6cae73f2fada.png",
    "feeds": [
     "cat-tech"
@@ -5133,7 +4815,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 125,
+   "spotsRemaining": 84,
    "cover": "https://images.lumacdn.com/uploads/dz/0adae1fb-7c03-46b7-9a25-660e344424e6.png",
    "feeds": [
     "cat-ai",
@@ -5153,7 +4835,7 @@
    "address": null,
    "lat": 37.56667049049796,
    "lon": -122.32076346261002,
-   "guests": 12,
+   "guests": 20,
    "calendar": "P-1 AI",
    "calendarVerified": false,
    "hosts": [
@@ -5168,8 +4850,57 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 38,
+   "spotsRemaining": 30,
    "cover": "https://images.lumacdn.com/uploads/0m/88792f0e-9830-4f98-9dca-d02ea5cf69ad.gif",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-MVmb4ZrULijvV6p",
+   "title": "Physical AI Networking and Launch Party - General Intelligence Labs",
+   "url": "https://lu.ma/gin14akr",
+   "start": "2026-12-04T01:00:00.000Z",
+   "end": "2026-12-04T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.76650015239684,
+   "lon": -122.4002468348746,
+   "guests": 18,
+   "calendar": "General Intelligence Labs",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Shumo Chu",
+     "verified": false,
+     "bio": "CEO, General Intelligence (www.gilabs.xyz)"
+    },
+    {
+     "name": "Haichen Shen",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Josh Norris",
+     "verified": false,
+     "bio": "Startup GTM Advisor"
+    },
+    {
+     "name": "Casta Zhu",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/c1/12e79fac-353f-492f-9b86-053e7d0eb1b7.png",
    "feeds": [
     "cat-ai"
    ]
@@ -5207,7 +4938,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 18,
+   "spotsRemaining": 13,
    "cover": "https://images.lumacdn.com/uploads/dw/b1868d3d-5050-4ed8-88f2-f2844181e746.png",
    "feeds": [
     "cat-ai"
@@ -5226,7 +4957,7 @@
    "address": null,
    "lat": 37.7871430412207,
    "lon": -122.40598066121045,
-   "guests": 6,
+   "guests": 8,
    "calendar": "Press Club",
    "calendarVerified": false,
    "hosts": [
@@ -5246,7 +4977,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 244,
+   "spotsRemaining": 242,
    "cover": "https://images.lumacdn.com/uploads/6f/776742e9-0965-4426-a94f-aa376ec620f4.png",
    "feeds": [
     "cat-tech"
@@ -5265,7 +4996,7 @@
    "address": null,
    "lat": 37.40894943960604,
    "lon": -122.14524958760703,
-   "guests": 191,
+   "guests": 192,
    "calendar": "StartX Founder Exclusive",
    "calendarVerified": false,
    "hosts": [
@@ -5280,7 +5011,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 124,
+   "spotsRemaining": 123,
    "cover": "https://images.lumacdn.com/event-covers/77/0ec4ee39-d01b-4fd8-b240-a55c995c1395",
    "feeds": [
     "cat-tech"
@@ -5299,7 +5030,7 @@
    "address": "European Startup Embassy",
    "lat": 37.7819145,
    "lon": -122.39486069999998,
-   "guests": 36,
+   "guests": 55,
    "calendar": "Apify Events",
    "calendarVerified": false,
    "hosts": [
@@ -5329,7 +5060,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 164,
+   "spotsRemaining": 145,
    "cover": "https://images.lumacdn.com/uploads/aj/ef82b4eb-e509-452b-a823-7e0474f074ea.png",
    "feeds": [
     "cat-ai"
@@ -5393,7 +5124,7 @@
    "address": null,
    "lat": 37.406093011492715,
    "lon": -122.15391060275931,
-   "guests": 43,
+   "guests": 46,
    "calendar": "Berkeley Pharma Tech Foundation",
    "calendarVerified": false,
    "hosts": [
@@ -5418,8 +5149,8 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 82,
-   "cover": "https://images.lumacdn.com/uploads/s1/55ef3a3f-2214-424a-a1f7-96589854ad72.png",
+   "spotsRemaining": 79,
+   "cover": "https://images.lumacdn.com/uploads/r9/cdf9317d-0361-48b7-b421-1776649681de.png",
    "feeds": [
     "cat-ai"
    ]
@@ -5437,7 +5168,7 @@
    "address": "Study Hall Rooftop Lounge",
    "lat": 37.8705712,
    "lon": -122.26720309999999,
-   "guests": 5,
+   "guests": 9,
    "calendar": "Berkeley SkyDeck Dinner Series",
    "calendarVerified": false,
    "hosts": [
@@ -5526,7 +5257,7 @@
    "address": "Mission Robotics",
    "lat": 37.7602256,
    "lon": -122.412201,
-   "guests": 93,
+   "guests": 95,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -5558,6 +5289,50 @@
    ]
   },
   {
+   "id": "evt-iNwtHcTGKOCLOtk",
+   "title": "YC Afterbatch F26",
+   "url": "https://lu.ma/tw0oeqoo",
+   "start": "2026-12-04T02:00:00.000Z",
+   "end": "2026-12-04T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "777 Florida St",
+   "lat": 37.7594188,
+   "lon": -122.41053480000001,
+   "guests": 38,
+   "calendar": "Notte Events",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Andrea Pinto",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Riccardo Neumarker",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Theo Avoyne",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 62,
+   "cover": "https://images.lumacdn.com/uploads/ra/37ce827f-5664-4c64-b1f9-3fba36b30c22.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
    "id": "evt-BWIxZugxO7Dvhi4",
    "title": "AI Business Clinic",
    "url": "https://lu.ma/jeta3b07",
@@ -5570,7 +5345,7 @@
    "address": "AI Start Academy",
    "lat": 37.766359099999995,
    "lon": -122.42353539999999,
-   "guests": 5,
+   "guests": 6,
    "calendar": "AI Start Academy",
    "calendarVerified": false,
    "hosts": [
@@ -5585,7 +5360,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 25,
+   "spotsRemaining": 24,
    "cover": "https://images.lumacdn.com/uploads/yk/28397df2-16df-4870-a6f2-41fc65460ad1.png",
    "feeds": [
     "cat-ai"
@@ -5644,7 +5419,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 51,
+   "spotsRemaining": 46,
    "cover": "https://images.lumacdn.com/uploads/gf/59bd0f7c-136c-4f39-ac30-28bfed9380de.png",
    "feeds": [
     "cat-ai"
@@ -5712,7 +5487,7 @@
    "address": null,
    "lat": 37.77929515406105,
    "lon": -122.42264167464099,
-   "guests": 26,
+   "guests": 35,
    "calendar": "Imbue Events",
    "calendarVerified": false,
    "hosts": [
@@ -5727,7 +5502,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 114,
+   "spotsRemaining": 105,
    "cover": "https://images.lumacdn.com/uploads/bo/95cdb739-2602-4c81-be86-192aaccbadec.png",
    "feeds": [
     "cat-ai"
@@ -5746,7 +5521,7 @@
    "address": null,
    "lat": 37.4239198865345,
    "lon": -122.14806101719392,
-   "guests": 32,
+   "guests": 34,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -5771,7 +5546,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 18,
+   "spotsRemaining": 16,
    "cover": "https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-01.png",
    "feeds": [
     "cat-ai"
@@ -5790,7 +5565,7 @@
    "address": "330 Pine St",
    "lat": 37.7921815,
    "lon": -122.401463,
-   "guests": 212,
+   "guests": 236,
    "calendar": "Goody Events",
    "calendarVerified": false,
    "hosts": [
@@ -5805,7 +5580,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 88,
+   "spotsRemaining": 64,
    "cover": "https://images.lumacdn.com/uploads/aa/bc9ab509-a53a-4bdd-86b7-94db2968fa1b.png",
    "feeds": [
     "discplace-BDj7GNbGlsF7Cka"
@@ -5878,7 +5653,7 @@
    "address": "3200 Patrick Henry Dr suite 260",
    "lat": 37.451017,
    "lon": -121.9210195,
-   "guests": 4,
+   "guests": 6,
    "calendar": "HD Calendar",
    "calendarVerified": false,
    "hosts": [
@@ -5912,7 +5687,7 @@
    "address": "3200 Patrick Henry Dr suite 250",
    "lat": 37.395817799999996,
    "lon": -121.98578330000001,
-   "guests": 6,
+   "guests": 9,
    "calendar": "HD Calendar",
    "calendarVerified": false,
    "hosts": [
@@ -5936,6 +5711,73 @@
    "cover": "https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-26.png",
    "feeds": [
     "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-T8HPlDFfbiFqvKN",
+   "title": "YC Demo Day Afterparty 🕺",
+   "url": "https://lu.ma/or7e3ihp",
+   "start": "2026-12-04T03:00:00.000Z",
+   "end": "2026-12-04T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.788902124436106,
+   "lon": -122.40601781532138,
+   "guests": 52,
+   "calendar": "Manufact Events",
+   "calendarVerified": false,
+   "hosts": [],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/ys/3100f65e-95a4-4b61-8656-beae8d2c830b.gif",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-uEiTR1qQU3kXVf0",
+   "title": "For LPs: Qua-Wha? - San Francisco",
+   "url": "https://lu.ma/bc9uo2zr",
+   "start": "2026-12-04T16:00:00.000Z",
+   "end": "2026-12-04T21:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.795131733143066,
+   "lon": -122.39397995019843,
+   "guests": 3,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Samarth Sandeep",
+     "verified": false,
+     "bio": "Immunotherapeutics Development with Quantum Methodologies"
+    },
+    {
+     "name": "Alana Francisco",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/jg/1ea35d0e-1cf4-4fde-b789-5798717e7430.png",
+   "feeds": [
+    "cat-tech"
    ]
   },
   {
@@ -5966,7 +5808,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 46,
+   "spotsRemaining": 33,
    "cover": "https://images.lumacdn.com/event-covers/73/99480623-3a63-4ddd-bfde-6b2610af45b2",
    "feeds": [
     "cat-tech"
@@ -5985,7 +5827,7 @@
    "address": "Coffee & More Cafe",
    "lat": 37.377340000000004,
    "lon": -122.0296609,
-   "guests": 12,
+   "guests": 13,
    "calendar": "Centerpoint Spaces",
    "calendarVerified": false,
    "hosts": [
@@ -6002,6 +5844,50 @@
    "nearCapacity": false,
    "spotsRemaining": null,
    "cover": "https://images.lumacdn.com/event-covers/j1/5ab93820-3528-44d5-a705-56f9ea56012f.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-LpxfIKnCwNCcUOH",
+   "title": "Inception Co-Founder Matching Day #6 2026",
+   "url": "https://lu.ma/bwuk5lnl",
+   "start": "2026-12-04T17:00:00.000Z",
+   "end": "2026-12-05T03:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.793957014613724,
+   "lon": -122.39564559514756,
+   "guests": 0,
+   "calendar": "Inception Studio Events",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Michael Liu",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Mike Morris",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "John Whaley",
+     "verified": false,
+     "bio": "3x exited founder (Moka5, UnifyID, Redcoat AI). Founder, Inception Studio. Stanford PhD, MIT, CS224G lecturer."
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 27,
+   "cover": "https://images.lumacdn.com/uploads/r7/0563f446-1f04-497b-93f3-a5a68809987f.jpg",
    "feeds": [
     "cat-tech"
    ]
@@ -6041,6 +5927,40 @@
    "nearCapacity": false,
    "spotsRemaining": 18,
    "cover": "https://images.lumacdn.com/uploads/ye/c904795f-3d71-446f-be96-a5bf2a8bc744.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-dWibD33ibOFdDa6",
+   "title": "Not so European Fridays x Manage&More at European Startup Embassy",
+   "url": "https://lu.ma/qj0xwf3k",
+   "start": "2026-12-04T18:00:00.000Z",
+   "end": "2026-12-05T01:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "European Startup Embassy",
+   "lat": 37.7819145,
+   "lon": -122.39486069999998,
+   "guests": 3,
+   "calendar": "European Startup Embassy",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "European Startup Embassy",
+     "verified": false,
+     "bio": "Providing the physical and virtual infrastructure for European startups and investors to thrive in the U.S."
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 97,
+   "cover": "https://images.lumacdn.com/api-uploads/pk/6e10c51b-6c5f-4185-8412-9b98f161c1e2.png",
    "feeds": [
     "cat-tech"
    ]
@@ -6095,6 +6015,50 @@
    "nearCapacity": false,
    "spotsRemaining": null,
    "cover": "https://images.lumacdn.com/gallery-images/iz/715dd128-cc88-40e7-bf7d-6fb8f7242007",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-avGSJrdc2rnufnK",
+   "title": "Good evals for naughty agents w/ Ratel, AWS, Manufact (YC S25)",
+   "url": "https://lu.ma/7cbss2mu",
+   "start": "2026-12-04T19:30:00.000Z",
+   "end": "2026-12-04T22:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "AWS Builder Loft",
+   "lat": 37.7904122,
+   "lon": -122.39934480000001,
+   "guests": 0,
+   "calendar": "Ratel",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Nikolaj Saudella",
+     "verified": false,
+     "bio": "Founder Associate Ratel"
+    },
+    {
+     "name": "Giacomo Nicoli",
+     "verified": false,
+     "bio": "CEO & Co-founder @Ratel.sh"
+    },
+    {
+     "name": "Roberto Stagi",
+     "verified": false,
+     "bio": "Founder in Stealth - working on democratizing AI tooling integrations."
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/t9/2ef423b9-1b7c-4996-a581-a905f27b1c0e.png",
    "feeds": [
     "cat-ai"
    ]
@@ -6198,6 +6162,45 @@
    ]
   },
   {
+   "id": "evt-oCmnbEPjX87ELct",
+   "title": "Children and AI: Connecting developmental neuroscience to design and governance",
+   "url": "https://lu.ma/ab1s2u9z",
+   "start": "2026-12-04T22:30:00.000Z",
+   "end": "2026-12-05T00:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Stanford",
+   "venueHidden": false,
+   "address": "Gates Computer Science",
+   "lat": 37.4299866,
+   "lon": -122.17333029999999,
+   "guests": 4,
+   "calendar": "AI and Human Purpose Initiative",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Utsav Gupta",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Chloe Socha",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/bk/f7ee80ea-cafe-4c01-aea0-7ff28f4c2892.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
    "id": "evt-VOa7PY37OPyHdXi",
    "title": "MTC End of Year event 🤫",
    "url": "https://lu.ma/6s4metes",
@@ -6264,7 +6267,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 111,
+   "spotsRemaining": 110,
    "cover": "https://images.lumacdn.com/uploads/d8/847eb1f4-ad78-4eee-b730-eb4279b32bd2.jpg",
    "feeds": [
     "cat-tech"
@@ -6393,8 +6396,47 @@
    ]
   },
   {
+   "id": "evt-HjA6H7Mhro8lnp8",
+   "title": "Physical AI South Bay Mixer: Deep Tech & Forward-Deployed AI",
+   "url": "https://lu.ma/houseof-6ggu",
+   "start": "2026-12-05T01:00:00.000Z",
+   "end": "2026-12-05T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Jose",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.38486468251178,
+   "lon": -121.91322348563996,
+   "guests": 0,
+   "calendar": "House of 434",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Shilpi Nayak",
+     "verified": false,
+     "bio": "Shilpi Nayak is the founder of House of 434 and 434VC. Previously, she was Co-founder and CTO of Goodfin."
+    },
+    {
+     "name": "Alex Avak",
+     "verified": false,
+     "bio": "Deal origination and mandates for PE, VC, family offices, start ups"
+    }
+   ],
+   "free": false,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/xt/1be7c0e6-6453-4368-92b1-fe1dcb7ed7bb.jpg",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
    "id": "evt-FxzNsnGeNLdgVEI",
-   "title": "EF x Totem Raising in the AI Era VC Panel",
+   "title": "Totem Raising in the AI Era VC Panel",
    "url": "https://lu.ma/utnn5eo5",
    "start": "2026-12-05T01:00:00.000Z",
    "end": "2026-12-05T03:30:00.000Z",
@@ -6405,7 +6447,7 @@
    "address": "Entrepreneurs First",
    "lat": 37.7869785,
    "lon": -122.39447000000001,
-   "guests": 49,
+   "guests": 91,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -6431,7 +6473,7 @@
    "waitlist": false,
    "nearCapacity": false,
    "spotsRemaining": null,
-   "cover": "https://images.lumacdn.com/uploads/ix/2f336692-6fe6-4c26-bbad-0ae83b857c1e.png",
+   "cover": "https://images.lumacdn.com/uploads/n3/6b2f1211-027f-4e49-b7ed-65ee8cbbe5cc.jpg",
    "feeds": [
     "cat-ai"
    ]
@@ -6449,7 +6491,7 @@
    "address": null,
    "lat": 37.781833233473215,
    "lon": -122.39538637006281,
-   "guests": 31,
+   "guests": 43,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -6488,7 +6530,7 @@
    "address": "715 Harrison St",
    "lat": 37.782028499999996,
    "lon": -122.3976578,
-   "guests": 130,
+   "guests": 192,
    "calendar": "Likely Calendar",
    "calendarVerified": false,
    "hosts": [
@@ -6511,6 +6553,11 @@
      "name": "NERDCONF",
      "verified": false,
      "bio": "NERDS, ASSEMBLE!⚡"
+    },
+    {
+     "name": "Amarachi Amaechi",
+     "verified": false,
+     "bio": "Buiilding cool stuff"
     }
    ],
    "free": true,
@@ -6518,7 +6565,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 870,
+   "spotsRemaining": 808,
    "cover": "https://images.lumacdn.com/uploads/su/887cfda1-34a1-4408-b946-0cd9f1908175.gif",
    "feeds": [
     "cat-ai"
@@ -6537,7 +6584,7 @@
    "address": null,
    "lat": 37.7815019022562,
    "lon": -122.39939323255483,
-   "guests": 132,
+   "guests": 137,
    "calendar": "Grapeleaf",
    "calendarVerified": false,
    "hosts": [
@@ -6557,7 +6604,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 1380,
+   "spotsRemaining": 1373,
    "cover": "https://images.lumacdn.com/uploads/ad/6631c50b-d68b-4f82-8c91-3bb84c7a610e.gif",
    "feeds": [
     "cat-ai"
@@ -6576,7 +6623,7 @@
    "address": null,
    "lat": 37.780702770673585,
    "lon": -122.39740978181324,
-   "guests": 404,
+   "guests": 425,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -6601,7 +6648,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 964,
+   "spotsRemaining": 939,
    "cover": "https://images.lumacdn.com/uploads/ad/6631c50b-d68b-4f82-8c91-3bb84c7a610e.gif",
    "feeds": [
     "cat-ai"
@@ -6620,7 +6667,7 @@
    "address": "Club X",
    "lat": 37.782028499999996,
    "lon": -122.3976578,
-   "guests": 29,
+   "guests": 39,
    "calendar": "Malaika",
    "calendarVerified": false,
    "hosts": [
@@ -6637,6 +6684,45 @@
    "nearCapacity": false,
    "spotsRemaining": null,
    "cover": "https://images.lumacdn.com/uploads/ge/7419a0e5-e1b9-4497-847d-8e43b1811ae1.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-vOGg9LQRmKZsv75",
+   "title": "THE AGENT NIGHT",
+   "url": "https://lu.ma/44uo13ts",
+   "start": "2026-12-05T01:30:00.000Z",
+   "end": "2026-12-05T06:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "715 Harrison St",
+   "lat": 37.782028499999996,
+   "lon": -122.3976578,
+   "guests": 0,
+   "calendar": "Devnovate",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Aviral",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "David Mumuni",
+     "verified": false,
+     "bio": "Building beautiful products"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/wx/72d06f6b-c48f-4d9c-b939-6be673edf310.jpg",
    "feeds": [
     "cat-ai"
    ]
@@ -6688,7 +6774,7 @@
    "address": "NODE",
    "lat": 37.4444693,
    "lon": -122.1627873,
-   "guests": 87,
+   "guests": 92,
    "calendar": "NODE",
    "calendarVerified": false,
    "hosts": [
@@ -6703,10 +6789,49 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 13,
+   "spotsRemaining": 8,
    "cover": "https://images.lumacdn.com/uploads/pl/e4abc81f-f17f-4568-9753-8bfdda483418.png",
    "feeds": [
     "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-tJzRlL3sXxxmWE9",
+   "title": "SF AI Artists Nov/Dec Critique & Promote",
+   "url": "https://lu.ma/bwk2xo0d",
+   "start": "2026-12-05T02:00:00.000Z",
+   "end": "2026-12-05T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.762267441156595,
+   "lon": -122.38774393552247,
+   "guests": 27,
+   "calendar": "Bay Area AI Artists Group",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "James Yin",
+     "verified": false,
+     "bio": "AI storyteller. https://www.youtube.com/@saizostudio"
+    },
+    {
+     "name": "Bryant Wolf",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/li/67e58f87-1595-4685-a14e-e7d6048ee258.png",
+   "feeds": [
+    "cat-ai"
    ]
   },
   {
@@ -6722,7 +6847,7 @@
    "address": "The Love Potion Library - Books, Tea, Wine",
    "lat": 37.7645596,
    "lon": -122.4334143,
-   "guests": 54,
+   "guests": 55,
    "calendar": "The Love Potion Library",
    "calendarVerified": false,
    "hosts": [
@@ -6734,21 +6859,89 @@
    ],
    "free": false,
    "requireApproval": false,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": true,
-   "spotsRemaining": 1,
+   "soldOut": true,
+   "waitlist": true,
+   "nearCapacity": false,
+   "spotsRemaining": 0,
    "cover": "https://images.lumacdn.com/uploads/xv/9c75815a-aa20-4aad-bba7-cd3fff21d0d3.jpg",
    "feeds": [
     "discplace-BDj7GNbGlsF7Cka"
    ]
   },
   {
+   "id": "evt-d1TlXdLT79BzNGG",
+   "title": "AI for Science in Drug Development and Healthcare",
+   "url": "https://lu.ma/5vc32tca",
+   "start": "2026-12-05T02:30:00.000Z",
+   "end": "2026-12-05T04:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.76750110751837,
+   "lon": -122.39352531572233,
+   "guests": 11,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "UCSF RSDI",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 89,
+   "cover": "https://images.lumacdn.com/uploads/k7/24d2438e-8b30-41b7-8e1c-62e477706568.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-g9K7zc61JnDucpV",
+   "title": "First Friday Film: Naza presented by East Bay Media Center",
+   "url": "https://lu.ma/soco-n3bw",
+   "start": "2026-12-05T03:00:00.000Z",
+   "end": "2026-12-05T06:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Berkeley",
+   "venueHidden": false,
+   "address": "SoCo - coworking space in Berkeley",
+   "lat": 37.8639033,
+   "lon": -122.26545639999999,
+   "guests": 3,
+   "calendar": "SoCo Calendar",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "brandon",
+     "verified": false,
+     "bio": "2170 Dwight Way Berkeley CA"
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/ui/8e36e794-27a6-415b-b402-0d00d892e7a4.jpg",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
    "id": "evt-OA91zYsbFM4ExzK",
    "title": "Once Upon a Holiday Rave",
    "url": "https://lu.ma/holidayrave",
-   "start": "2026-12-05T03:00:00.000Z",
-   "end": "2026-12-05T07:45:00.000Z",
+   "start": "2026-12-05T03:45:00.000Z",
+   "end": "2026-12-06T07:45:00.000Z",
    "timezone": "America/Los_Angeles",
    "online": false,
    "city": "San Francisco",
@@ -6806,44 +6999,10 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 288,
+   "spotsRemaining": 338,
    "cover": "https://images.lumacdn.com/uploads/pg/f5be868b-aaa1-4c6e-8a0e-06531623853e.png",
    "feeds": [
     "cat-tech"
-   ]
-  },
-  {
-   "id": "evt-g9K7zc61JnDucpV",
-   "title": "First Friday Film: Naza presented by East Bay Media Center",
-   "url": "https://lu.ma/soco-n3bw",
-   "start": "2026-12-05T03:00:00.000Z",
-   "end": "2026-12-05T06:00:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "Berkeley",
-   "venueHidden": false,
-   "address": "SoCo - coworking space in Berkeley",
-   "lat": 37.8639033,
-   "lon": -122.26545639999999,
-   "guests": 3,
-   "calendar": "SoCo Calendar",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "brandon",
-     "verified": false,
-     "bio": "2170 Dwight Way Berkeley CA"
-    }
-   ],
-   "free": true,
-   "requireApproval": false,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": null,
-   "cover": "https://images.lumacdn.com/uploads/ui/8e36e794-27a6-415b-b402-0d00d892e7a4.jpg",
-   "feeds": [
-    "cat-ai"
    ]
   },
   {
@@ -6930,6 +7089,50 @@
    ]
   },
   {
+   "id": "evt-GzcaFODGnFB46sJ",
+   "title": "Physical AI for Science Summit in SF | Why hasn't AI cured cancer or designed room-temperature superconductors yet?",
+   "url": "https://lu.ma/29ib5l2r",
+   "start": "2026-12-05T17:00:00.000Z",
+   "end": "2026-12-06T03:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.767940247327765,
+   "lon": -122.41702792809147,
+   "guests": 0,
+   "calendar": "Worldwide Studios",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Michael Raspuzzi",
+     "verified": false,
+     "bio": "Always cooking up something for the SF community"
+    },
+    {
+     "name": "Luis Villa",
+     "verified": false,
+     "bio": "Lab Automation Engineer"
+    },
+    {
+     "name": "Nicole Levin",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": false,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": true,
+   "spotsRemaining": 1,
+   "cover": "https://images.lumacdn.com/uploads/7t/8d8b2776-d156-4c17-97fb-2269b6562eb8.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
    "id": "evt-3bQw2UAWnHghTh0",
    "title": "San Francisco | Claude Community x Release Before Ready",
    "url": "https://lu.ma/clauderbr",
@@ -6977,7 +7180,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 75,
+   "spotsRemaining": 35,
    "cover": "https://images.lumacdn.com/uploads/82/fcbcca91-8da0-4b55-b43d-8c6d6f747dc8.png",
    "feeds": [
     "cat-ai",
@@ -7082,7 +7285,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 497,
+   "spotsRemaining": 488,
    "cover": "https://images.lumacdn.com/uploads/c6/63362401-3a9f-4d68-bd97-66802d4973e3.jpg",
    "feeds": [
     "cat-ai"
@@ -7131,47 +7334,8 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 534,
+   "spotsRemaining": 533,
    "cover": "https://images.lumacdn.com/uploads/c6/63362401-3a9f-4d68-bd97-66802d4973e3.jpg",
-   "feeds": [
-    "cat-ai"
-   ]
-  },
-  {
-   "id": "evt-GzcaFODGnFB46sJ",
-   "title": "Physical AI for Science Summit in SF | Why hasn't AI cured cancer or designed room-temperature superconductors yet?",
-   "url": "https://lu.ma/29ib5l2r",
-   "start": "2026-12-05T17:30:00.000Z",
-   "end": "2026-12-06T02:30:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": true,
-   "address": null,
-   "lat": 37.742329070159194,
-   "lon": -122.41985543862496,
-   "guests": 0,
-   "calendar": "Worldwide Studios",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Michael Raspuzzi",
-     "verified": false,
-     "bio": "Always cooking up something for the SF community"
-    },
-    {
-     "name": "Luis Villa",
-     "verified": false,
-     "bio": "Lab Automation Engineer"
-    }
-   ],
-   "free": false,
-   "requireApproval": true,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": true,
-   "spotsRemaining": 3,
-   "cover": "https://images.lumacdn.com/uploads/7t/8d8b2776-d156-4c17-97fb-2269b6562eb8.png",
    "feeds": [
     "cat-ai"
    ]
@@ -7189,7 +7353,7 @@
    "address": null,
    "lat": 37.37600103227837,
    "lon": -122.02874902753385,
-   "guests": 5,
+   "guests": 6,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -7206,10 +7370,10 @@
    ],
    "free": true,
    "requireApproval": true,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": true,
-   "spotsRemaining": 1,
+   "soldOut": true,
+   "waitlist": true,
+   "nearCapacity": false,
+   "spotsRemaining": 0,
    "cover": "https://images.lumacdn.com/uploads/e5/86f64847-c4c6-43bb-9984-f8362607d254.png",
    "feeds": [
     "cat-ai"
@@ -7262,7 +7426,7 @@
    "address": "European Startup Embassy",
    "lat": 37.7819145,
    "lon": -122.39486069999998,
-   "guests": 66,
+   "guests": 65,
    "calendar": "ITCH",
    "calendarVerified": false,
    "hosts": [
@@ -7287,7 +7451,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 184,
+   "spotsRemaining": 185,
    "cover": "https://images.lumacdn.com/uploads/dh/bfbb1c2a-bcf0-4105-8638-fc899b60455e.png",
    "feeds": [
     "cat-tech"
@@ -7306,7 +7470,7 @@
    "address": "Mills College at Northeastern University",
    "lat": 37.78059880000001,
    "lon": -122.18256309999998,
-   "guests": 32,
+   "guests": 37,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -7331,7 +7495,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 68,
+   "spotsRemaining": 63,
    "cover": "https://images.lumacdn.com/uploads/6o/f67423f8-70ea-4a5a-bf6b-c6ec7bdfb022.jpg",
    "feeds": [
     "cat-tech"
@@ -7433,7 +7597,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 144,
+   "spotsRemaining": 130,
    "cover": "https://images.lumacdn.com/uploads/jk/0ef7e679-75cf-4a35-bba7-ffbe5651c42d.png",
    "feeds": [
     "discplace-BDj7GNbGlsF7Cka"
@@ -7514,7 +7678,7 @@
    "address": "Stanford University",
    "lat": 37.427659999999996,
    "lon": -122.17005999999999,
-   "guests": 100,
+   "guests": 108,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -7544,7 +7708,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 200,
+   "spotsRemaining": 192,
    "cover": "https://images.lumacdn.com/uploads/vf/94b537d8-1d2a-45fe-94e3-35789891805e.png",
    "feeds": [
     "cat-ai"
@@ -7563,7 +7727,7 @@
    "address": "California Science And Technology University",
    "lat": 37.405356,
    "lon": -121.9182948,
-   "guests": 9,
+   "guests": 13,
    "calendar": "CSTU – Academic Events",
    "calendarVerified": false,
    "hosts": [
@@ -7583,7 +7747,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 41,
+   "spotsRemaining": 37,
    "cover": "https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-31.png",
    "feeds": [
     "cat-ai"
@@ -7602,7 +7766,7 @@
    "address": "Gray Area / Grand Theater",
    "lat": 37.7543922,
    "lon": -122.41850269999999,
-   "guests": 0,
+   "guests": 39,
    "calendar": "Gray Area",
    "calendarVerified": false,
    "hosts": [
@@ -7622,8 +7786,47 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 494,
+   "spotsRemaining": 461,
    "cover": "https://images.lumacdn.com/uploads/hv/3248a28c-7aa4-421a-a371-5daee6a32b4c.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-pDX51oAO5bAquFR",
+   "title": "San Francisco Claude Meetup | Physical AI for Science Demo Night",
+   "url": "https://lu.ma/claude-9us2",
+   "start": "2026-12-06T00:30:00.000Z",
+   "end": "2026-12-06T03:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.767995373974884,
+   "lon": -122.41570036353973,
+   "guests": 0,
+   "calendar": "Claude Community Events",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Sean Jungbluth",
+     "verified": false,
+     "bio": "Founder @ BioKEA; Biodiversity + Genomics + AI"
+    },
+    {
+     "name": "Michael Raspuzzi",
+     "verified": false,
+     "bio": "Always cooking up something for the SF community"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 36,
+   "cover": "https://images.lumacdn.com/uploads/3l/82864a08-1d30-41e2-9d92-aa84d3d96eda.png",
    "feeds": [
     "cat-ai"
    ]
@@ -7705,7 +7908,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": true,
-   "spotsRemaining": 2,
+   "spotsRemaining": 3,
    "cover": "https://images.lumacdn.com/uploads/b3/b0cb29f9-f1dc-480d-809e-4a9812bd607e.png",
    "feeds": [
     "cat-ai"
@@ -7758,7 +7961,7 @@
    "address": "3200 Patrick Henry Dr suite 260",
    "lat": 37.451017,
    "lon": -121.9210195,
-   "guests": 4,
+   "guests": 5,
    "calendar": "Breaking Models 🚨 AI Security",
    "calendarVerified": false,
    "hosts": [
@@ -7792,7 +7995,7 @@
    "address": "3200 Patrick Henry Dr suite 260",
    "lat": 37.451017,
    "lon": -121.9210195,
-   "guests": 6,
+   "guests": 7,
    "calendar": "HD Calendar",
    "calendarVerified": false,
    "hosts": [
@@ -8002,7 +8205,7 @@
    "address": null,
    "lat": 37.39770441438989,
    "lon": -122.0322493670631,
-   "guests": 20,
+   "guests": 21,
    "calendar": "Zyla Event",
    "calendarVerified": false,
    "hosts": [
@@ -8041,7 +8244,7 @@
    "address": "9Zero Climate Innovation Hub",
    "lat": 37.7934074,
    "lon": -122.40084399999999,
-   "guests": 21,
+   "guests": 23,
    "calendar": "YPE SF Bay Area Events",
    "calendarVerified": false,
    "hosts": [
@@ -8056,7 +8259,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 39,
+   "spotsRemaining": 37,
    "cover": "https://images.lumacdn.com/uploads/5s/5392dcbc-26ac-4724-a78b-b34b0e06797b.png",
    "feeds": [
     "cat-tech"
@@ -8109,7 +8312,7 @@
    "address": "WorkOS",
    "lat": 37.788385399999996,
    "lon": -122.4029183,
-   "guests": 324,
+   "guests": 355,
    "calendar": "WorkOS Events",
    "calendarVerified": false,
    "hosts": [
@@ -8129,7 +8332,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 76,
+   "spotsRemaining": 45,
    "cover": "https://images.lumacdn.com/uploads/3i/e07a8cb2-0d20-43cf-bff0-b1d0911a7656.png",
    "feeds": [
     "cat-tech",
@@ -8149,7 +8352,7 @@
    "address": "Bakar BioEnginuity Hub",
    "lat": 37.8683207,
    "lon": -122.2556607,
-   "guests": 114,
+   "guests": 120,
    "calendar": "UC Berkeley Deep Tech Innovation Lab",
    "calendarVerified": false,
    "hosts": [
@@ -8272,7 +8475,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 72,
+   "spotsRemaining": 71,
    "cover": "https://images.lumacdn.com/uploads/8y/c172e061-a85c-4087-8cf5-41fee890cb6e.png",
    "feeds": [
     "cat-tech"
@@ -8291,7 +8494,7 @@
    "address": null,
    "lat": 37.800060099939344,
    "lon": -122.45397495420225,
-   "guests": 49,
+   "guests": 50,
    "calendar": "Events @ PB",
    "calendarVerified": false,
    "hosts": [
@@ -8345,10 +8548,11 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 120,
+   "spotsRemaining": 106,
    "cover": "https://images.lumacdn.com/uploads/mb/d52fc995-7106-41f4-922d-1a939f15090b.png",
    "feeds": [
-    "cat-ai"
+    "cat-ai",
+    "discplace-BDj7GNbGlsF7Cka"
    ]
   },
   {
@@ -8487,7 +8691,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 166,
+   "spotsRemaining": 160,
    "cover": "https://images.lumacdn.com/uploads/gn/5d8d43c7-17b4-42ab-af5f-5843caaae6ce.png",
    "feeds": [
     "cat-ai"
@@ -8506,7 +8710,7 @@
    "address": "9Zero Climate Innovation Hub",
    "lat": 37.7934074,
    "lon": -122.40084399999999,
-   "guests": 11,
+   "guests": 12,
    "calendar": "Grid Innovation Hub",
    "calendarVerified": false,
    "hosts": [
@@ -8550,7 +8754,7 @@
    "address": null,
    "lat": 37.794287352873525,
    "lon": -122.39900462555777,
-   "guests": 79,
+   "guests": 82,
    "calendar": "Fenwick",
    "calendarVerified": false,
    "hosts": [
@@ -8570,7 +8774,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 71,
+   "spotsRemaining": 68,
    "cover": "https://images.lumacdn.com/uploads/0c/4178eb8a-0380-446b-a8d5-508aacb373a9.png",
    "feeds": [
     "cat-tech"
@@ -8614,47 +8818,8 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 90,
+   "spotsRemaining": 89,
    "cover": "https://images.lumacdn.com/uploads/65/d443ba87-9f5d-4eb3-8b90-c074eb1be652.jpg",
-   "feeds": [
-    "cat-ai"
-   ]
-  },
-  {
-   "id": "evt-d1WNGiuCDE1SyBm",
-   "title": "HackwithBay 5.0",
-   "url": "https://lu.ma/yjbn39ov",
-   "start": "2026-12-08T17:30:00.000Z",
-   "end": "2026-12-09T02:30:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": true,
-   "address": null,
-   "lat": 37.79123509795109,
-   "lon": -122.40040456022085,
-   "guests": 0,
-   "calendar": "Devnovate",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Aviral",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "AWS Builder Loft",
-     "verified": false,
-     "bio": "https://builder.aws.com/connect/events?tab=discover&tag=builder-loft-SF\nRequired: 18+, Valid Physical ID, Non-ADA vehicles NOT allowed."
-    }
-   ],
-   "free": true,
-   "requireApproval": true,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": null,
-   "cover": "https://images.lumacdn.com/uploads/31/5016e8b4-b717-4cec-8f7d-d23e15ba5d58.png",
    "feeds": [
     "cat-ai"
    ]
@@ -8714,6 +8879,1571 @@
    "nearCapacity": false,
    "spotsRemaining": null,
    "cover": "https://images.lumacdn.com/uploads/j8/acd0a5df-09bb-4f70-9826-088a8e7e8ad2.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-gvGTdF1f7teHGlj",
+   "title": "CITRIS Tech Policy Conversation: Governing AI Safety, Catastrophic Risk, and Public Harms",
+   "url": "https://lu.ma/j3n6r0hy",
+   "start": "2026-12-09T00:00:00.000Z",
+   "end": "2026-12-09T02:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Berkeley",
+   "venueHidden": false,
+   "address": "Sutardja Dai Hall",
+   "lat": 37.8750267,
+   "lon": -122.25831389999998,
+   "guests": 0,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "CITRIS and the Banatao Institute",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/ic/d9fae2cd-63a9-41c8-925e-334e02881f50.jpg",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-vVAHkZaO4DDB16i",
+   "title": "🌐EV/AV Meetup - Robotaxi new market expansion policy",
+   "url": "https://lu.ma/tco564ea",
+   "start": "2026-12-09T01:00:00.000Z",
+   "end": "2026-12-09T02:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "9Zero Climate Innovation Hub",
+   "lat": 37.793407,
+   "lon": -122.400844,
+   "guests": 34,
+   "calendar": "9Zero - San Francisco",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "9Zero",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Josie-Dee Li",
+     "verified": false,
+     "bio": "EV/AV product"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 41,
+   "cover": "https://images.lumacdn.com/uploads/on/8660f120-63a4-4826-9561-5b8ec632480a.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-06Tzi1j2ffqRt8t",
+   "title": "Agentic AI in the Wild: Software Factory Engineering",
+   "url": "https://lu.ma/mobsaf60",
+   "start": "2026-12-09T01:00:00.000Z",
+   "end": "2026-12-09T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Bright Data",
+   "lat": 37.7816889,
+   "lon": -122.3908867,
+   "guests": 0,
+   "calendar": "Qodo Dev Community",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Dana Fine",
+     "verified": false,
+     "bio": "Community Manager at Qodo. Previously a GitHub Star and CNCF Ambassador. Passionate about connecting people, open source, and AI."
+    },
+    {
+     "name": "Bright Data",
+     "verified": false,
+     "bio": "Bright Data powers agentic web access and LLM/AI training. Trusted by leading AI labs, Fortune 500s, and 20,000+ customers."
+    },
+    {
+     "name": "Jamil | NVIDIA",
+     "verified": false,
+     "bio": "NVIDIA Developer Community Team"
+    },
+    {
+     "name": "Sahar Mor (Bond AI)",
+     "verified": false,
+     "bio": "-> Running Bond AI - 150k AI operators and founders across SF, NY, SEA, and Europe bondcommunity.ai\n-> Writing @ aitidbits.ai\n-> ex-Stripe"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 226,
+   "cover": "https://images.lumacdn.com/uploads/rx/c268c695-de78-4789-ab16-2a8919e13a22.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-vHxOoBYb7TCrLkl",
+   "title": "Agentic + AI Observability Meetup SF",
+   "url": "https://lu.ma/Agentic_AI_12-8",
+   "start": "2026-12-09T01:00:00.000Z",
+   "end": "2026-12-09T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.788951231464786,
+   "lon": -122.39940095110407,
+   "guests": 0,
+   "calendar": "Agentic + AI Observability",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Brooke Contreras",
+     "verified": false,
+     "bio": "DevRel | Community Program Manager"
+    },
+    {
+     "name": "Yufa Li",
+     "verified": false,
+     "bio": "Community Program Manager"
+    },
+    {
+     "name": "Daniel Liden",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Jules Damji",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 181,
+   "cover": "https://images.lumacdn.com/uploads/rw/681bd56c-022c-46b6-bcfa-b873d352ec89.jpg",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-tZ9NpBBeCU2STAL",
+   "title": "Agentic AI Year in Review",
+   "url": "https://lu.ma/veyokv1b",
+   "start": "2026-12-09T01:00:00.000Z",
+   "end": "2026-12-09T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "GitHub",
+   "lat": 37.7822664,
+   "lon": -122.39116439999998,
+   "guests": 141,
+   "calendar": "Microsoft Foundry Live",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Arte Merritt",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 239,
+   "cover": "https://images.lumacdn.com/uploads/fo/bb996252-1b06-4598-b468-c7bc668c58b4.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-Mv0pthzQNO8EAaj",
+   "title": "Claude Community x Apify | Claude Holiday Build Day",
+   "url": "https://lu.ma/claudesf",
+   "start": "2026-12-09T01:00:00.000Z",
+   "end": "2026-12-09T06:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.772127821974955,
+   "lon": -122.42276705742744,
+   "guests": 0,
+   "calendar": "Claude Community Events",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Ricardo Lira de la Vega",
+     "verified": false,
+     "bio": "AI | Claude Ambassador"
+    },
+    {
+     "name": "Petros Hong",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Dhruv Kanetkar",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 182,
+   "cover": "https://images.lumacdn.com/uploads/mm/7cbd28c9-8a04-40b4-b648-3f6f59981e56.png",
+   "feeds": [
+    "cat-ai",
+    "discplace-BDj7GNbGlsF7Cka"
+   ]
+  },
+  {
+   "id": "evt-d1WNGiuCDE1SyBm",
+   "title": "HackwithBay 5.0",
+   "url": "https://lu.ma/yjbn39ov",
+   "start": "2026-12-09T01:00:00.000Z",
+   "end": "2026-12-09T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.79123509795109,
+   "lon": -122.40040456022085,
+   "guests": 0,
+   "calendar": "Devnovate",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Aviral",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "AWS Builder Loft",
+     "verified": false,
+     "bio": "https://builder.aws.com/connect/events?tab=discover&tag=builder-loft-SF\nRequired: 18+, Valid Physical ID, Non-ADA vehicles NOT allowed."
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/31/5016e8b4-b717-4cec-8f7d-d23e15ba5d58.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-JvUEZHh03jVK7OJ",
+   "title": "Mahjong Party for AI Builders",
+   "url": "https://lu.ma/l791c5v1",
+   "start": "2026-12-09T01:00:00.000Z",
+   "end": "2026-12-09T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.76541005974703,
+   "lon": -122.38962576391476,
+   "guests": 53,
+   "calendar": "Workato Community",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Leila Rishniw, Workato",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 122,
+   "cover": "https://images.lumacdn.com/uploads/yl/20f2bbfe-4030-4d45-882b-6ece7b711ba9.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-kxgbnGQtFiJfcXp",
+   "title": "Resting Pitch Face | Women Building the Future of AI 🚀",
+   "url": "https://lu.ma/4ck9r72g",
+   "start": "2026-12-09T01:00:00.000Z",
+   "end": "2026-12-09T04:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.77921067768796,
+   "lon": -122.4242970519144,
+   "guests": 0,
+   "calendar": "Generationship",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Michelle Yi",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Rachel Chalmers",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Heavybit",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Arpiné Arakelyan",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Chad Metcalf",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Aggie Krajewska",
+     "verified": false,
+     "bio": "I help founders scale to Silicon Valley - from positioning and access to real momentum in the Bay Area."
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/eu/72322cc0-9a00-4ae2-ac42-1f4d9d817458.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-y3OX1S9SToWZ7mU",
+   "title": "The AI Workforce Summit | San Francisco",
+   "url": "https://lu.ma/bsjgl58l",
+   "start": "2026-12-09T01:00:00.000Z",
+   "end": "2026-12-09T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "532 Market St",
+   "lat": 37.7905863,
+   "lon": -122.40033319999998,
+   "guests": 0,
+   "calendar": "Syrena Network",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Aziz",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 513,
+   "cover": "https://images.lumacdn.com/uploads/yn/93d82bdc-2aa3-4c33-9fcb-068956519cc5.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-Y6w2FiEUyULwIBr",
+   "title": "Stream Processing Meetup",
+   "url": "https://lu.ma/cl8xveye",
+   "start": "2026-12-09T01:30:00.000Z",
+   "end": "2026-12-09T04:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Sunnyvale",
+   "venueHidden": false,
+   "address": "1000 W Maude Ave",
+   "lat": 37.3933412,
+   "lon": -122.04382199999999,
+   "guests": 97,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Sanskriti Gupta",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Neha Kunjal",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Weiqing Yang",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Ankitha Gavinolla",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Becket Qin",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/jb/387c7b1e-b1f5-432c-8a5a-8dc052cec0f3.jpg",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-WH1CkY7VgGWDHct",
+   "title": "Daytona AI Builders - SF, December 2026",
+   "url": "https://lu.ma/ai-builders-sf-dec",
+   "start": "2026-12-09T01:30:00.000Z",
+   "end": "2026-12-09T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.78429286747508,
+   "lon": -122.3914322330391,
+   "guests": 313,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Daytona",
+     "verified": false,
+     "bio": "Daytona is secure and elastic cloud infrastructure built for autonomous agents."
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 287,
+   "cover": "https://images.lumacdn.com/uploads/py/e7cdd722-9e90-463c-8391-d4e3a3effbc2.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-TziBc8jm3zq2g9X",
+   "title": "Graduation / Startup Showcase for Alchemist - Silkroad x Silicon Valley Residency (SVR) 2026 🚀",
+   "url": "https://lu.ma/alchemistsilkroadshowcase",
+   "start": "2026-12-09T01:30:00.000Z",
+   "end": "2026-12-09T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Menlo Park",
+   "venueHidden": false,
+   "address": "Silkroad Innovation Hub",
+   "lat": 37.452273999999996,
+   "lon": -122.1864449,
+   "guests": 8,
+   "calendar": "Silkroad Innovation Hub",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Zaynab Atabaeva",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Asset Abdualiyev",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Aikumis Seksenbayeva",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Shokhrukh Ibragimov",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Natasha Lowery-Lewis",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Nilufar Majidova",
+     "verified": false,
+     "bio": "Project Ops Manager at Silkroad Innovation Hub"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/et/237d2c89-7ffd-432a-852d-837fc78535a4.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-EZ1pCeJYdWGKI9Z",
+   "title": "scrappy sessions (AI x consumer)",
+   "url": "https://lu.ma/fx8s59o4",
+   "start": "2026-12-09T01:30:00.000Z",
+   "end": "2026-12-09T03:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.77945152273901,
+   "lon": -122.39496908674614,
+   "guests": 3,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Catherine Reller",
+     "verified": false,
+     "bio": "Investor @True"
+    },
+    {
+     "name": "Keerthi Nalabotu",
+     "verified": false,
+     "bio": "investing & building @ true ventures"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/ae/ce3483fe-1652-485a-ac81-ef5c03aebf3f.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-K93ojlyaBjQXEo9",
+   "title": "State of Models by OpenRouter",
+   "url": "https://lu.ma/openro-3gcd",
+   "start": "2026-12-09T01:30:00.000Z",
+   "end": "2026-12-09T04:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "The Melody of San Francisco",
+   "lat": 37.797436399999995,
+   "lon": -122.4123181,
+   "guests": 0,
+   "calendar": "OpenRouter Events",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "OpenRouter",
+     "verified": false,
+     "bio": "Largest real-world exchange for AI inference: 400+ models, 60+ providers, and 25T tokens routed weekly."
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 434,
+   "cover": "https://images.lumacdn.com/uploads/t8/5b6ad824-a27e-4398-aacd-f97bc9fd1cfa.png",
+   "feeds": [
+    "cat-ai",
+    "discplace-BDj7GNbGlsF7Cka"
+   ]
+  },
+  {
+   "id": "evt-J6zurInL43MdRBI",
+   "title": "All I Want for Christmas is Pipeline",
+   "url": "https://lu.ma/sqm7a0c6",
+   "start": "2026-12-09T02:00:00.000Z",
+   "end": "2026-12-09T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Amador Club",
+   "lat": 37.7945463,
+   "lon": -122.4029353,
+   "guests": 33,
+   "calendar": "Multiply",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Catherine Belyakov",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Lowrie Hilladakis",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Matt Jayson",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 167,
+   "cover": "https://images.lumacdn.com/uploads/l5/66c9507d-5e24-4576-a109-abfe938b2d9a.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-qaUakZAF98iDzDM",
+   "title": "IB Holiday Party 🎄🚀✨",
+   "url": "https://lu.ma/ib-holiday26",
+   "start": "2026-12-09T02:00:00.000Z",
+   "end": "2026-12-09T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Fremont",
+   "venueHidden": false,
+   "address": "Innovate Bay",
+   "lat": 37.4855926,
+   "lon": -121.92865110000001,
+   "guests": 112,
+   "calendar": "Innovate Bay",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Innovate Bay",
+     "verified": false,
+     "bio": "Innovate Bay is a founder-first community helping startups go from idea to growth with mentorship, connections, and real-world support."
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 288,
+   "cover": "https://images.lumacdn.com/uploads/br/4cea647f-2063-4618-a9eb-ccc45153cec9.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-DxtZzZf295IoKZw",
+   "title": "Low-Key Data Happy Hour - San Francisco",
+   "url": "https://lu.ma/p2ll7zrd",
+   "start": "2026-12-09T02:00:00.000Z",
+   "end": "2026-12-09T04:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Golden Gate Tap Room",
+   "lat": 37.788974,
+   "lon": -122.408685,
+   "guests": 30,
+   "calendar": "Low-Key Data Happy Hour - San Francisco",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Paul Dudley",
+     "verified": false,
+     "bio": "Co-Founder of Streamkap, Surfer, Mountain Biker "
+    },
+    {
+     "name": "Tony Fancher",
+     "verified": false,
+     "bio": "Director, Data Products at Securly"
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 170,
+   "cover": "https://images.unsplash.com/photo-1558210598-89ba75b1724e?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHw0Mnx8aGFuZ2luZyUyMG91dCUyMGluJTIwYSUyMHB1YnxlbnwwfHx8fDE3MTgzMTQxNTB8Mg&ixlib=rb-4.0.3&q=80&w=1080",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-mRpNCT9k49O6t7a",
+   "title": "New Ground: Global Women Founders Pitch, Demo and Networking Event",
+   "url": "https://lu.ma/ejp6gyn3",
+   "start": "2026-12-09T02:00:00.000Z",
+   "end": "2026-12-09T04:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.79554200691652,
+   "lon": -122.39519534412514,
+   "guests": 0,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "The Expat Woman",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Daria Tsvenger",
+     "verified": false,
+     "bio": "I work in tech, make films and create funny-introspective content 💛"
+    },
+    {
+     "name": "Nyna Caputi",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Sisters Female Founders Initiative",
+     "verified": false,
+     "bio": "Empowering Female Founders Through Community, Capital & Collaboration✨"
+    }
+   ],
+   "free": false,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 56,
+   "cover": "https://images.lumacdn.com/uploads/qr/2c2b93ba-e2fa-44a9-b3e7-955797b7c4b6.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-SNH2Hry4ZHn578G",
+   "title": "Durable AI Demo Night w/ Temporal and Corgi",
+   "url": "https://lu.ma/durable-ai-demo-night",
+   "start": "2026-12-09T02:00:00.000Z",
+   "end": "2026-12-09T03:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.79140031779675,
+   "lon": -122.40642840840728,
+   "guests": 56,
+   "calendar": "Temporal Community",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Temporal Team",
+     "verified": false,
+     "bio": "Here's where you can find Temporal or Temporal-hosted events!"
+    },
+    {
+     "name": "Jeanette Li",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Melissa Herrera",
+     "verified": false,
+     "bio": "devrel @ temporalio | creator | matcha latte aficionado"
+    },
+    {
+     "name": "Sahar Mor (Bond AI)",
+     "verified": false,
+     "bio": "-> Running Bond AI - 150k AI operators and founders across SF, NY, SEA, and Europe bondcommunity.ai\n-> Writing @ aitidbits.ai\n-> ex-Stripe"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 144,
+   "cover": "https://images.lumacdn.com/uploads/hk/50bad26d-8f71-4c83-9a41-c4241ee94255.jpg",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-mnR2cIf4lidFKYn",
+   "title": "GTM Series #05: Jason Lemkin, SaaStr AI",
+   "url": "https://lu.ma/gtm-series-jason-lemkin",
+   "start": "2026-12-09T02:00:00.000Z",
+   "end": "2026-12-09T04:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.782732663078086,
+   "lon": -122.40121165916865,
+   "guests": 0,
+   "calendar": "Granola",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Ava Ghilarducci",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 100,
+   "cover": "https://images.lumacdn.com/uploads/i8/f0f73b7e-842f-48c5-ba1d-85f5c032a0e6.png",
+   "feeds": [
+    "cat-ai",
+    "discplace-BDj7GNbGlsF7Cka"
+   ]
+  },
+  {
+   "id": "evt-ZC6ldS4K96WlY8c",
+   "title": "Hedge West SF December 2026 Meetup",
+   "url": "https://lu.ma/oea93jer",
+   "start": "2026-12-09T02:00:00.000Z",
+   "end": "2026-12-09T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "House of AI",
+   "lat": 37.774522999999995,
+   "lon": -122.40312300000001,
+   "guests": 77,
+   "calendar": "HedgeWestSF",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Aloke Prabhakar",
+     "verified": false,
+     "bio": "CEO at Novum Cove Capital Management and HedgeWestSF sponsor"
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/fd/63bbb291-1e34-4b6a-afc5-0b8c1bc23011.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-DkNYERnxWr5N8uD",
+   "title": "Intelligence and Consciousness in AI and Children w/ Dr. Alison Gopnik",
+   "url": "https://lu.ma/imqcz5f6",
+   "start": "2026-12-09T02:00:00.000Z",
+   "end": "2026-12-09T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Berkeley",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.86899902723156,
+   "lon": -122.26685695572945,
+   "guests": 0,
+   "calendar": "Berkeley Gateway Accelerator",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "berkeley gateway accelerator",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Matt Rappaport",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 105,
+   "cover": "https://images.lumacdn.com/uploads/bv/a88b019c-38ff-44c2-9366-07f7637450e9.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-aQ6Gs2je3ZNl03z",
+   "title": "Level Up Your Phone Agent",
+   "url": "https://lu.ma/8230c4ud",
+   "start": "2026-12-09T02:00:00.000Z",
+   "end": "2026-12-09T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "505 Howard St",
+   "lat": 37.7882676,
+   "lon": -122.3961811,
+   "guests": 97,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "dana",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Vitali Korezki",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Sahar Mor (Bond AI)",
+     "verified": false,
+     "bio": "-> Running Bond AI - 150k AI operators and founders across SF, NY, SEA, and Europe bondcommunity.ai\n-> Writing @ aitidbits.ai\n-> ex-Stripe"
+    },
+    {
+     "name": "Deepgram Events",
+     "verified": false,
+     "bio": "Speak to what's possible."
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/og/72b62217-4673-40fa-af6e-a5dbcd40edf7.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-hBBNCPsKDmEDswh",
+   "title": "Physical AI After Hours ·IEEE-RAS Humanoids",
+   "url": "https://lu.ma/ir5agumz",
+   "start": "2026-12-09T02:00:00.000Z",
+   "end": "2026-12-09T04:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Mountain View",
+   "venueHidden": false,
+   "address": "Circuit Launch",
+   "lat": 37.4029431,
+   "lon": -122.049944,
+   "guests": 10,
+   "calendar": "Circuit Launch Calendar",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Circuit Launch",
+     "verified": false,
+     "bio": "Circuit Launch is a community of robotics, AI, hardware electronics entrepreneurs."
+    },
+    {
+     "name": "Axis Connect",
+     "verified": false,
+     "bio": "AXIS Connect is the bridge between Asia's robotics and physical-AI builders and Silicon Valley's hardware ecosystem."
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/1y/5f5ce901-20c6-4001-93cc-982645ffaaa0.jpg",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-8P2HcZL4SPgYlQG",
+   "title": "Private Dinner: AI in Property Management and Accounting",
+   "url": "https://lu.ma/6gcbn4tf",
+   "start": "2026-12-09T02:00:00.000Z",
+   "end": "2026-12-09T06:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Che Fico",
+   "lat": 37.7773909,
+   "lon": -122.43814599999999,
+   "guests": 7,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Jon Hershman",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Josiah Tsui",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Brian",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 23,
+   "cover": "https://images.unsplash.com/photo-1639873179448-2e7eb329d3aa?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwyMnx8YnVzaW5lc3MlMjBkaW5uZXJ8ZW58MHx8fHwxNzkyNTk0MjYxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-JOGuGgLVXZmWSjY",
+   "title": "Springcraft Robotics Mixer",
+   "url": "https://lu.ma/xo9aizvt",
+   "start": "2026-12-09T02:00:00.000Z",
+   "end": "2026-12-09T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Mission Robotics",
+   "lat": 37.7602256,
+   "lon": -122.412201,
+   "guests": 82,
+   "calendar": "Springcraft",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Tom Emrich",
+     "verified": false,
+     "bio": "Building the platform for physical AI at Springcraft"
+    },
+    {
+     "name": "Mattie Fairchild",
+     "verified": false,
+     "bio": "Robot Queen @ Mission Robotics"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 168,
+   "cover": "https://images.lumacdn.com/uploads/57/19627a94-1e5c-40a7-bfd8-29793dc4bab2.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-hPOXrlvAWNUu3X8",
+   "title": "The Stack: AI Infra & Agents Demo Night",
+   "url": "https://lu.ma/walnut-cmx0",
+   "start": "2026-12-09T02:00:00.000Z",
+   "end": "2026-12-09T04:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.789663112185046,
+   "lon": -122.40276427073582,
+   "guests": 0,
+   "calendar": "Walnut Salon",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Walnut AI",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Nicole",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Querit",
+     "verified": false,
+     "bio": "Web Search API designed for AI"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/3a/5d484246-732a-4547-9bf3-b5d1f6dbc788.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-C1ROFcigsEEcIfj",
+   "title": "HR Leaders Dinner",
+   "url": "https://lu.ma/jjwc41kv",
+   "start": "2026-12-09T02:15:00.000Z",
+   "end": "2026-12-09T04:45:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "The Happy Crane",
+   "lat": 37.7774909,
+   "lon": -122.42330030000001,
+   "guests": 0,
+   "calendar": "Windmill",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Nicole Alonso",
+     "verified": false,
+     "bio": "Head of Growth at Windmill"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/ow/67170964-5edf-4e01-808c-0316c7ffec96.jpg",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-gtpB7dB6P2GNmqp",
+   "title": "JFE SF Startup & Tech Hanukkah Mixer",
+   "url": "https://lu.ma/31ejhdq7",
+   "start": "2026-12-09T02:30:00.000Z",
+   "end": "2026-12-09T05:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.79056672473138,
+   "lon": -122.40585542171662,
+   "guests": 0,
+   "calendar": "JFE Calendar",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Michal Tavrovsky",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "JFE Network",
+     "verified": false,
+     "bio": "Founded in SF in '09, JFE Network is a leading organization that supports Jewish innovation and tech entrepreneurship."
+    },
+    {
+     "name": "Daniel Cohen",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": false,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/1b/529b8de2-3373-4be7-9449-753d526448a0.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-3qpFC9VRzWkpbps",
+   "title": "OpenOakland - Civic Tech for the Community",
+   "url": "https://lu.ma/a6993ixv",
+   "start": "2026-12-09T02:30:00.000Z",
+   "end": "2026-12-09T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Oakland",
+   "venueHidden": false,
+   "address": "1 Frank H. Ogawa Plaza",
+   "lat": 37.8050974,
+   "lon": -122.2718614,
+   "guests": 19,
+   "calendar": "OpenOakland",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "OpenOakland",
+     "verified": false,
+     "bio": "OpenOakland is a volunteer-driven civic technology organization founded in 2012."
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 31,
+   "cover": "https://images.lumacdn.com/event-covers/43/a0127245-2045-48f0-a011-1db66f0f44b2.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-V7eqrX8iLhX06du",
+   "title": "The Next Version: A Dinner for Exceptional Founders (SF)",
+   "url": "https://lu.ma/the-next-version-2026",
+   "start": "2026-12-09T02:30:00.000Z",
+   "end": "2026-12-09T05:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.79922211991814,
+   "lon": -122.39690688331896,
+   "guests": 0,
+   "calendar": "Unicorner",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Unicorner",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Mercury",
+     "verified": false,
+     "bio": "Mercury is the fintech that gives entrepreneurs a single product for everything they want to accomplish with their money."
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/17/d1ed462f-d4bb-44f9-96d4-713a36965566.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-YMWKzeaAIxfudxE",
+   "title": "Kim Morrison at the SF Lean Meetup",
+   "url": "https://lu.ma/80dyt63h",
+   "start": "2026-12-09T03:00:00.000Z",
+   "end": "2026-12-09T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Mox",
+   "lat": 37.7708552,
+   "lon": -122.4199593,
+   "guests": 22,
+   "calendar": "SF Lean Meetup",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Adi Baradwaj",
+     "verified": false,
+     "bio": "Founder of https://astra.markets. Previously at Alameda Research, Google, and UC Berkeley EECS"
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-11.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-0kOrONyoiK4tRXm",
+   "title": "Do I Want Kids? A Psychology-Based Guide to Figuring It Out",
+   "url": "https://lu.ma/iv035jpu",
+   "start": "2026-12-09T03:00:00.000Z",
+   "end": "2026-12-09T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "The Faight Collective",
+   "lat": 37.7719923,
+   "lon": -122.42996919999999,
+   "guests": 78,
+   "calendar": "Big Brain Lectures - Bay Area",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Big Brain Bay Area",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": false,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 74,
+   "cover": "https://images.lumacdn.com/uploads/rh/18c68fd2-a616-4bc5-94c3-ec57a9addd36.png",
+   "feeds": [
+    "discplace-BDj7GNbGlsF7Cka"
+   ]
+  },
+  {
+   "id": "evt-NbbBSbuo8ARg3TK",
+   "title": "Hardware Hack Night & Fixit Clinic",
+   "url": "https://lu.ma/n6ymj6f0",
+   "start": "2026-12-09T03:30:00.000Z",
+   "end": "2026-12-09T07:45:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Oakland",
+   "venueHidden": false,
+   "address": "sudoroom",
+   "lat": 37.8350548,
+   "lon": -122.2642563,
+   "guests": 7,
+   "calendar": "SudoRoom",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Romy Ilano",
+     "verified": false,
+     "bio": "Let’s build!"
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/aw/2e444af2-fb79-488b-8825-4d8be94b658f.jpg",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-qYgIBxaZoA9w99O",
+   "title": "AI INFRA SUMMIT 6",
+   "url": "https://lu.ma/aiinfra6",
+   "start": "2026-12-09T16:30:00.000Z",
+   "end": "2026-12-10T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.74697745443855,
+   "lon": -122.38586390537102,
+   "guests": 0,
+   "calendar": "Ignite Community",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Ylla Chavez",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Bill Barry",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Brandon Omoregie",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Serena Yu",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Troy Runsten",
+     "verified": false,
+     "bio": "Events Director @ IgniteGTM"
+    },
+    {
+     "name": "Gracelyn Pham",
+     "verified": false,
+     "bio": "Revenue & Relationships Director at IgniteGTM. I connect the builders of Al infrastructure with the partners and communities that help them."
+    },
+    {
+     "name": "Sarah Kumar",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": false,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 1149,
+   "cover": "https://images.lumacdn.com/uploads/de/272446ba-7daa-45a9-b648-696220a03936.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-kSrawMOD58DOkjJ",
+   "title": "[SF] AI Builder Tour with Bluehost, $30000 awards",
+   "url": "https://lu.ma/mw8tgeah",
+   "start": "2026-12-09T17:00:00.000Z",
+   "end": "2026-12-10T01:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.787180301394876,
+   "lon": -122.41901030852728,
+   "guests": 0,
+   "calendar": "AICamp",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "AICamp admin",
+     "verified": false,
+     "bio": "building AICamp"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/de/747a7f41-3ab8-4289-bbe3-c2540b07e65e.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-xHxODt6acRReMZn",
+   "title": "INFERENCE: DECEMBER // Cowork & Chill 🧑‍💻☕️",
+   "url": "https://lu.ma/3jjp66rs",
+   "start": "2026-12-09T22:00:00.000Z",
+   "end": "2026-12-10T02:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "8 California St floor 2",
+   "lat": 37.7939022,
+   "lon": -122.3966443,
+   "guests": 0,
+   "calendar": "Inference.net",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Victoria Liao",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Sam Hogan",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/pg/5c452fda-49f9-4753-a97f-2fdf20c71661.gif",
    "feeds": [
     "cat-tech"
    ]
