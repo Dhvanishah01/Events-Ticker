@@ -1,119 +1,7 @@
 {
- "fetchedAt": "2026-12-22T19:51:57.921Z",
- "count": 35,
+ "fetchedAt": "2026-12-23T19:31:11.951Z",
+ "count": 41,
  "events": [
-  {
-   "id": "evt-Ha0w9tYSvWWOuhs",
-   "title": "ARENA (Technical AI Safety) Study Group",
-   "url": "https://lu.ma/wn0cvtvh",
-   "start": "2026-12-23T01:30:00.000Z",
-   "end": "2026-12-23T03:30:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": false,
-   "address": "Mox",
-   "lat": 37.7708552,
-   "lon": -122.4199593,
-   "guests": 42,
-   "calendar": null,
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Will Ye",
-     "verified": false,
-     "bio": null
-    },
-    {
-     "name": "Adi Baradwaj",
-     "verified": false,
-     "bio": "Founder of https://astra.markets. Previously at Alameda Research, Google, and UC Berkeley EECS"
-    }
-   ],
-   "free": true,
-   "requireApproval": false,
-   "soldOut": true,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": 0,
-   "cover": "https://images.lumacdn.com/uploads/ch/fb186145-34a0-4591-8932-b953fbd53571.webp",
-   "feeds": [
-    "cat-ai"
-   ]
-  },
-  {
-   "id": "evt-9V3BUqcy2G0cbmG",
-   "title": "Short Timelines Impact Night: Reach-out-athon to Frontier Lab Friends",
-   "url": "https://lu.ma/aisafety-j26o",
-   "start": "2026-12-23T02:30:00.000Z",
-   "end": "2026-12-23T04:30:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": false,
-   "address": "Mox",
-   "lat": 37.7708552,
-   "lon": -122.4199593,
-   "guests": 212,
-   "calendar": "AI Safety San Francisco",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Jen Ba",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "j",
-     "verified": false,
-     "bio": ""
-    }
-   ],
-   "free": true,
-   "requireApproval": false,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": null,
-   "cover": "https://images.lumacdn.com/uploads/is/721df839-2179-4c8e-8d1f-a9b5e81051fa.png",
-   "feeds": [
-    "cat-ai"
-   ]
-  },
-  {
-   "id": "evt-vubbmpqKL47WG3B",
-   "title": "Hardware Hack Night & Fixit Clinic",
-   "url": "https://lu.ma/wriyhhpc",
-   "start": "2026-12-23T03:30:00.000Z",
-   "end": "2026-12-23T07:45:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "Oakland",
-   "venueHidden": false,
-   "address": "sudoroom",
-   "lat": 37.8350548,
-   "lon": -122.2642563,
-   "guests": 22,
-   "calendar": "SudoRoom",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Romy Ilano",
-     "verified": false,
-     "bio": "Let’s build!"
-    }
-   ],
-   "free": true,
-   "requireApproval": false,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": null,
-   "cover": "https://images.lumacdn.com/uploads/aw/2e444af2-fb79-488b-8825-4d8be94b658f.jpg",
-   "feeds": [
-    "cat-tech"
-   ]
-  },
   {
    "id": "evt-hmJR3idtuKlJK8f",
    "title": "Personal AI Agents Builders Meetup # 8",
@@ -127,7 +15,7 @@
    "address": null,
    "lat": 37.78843716559508,
    "lon": -122.41099128081761,
-   "guests": 76,
+   "guests": 110,
    "calendar": "SF Personal AI Agents",
    "calendarVerified": false,
    "hosts": [
@@ -183,40 +71,6 @@
    ]
   },
   {
-   "id": "evt-BmZ7qDDECT5dQ3d",
-   "title": "AI Tech & Startup Night — San Francisco",
-   "url": "https://lu.ma/l3hjobxa",
-   "start": "2026-12-24T02:00:00.000Z",
-   "end": "2026-12-24T05:00:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": true,
-   "address": null,
-   "lat": 37.79288015035123,
-   "lon": -122.4184618285933,
-   "guests": 13,
-   "calendar": "NOMAD STARTUP & INVESTOR EVENTS",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "NomadGlobalHub",
-     "verified": false,
-     "bio": ""
-    }
-   ],
-   "free": false,
-   "requireApproval": false,
-   "soldOut": true,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": 47,
-   "cover": "https://images.lumacdn.com/uploads/f7/89e22538-49b0-459b-b1d7-587edb88bc4c.png",
-   "feeds": [
-    "cat-ai"
-   ]
-  },
-  {
    "id": "evt-Rkw6CPpORrgDO7t",
    "title": "Connecting with ai founders, VCs and angels - A Friendbanq AI event!",
    "url": "https://lu.ma/1zpw79rw",
@@ -229,7 +83,7 @@
    "address": null,
    "lat": 37.788312872167964,
    "lon": -122.39845773279225,
-   "guests": 86,
+   "guests": 135,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -251,40 +105,6 @@
    ]
   },
   {
-   "id": "evt-cRDwfiIIYsXlrVg",
-   "title": "Pitch & Run San Francisco",
-   "url": "https://lu.ma/3q3r3ptq",
-   "start": "2026-12-24T02:30:00.000Z",
-   "end": "2026-12-24T04:30:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": false,
-   "address": "Willie Mays Gate",
-   "lat": 37.7781411,
-   "lon": -122.3909379,
-   "guests": 31,
-   "calendar": "Viviana Hurtado Pitch & Run SF",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Viviana Hurtado",
-     "verified": false,
-     "bio": "Runner. Doggo. Familia. Proud daughter of immigrants. CPG Startup. Founder."
-    }
-   ],
-   "free": true,
-   "requireApproval": true,
-   "soldOut": false,
-   "waitlist": true,
-   "nearCapacity": false,
-   "spotsRemaining": 0,
-   "cover": "https://images.lumacdn.com/event-covers/3v/939026b3-7bd7-412c-a47a-873efa862815",
-   "feeds": [
-    "cat-tech"
-   ]
-  },
-  {
    "id": "evt-FziNJCKia6UUayK",
    "title": "Startup Pitch Events San Francisco: 5 Founders on Stage",
    "url": "https://lu.ma/1bdcgki1",
@@ -297,7 +117,7 @@
    "address": "Rick & Roxy's",
    "lat": 37.7996063,
    "lon": -122.43663210000001,
-   "guests": 23,
+   "guests": 28,
    "calendar": "Ascent Valley Community Events",
    "calendarVerified": false,
    "hosts": [
@@ -409,7 +229,7 @@
    "address": null,
    "lat": 37.78780730179559,
    "lon": -122.39724246810826,
-   "guests": 49,
+   "guests": 181,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -444,7 +264,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 51,
+   "spotsRemaining": 219,
    "cover": "https://images.lumacdn.com/uploads/rn/bc92ac84-6f5b-4361-b3ef-b13e2135534b.jpg",
    "feeds": [
     "cat-tech"
@@ -463,7 +283,7 @@
    "address": "Yaseen Burlingame Center",
    "lat": 37.5993068,
    "lon": -122.3740681,
-   "guests": 27,
+   "guests": 28,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -551,7 +371,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 16,
+   "spotsRemaining": 11,
    "cover": "https://images.lumacdn.com/uploads/hv/9ec681dc-43cb-4609-9d80-86f0b68c6168.jpg",
    "feeds": [
     "cat-tech"
@@ -577,7 +397,7 @@
     {
      "name": "Elaine Yang",
      "verified": false,
-     "bio": "Elaine Yang-Faraday Future Business Head"
+     "bio": "Elaine Yang-Faraday Future( FF Robotics( Nasdaq: FFR)  Business Head,EX VC& PE fund investor, Ex bytedance&Ctrip"
     },
     {
      "name": "Coco Wang",
@@ -588,9 +408,9 @@
    "free": true,
    "requireApproval": true,
    "soldOut": false,
-   "waitlist": false,
+   "waitlist": true,
    "nearCapacity": false,
-   "spotsRemaining": null,
+   "spotsRemaining": 0,
    "cover": "https://images.lumacdn.com/uploads/fa/ef327827-fe58-46a0-bd13-f7dd86d7ab19.jpg",
    "feeds": [
     "cat-ai"
@@ -609,7 +429,7 @@
    "address": "3200 Patrick Henry Dr",
    "lat": 37.395817799999996,
    "lon": -121.98578330000001,
-   "guests": 88,
+   "guests": 106,
    "calendar": "Breaking Models 🚨 AI Security",
    "calendarVerified": false,
    "hosts": [
@@ -687,7 +507,7 @@
    "address": "921 Washington St",
    "lat": 37.8019902,
    "lon": -122.2743559,
-   "guests": 42,
+   "guests": 48,
    "calendar": "the MADE (museum of art and digital entertainment)",
    "calendarVerified": false,
    "hosts": [
@@ -719,6 +539,40 @@
    ]
   },
   {
+   "id": "evt-J6Wedsc9iaflsJa",
+   "title": "WIP SF End of year picnic",
+   "url": "https://lu.ma/15voljry",
+   "start": "2026-12-29T23:00:00.000Z",
+   "end": "2026-12-30T01:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Golden Gate Park",
+   "lat": 37.7689203,
+   "lon": -122.482977,
+   "guests": 8,
+   "calendar": "Women in Product, San Francisco Chapter",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Alison Ostendorf",
+     "verified": false,
+     "bio": "Designer and serial filler of user experience gaps."
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/im/ef8ca0da-0ab8-4c2c-8d86-668eff918418.jpg",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
    "id": "evt-KUdfJrYwlFFDqWJ",
    "title": "Hardware Hack Night & Fixit Clinic",
    "url": "https://lu.ma/08tivqwt",
@@ -731,7 +585,7 @@
    "address": "sudoroom",
    "lat": 37.8350548,
    "lon": -122.2642563,
-   "guests": 11,
+   "guests": 12,
    "calendar": "SudoRoom",
    "calendarVerified": false,
    "hosts": [
@@ -765,7 +619,7 @@
    "address": "Sports Basement Bryant Street",
    "lat": 37.767020699999996,
    "lon": -122.4109325,
-   "guests": 3,
+   "guests": 5,
    "calendar": "Second Brain",
    "calendarVerified": false,
    "hosts": [
@@ -833,7 +687,7 @@
    "address": null,
    "lat": 37.79802746585144,
    "lon": -122.39340173731402,
-   "guests": 11,
+   "guests": 12,
    "calendar": "San Francisco Bay Area Romanian Tech Events",
    "calendarVerified": false,
    "hosts": [
@@ -853,8 +707,42 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 19,
+   "spotsRemaining": 18,
    "cover": "https://images.lumacdn.com/uploads/gp/3a7faca1-794f-40a1-b07e-b87ed6cb029a.jpg",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-jszE9lVxps9axIB",
+   "title": "Pitch & Run San Francisco",
+   "url": "https://lu.ma/rk89o6rm",
+   "start": "2026-12-31T02:30:00.000Z",
+   "end": "2026-12-31T04:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Willie Mays Gate",
+   "lat": 37.7781411,
+   "lon": -122.3909379,
+   "guests": 19,
+   "calendar": "Viviana Hurtado Pitch & Run SF",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Viviana Hurtado",
+     "verified": false,
+     "bio": "Runner. Doggo. Familia. Proud daughter of immigrants. CPG Startup. Founder."
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 6,
+   "cover": "https://images.lumacdn.com/event-covers/3v/939026b3-7bd7-412c-a47a-873efa862815",
    "feeds": [
     "cat-tech"
    ]
@@ -872,7 +760,7 @@
    "address": "3200 Patrick Henry Dr suite 260",
    "lat": 37.451017,
    "lon": -121.9210195,
-   "guests": 14,
+   "guests": 18,
    "calendar": "HD Calendar",
    "calendarVerified": false,
    "hosts": [
@@ -911,7 +799,7 @@
    "address": "599 Fairchild Dr",
    "lat": 37.4029431,
    "lon": -122.049944,
-   "guests": 6,
+   "guests": 8,
    "calendar": "Circuit Launch Calendar",
    "calendarVerified": false,
    "hosts": [
@@ -941,7 +829,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 344,
+   "spotsRemaining": 342,
    "cover": "https://images.lumacdn.com/uploads/je/38e5f843-03df-4431-a832-81dff902bd13.jpg",
    "feeds": [
     "cat-tech"
@@ -960,7 +848,7 @@
    "address": null,
    "lat": 37.403549778216416,
    "lon": -122.04816146819233,
-   "guests": 83,
+   "guests": 102,
    "calendar": "Angel Launch",
    "calendarVerified": false,
    "hosts": [
@@ -994,7 +882,7 @@
    "address": "3200 Patrick Henry Dr suite 250",
    "lat": 37.395817799999996,
    "lon": -121.98578330000001,
-   "guests": 46,
+   "guests": 53,
    "calendar": "HD Calendar",
    "calendarVerified": false,
    "hosts": [
@@ -1061,7 +949,7 @@
    "address": "The Walt Disney Family Museum",
    "lat": 37.801378299999996,
    "lon": -122.45864309999999,
-   "guests": 32,
+   "guests": 36,
    "calendar": "Founders Running Club",
    "calendarVerified": false,
    "hosts": [
@@ -1100,7 +988,7 @@
    "address": "3200 Patrick Henry Dr suite 260",
    "lat": 37.451017,
    "lon": -121.9210195,
-   "guests": 13,
+   "guests": 17,
    "calendar": "Breaking Models 🚨 AI Security",
    "calendarVerified": false,
    "hosts": [
@@ -1168,7 +1056,7 @@
    "address": "Museum of Art and Digital Entertainment - (MADE)",
    "lat": 37.8019902,
    "lon": -122.2743559,
-   "guests": 65,
+   "guests": 87,
    "calendar": "the MADE (museum of art and digital entertainment)",
    "calendarVerified": false,
    "hosts": [
@@ -1253,8 +1141,85 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 60,
+   "spotsRemaining": 49,
    "cover": "https://images.lumacdn.com/uploads/u1/227b8a5d-5972-44ba-bcd0-f8d366d0001a.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-enAUcvzduMnPbya",
+   "title": "Imagine Space #1: Free Office Day at ImagineArt SF",
+   "url": "https://lu.ma/imagin-53ke",
+   "start": "2027-01-04T18:00:00.000Z",
+   "end": "2027-01-05T02:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "45 Belden Pl",
+   "lat": 37.791557,
+   "lon": -122.4039998,
+   "guests": 4,
+   "calendar": "ImagineArt",
+   "calendarVerified": false,
+   "hosts": [],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": true,
+   "spotsRemaining": 1,
+   "cover": "https://images.lumacdn.com/uploads/c7/266b6464-4761-4045-864c-2d7d3867610f.jpg",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-6IxIoI5vCXEif1m",
+   "title": "YC W27 Welcome Dinner",
+   "url": "https://lu.ma/ohje4slx",
+   "start": "2027-01-05T02:30:00.000Z",
+   "end": "2027-01-05T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Souvla",
+   "lat": 37.757722,
+   "lon": -122.38794959999998,
+   "guests": 0,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Jay",
+     "verified": false,
+     "bio": "Head of GTM @ LegalOS"
+    },
+    {
+     "name": "Rachel Asir",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Matthew Asir",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Claire Jutabha",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/go/ae9bd566-3b94-4506-993e-1b3eafec072b.png",
    "feeds": [
     "cat-tech"
    ]
@@ -1333,6 +1298,289 @@
    "nearCapacity": false,
    "spotsRemaining": null,
    "cover": "https://images.lumacdn.com/uploads/ot/1e4a2269-15ea-4ed8-84ae-ebe2e387b976.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-QMgxFFT32h1iOVi",
+   "title": "indie game dev coworking <3",
+   "url": "https://lu.ma/gpw3d0ll",
+   "start": "2027-01-05T20:00:00.000Z",
+   "end": "2027-01-06T02:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Oakland",
+   "venueHidden": false,
+   "address": "Museum of Art and Digital Entertainment - (MADE)",
+   "lat": 37.8019902,
+   "lon": -122.2743559,
+   "guests": 4,
+   "calendar": "the MADE (museum of art and digital entertainment)",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "the MADE (museum of art and digital entertainment)",
+     "verified": false,
+     "bio": "building the future of playable culture in oakland  ‧₊˚"
+    },
+    {
+     "name": "Kev Zettler",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Rachel Heleva",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/7i/a86eb4b4-74eb-4ddf-a4c4-bef2032d8b42.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-igxrEtktdeuxSSM",
+   "title": "Launch of the Efficient Intelligence Lab",
+   "url": "https://lu.ma/674mvt1t",
+   "start": "2027-01-05T21:00:00.000Z",
+   "end": "2027-01-06T03:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Stanford",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.426534350217445,
+   "lon": -122.178160843171,
+   "guests": 211,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Jackie Nguyen",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Amin Saberi",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": true,
+   "nearCapacity": false,
+   "spotsRemaining": 0,
+   "cover": "https://images.lumacdn.com/uploads/vl/4fa305cc-452e-492c-8372-af1a52df4b49.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-ED4swlbVLyV5ybK",
+   "title": "Your 2027,The Movie: AI Film Challenge",
+   "url": "https://lu.ma/osi8pp0w",
+   "start": "2027-01-05T23:30:00.000Z",
+   "end": "2027-01-06T03:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Sports Basement Bryant Street",
+   "lat": 37.767020699999996,
+   "lon": -122.4109325,
+   "guests": 28,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Redd",
+     "verified": false,
+     "bio": "AI Saas Builder； SEO； Vibe Coding"
+    },
+    {
+     "name": "Pollo AI",
+     "verified": false,
+     "bio": "Pollo AI is an all-in-one AI creation platform for creators and marketers."
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/vx/34628126-7f57-4b54-891b-a6bac951fba5.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-gJgtR75ybA7aMCh",
+   "title": "SWITE Product Builder Series Mixer",
+   "url": "https://lu.ma/b9egtpy7",
+   "start": "2027-01-06T01:00:00.000Z",
+   "end": "2027-01-06T02:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Stanford",
+   "venueHidden": false,
+   "address": "Fire Truck House",
+   "lat": 37.4250853,
+   "lon": -122.17168230000001,
+   "guests": 19,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Crystal Liu",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Sriya Neti",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Christine Xie",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Sifat sayal",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Elizabeth Hong",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/pd/9a80ede2-a00a-4187-b109-8288019dc9cb.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-vGOHSlg14AcIADW",
+   "title": "The Ageless Brain: Livewired for Longevity Ft. Dr. David Eagleman",
+   "url": "https://lu.ma/theagelessbrain",
+   "start": "2027-01-06T01:00:00.000Z",
+   "end": "2027-01-06T06:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "W San Francisco",
+   "lat": 37.7854161,
+   "lon": -122.4002069,
+   "guests": 148,
+   "calendar": "Silicon Zombies",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Nick Larson",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Sandra Larson",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 102,
+   "cover": "https://images.lumacdn.com/uploads/o2/0c3100bd-143e-4d41-9bf2-3d5a89459692.jpg",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-JgESSYUHjc37iNW",
+   "title": "Entangle: Bay Area Quantum Meetup",
+   "url": "https://lu.ma/bhzesnmq",
+   "start": "2027-01-06T02:30:00.000Z",
+   "end": "2027-01-06T04:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Sunnyvale",
+   "venueHidden": false,
+   "address": "Panera Bread",
+   "lat": 37.3811362,
+   "lon": -121.99641369999999,
+   "guests": 0,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Preethi Srinivasan",
+     "verified": false,
+     "bio": "Vice President - Product Management | Quantum | GenAI | Data"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 53,
+   "cover": "https://images.lumacdn.com/uploads/jt/2a1a5ff7-9c14-459d-9b6c-0aabe1777dca.jpg",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-WZxyDu7hM4UndpM",
+   "title": "Hardware Hack Night & Fixit Clinic",
+   "url": "https://lu.ma/56g1004g",
+   "start": "2027-01-06T03:30:00.000Z",
+   "end": "2027-01-06T07:45:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Oakland",
+   "venueHidden": false,
+   "address": "sudoroom",
+   "lat": 37.8350548,
+   "lon": -122.2642563,
+   "guests": 10,
+   "calendar": "SudoRoom",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Romy Ilano",
+     "verified": false,
+     "bio": "Let’s build!"
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/aw/2e444af2-fb79-488b-8825-4d8be94b658f.jpg",
    "feeds": [
     "cat-tech"
    ]
