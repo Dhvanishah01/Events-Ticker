@@ -1,93 +1,39 @@
 {
- "fetchedAt": "2026-12-24T19:28:25.656Z",
- "count": 49,
+ "fetchedAt": "2026-12-25T19:15:20.624Z",
+ "count": 63,
  "events": [
   {
-   "id": "evt-ho3x8sRcjwG8HjO",
-   "title": "Tejas Holiday Party - Tri-Valley Edition",
-   "url": "https://lu.ma/tejas-drfg",
-   "start": "2026-12-25T01:30:00.000Z",
-   "end": "2026-12-25T03:30:00.000Z",
+   "id": "evt-9e8UR1A3bSsfe5v",
+   "title": "From Idea to Software: Build with AI, Without a Technical Team | Crawn.ai | Online Event",
+   "url": "https://lu.ma/myisntiw",
+   "start": "2026-12-25T22:00:00.000Z",
+   "end": "2026-12-25T23:00:00.000Z",
    "timezone": "America/Los_Angeles",
    "online": false,
-   "city": "Dublin",
+   "city": "Stanford",
    "venueHidden": false,
-   "address": "Mirchi Cafe and Masala Pizza, Halal American & Desi Restaurant Dublin CA",
-   "lat": 37.7091286,
-   "lon": -121.9258818,
-   "guests": 0,
-   "calendar": "Tejas Cyber Network",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Tejas Events",
-     "verified": false,
-     "bio": "We are a global, project oriented, vendor agnostic, OPEN TO ALL, Professional Networking Community for Cyber Professionals"
-    }
-   ],
-   "free": false,
-   "requireApproval": true,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": null,
-   "cover": "https://images.lumacdn.com/event-covers/mo/ee298077-fd2b-4071-a164-9ef7d76155b5.jpg",
-   "feeds": [
-    "cat-tech"
-   ]
-  },
-  {
-   "id": "evt-CxRgt3iVvn3j87B",
-   "title": "Founders' Christmas Eve Social 🎄✨",
-   "url": "https://lu.ma/54ti412y",
-   "start": "2026-12-25T02:30:00.000Z",
-   "end": "2026-12-25T06:00:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": true,
-   "address": null,
-   "lat": 37.78748151404932,
-   "lon": -122.38971285513789,
-   "guests": 200,
+   "address": "Stanford University",
+   "lat": 37.427659999999996,
+   "lon": -122.17005999999999,
+   "guests": 23,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
     {
-     "name": "Sidhant",
+     "name": "Ali Can Acar",
      "verified": false,
-     "bio": "CEO @ Agentrail | Artisan (Ava) | American Express | Entrepreneurs First"
-    },
-    {
-     "name": "Harsh Raj",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "Samiksha Patel",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "Ashwani",
-     "verified": false,
-     "bio": null
-    },
-    {
-     "name": "Avkash Kathiriya",
-     "verified": false,
-     "bio": "Founder Fencio, Security Firewall for AI Agents"
+     "bio": "Founder at Crawn.ai"
     }
    ],
    "free": true,
-   "requireApproval": true,
+   "requireApproval": false,
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 200,
-   "cover": "https://images.lumacdn.com/uploads/rn/bc92ac84-6f5b-4361-b3ef-b13e2135534b.jpg",
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/cq/6693f084-fee2-4bd7-b9f6-c8d74a53e205.jpg",
    "feeds": [
-    "cat-tech"
+    "cat-ai"
    ]
   },
   {
@@ -103,7 +49,7 @@
    "address": "Yaseen Burlingame Center",
    "lat": 37.5993068,
    "lon": -122.3740681,
-   "guests": 33,
+   "guests": 35,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -121,11 +67,16 @@
      "name": "Rasha",
      "verified": false,
      "bio": null
+    },
+    {
+     "name": "Mohamed Habib",
+     "verified": false,
+     "bio": null
     }
    ],
    "free": true,
    "requireApproval": false,
-   "soldOut": false,
+   "soldOut": true,
    "waitlist": false,
    "nearCapacity": false,
    "spotsRemaining": null,
@@ -186,7 +137,7 @@
    "address": "The Walt Disney Family Museum",
    "lat": 37.801378299999996,
    "lon": -122.45864309999999,
-   "guests": 40,
+   "guests": 66,
    "calendar": "Founders Running Club",
    "calendarVerified": false,
    "hosts": [
@@ -239,11 +190,12 @@
    "requireApproval": true,
    "soldOut": false,
    "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": 7,
+   "nearCapacity": true,
+   "spotsRemaining": 2,
    "cover": "https://images.lumacdn.com/uploads/hv/9ec681dc-43cb-4609-9d80-86f0b68c6168.jpg",
    "feeds": [
-    "cat-tech"
+    "cat-tech",
+    "discplace-BDj7GNbGlsF7Cka"
    ]
   },
   {
@@ -298,7 +250,7 @@
    "address": "3200 Patrick Henry Dr",
    "lat": 37.395817799999996,
    "lon": -121.98578330000001,
-   "guests": 120,
+   "guests": 138,
    "calendar": "Breaking Models 🚨 AI Security",
    "calendarVerified": false,
    "hosts": [
@@ -315,6 +267,45 @@
    "nearCapacity": false,
    "spotsRemaining": null,
    "cover": "https://images.lumacdn.com/api-uploads/nv/9cb8673a-4e49-4224-b57c-6df7c18074ed.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-0fbkUjHjKilb9MY",
+   "title": "Breaking Models 🚨AI Security",
+   "url": "https://lu.ma/5q8w7ip0",
+   "start": "2026-12-27T22:00:00.000Z",
+   "end": "2026-12-28T00:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Santa Clara",
+   "venueHidden": false,
+   "address": "3200 Patrick Henry Dr",
+   "lat": 37.395817799999996,
+   "lon": -121.98578330000001,
+   "guests": 3,
+   "calendar": "HD Calendar",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Hacker Dojo",
+     "verified": false,
+     "bio": "Providing an affordable space in Silicon Valley for anyone to learn, collaborate, and bring ideas to life."
+    },
+    {
+     "name": "Arshi Chadha",
+     "verified": false,
+     "bio": "LadyDevil . AI Security"
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/fk/7ec2bf4f-cd5c-4050-9483-a7559f836a4c.jpg",
    "feeds": [
     "cat-ai"
    ]
@@ -376,15 +367,10 @@
    "address": "921 Washington St",
    "lat": 37.8019902,
    "lon": -122.2743559,
-   "guests": 56,
+   "guests": 73,
    "calendar": "the MADE (museum of art and digital entertainment)",
    "calendarVerified": false,
    "hosts": [
-    {
-     "name": "the MADE (museum of art and digital entertainment)",
-     "verified": false,
-     "bio": "building the future of playable culture in oakland  ‧₊˚"
-    },
     {
      "name": "Isabelle Smith",
      "verified": false,
@@ -421,7 +407,7 @@
    "address": "Golden Gate Park",
    "lat": 37.7689203,
    "lon": -122.482977,
-   "guests": 11,
+   "guests": 13,
    "calendar": "Women in Product, San Francisco Chapter",
    "calendarVerified": false,
    "hosts": [
@@ -455,7 +441,7 @@
    "address": "sudoroom",
    "lat": 37.8350548,
    "lon": -122.2642563,
-   "guests": 16,
+   "guests": 18,
    "calendar": "SudoRoom",
    "calendarVerified": false,
    "hosts": [
@@ -489,7 +475,7 @@
    "address": "Sports Basement Bryant Street",
    "lat": 37.767020699999996,
    "lon": -122.4109325,
-   "guests": 10,
+   "guests": 11,
    "calendar": "Second Brain",
    "calendarVerified": false,
    "hosts": [
@@ -523,7 +509,7 @@
    "address": null,
    "lat": 37.78748151404932,
    "lon": -122.40792019117703,
-   "guests": 22,
+   "guests": 25,
    "calendar": "SF Personal AI Agents",
    "calendarVerified": false,
    "hosts": [
@@ -557,7 +543,7 @@
    "address": null,
    "lat": 37.794676046204884,
    "lon": -122.39298946649637,
-   "guests": 12,
+   "guests": 13,
    "calendar": "San Francisco Bay Area Romanian Tech Events",
    "calendarVerified": false,
    "hosts": [
@@ -577,7 +563,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 18,
+   "spotsRemaining": 17,
    "cover": "https://images.lumacdn.com/uploads/gp/3a7faca1-794f-40a1-b07e-b87ed6cb029a.jpg",
    "feeds": [
     "cat-tech"
@@ -596,7 +582,7 @@
    "address": "Willie Mays Gate",
    "lat": 37.7781411,
    "lon": -122.3909379,
-   "guests": 26,
+   "guests": 29,
    "calendar": "Viviana Hurtado Pitch & Run SF",
    "calendarVerified": false,
    "hosts": [
@@ -630,7 +616,7 @@
    "address": "3200 Patrick Henry Dr suite 260",
    "lat": 37.451017,
    "lon": -121.9210195,
-   "guests": 20,
+   "guests": 21,
    "calendar": "HD Calendar",
    "calendarVerified": false,
    "hosts": [
@@ -669,7 +655,7 @@
    "address": "599 Fairchild Dr",
    "lat": 37.4029431,
    "lon": -122.049944,
-   "guests": 9,
+   "guests": 10,
    "calendar": "Circuit Launch Calendar",
    "calendarVerified": false,
    "hosts": [
@@ -699,7 +685,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 341,
+   "spotsRemaining": 340,
    "cover": "https://images.lumacdn.com/uploads/je/38e5f843-03df-4431-a832-81dff902bd13.jpg",
    "feeds": [
     "cat-tech"
@@ -718,7 +704,7 @@
    "address": null,
    "lat": 37.40257404372676,
    "lon": -122.04832765192015,
-   "guests": 127,
+   "guests": 154,
    "calendar": "Angel Launch",
    "calendarVerified": false,
    "hosts": [
@@ -752,7 +738,7 @@
    "address": "3200 Patrick Henry Dr suite 250",
    "lat": 37.395817799999996,
    "lon": -121.98578330000001,
-   "guests": 72,
+   "guests": 81,
    "calendar": "HD Calendar",
    "calendarVerified": false,
    "hosts": [
@@ -776,6 +762,65 @@
    "cover": "https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-26.png",
    "feeds": [
     "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-D6ybnWioVaqBBEG",
+   "title": "SF NYE Robot Show [In-Person | Matrix Theme]",
+   "url": "https://lu.ma/f9gnh8jw",
+   "start": "2027-01-01T03:00:00.000Z",
+   "end": "2027-01-01T08:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Paname SF",
+   "lat": 37.797835899999995,
+   "lon": -122.40596450000001,
+   "guests": 0,
+   "calendar": "SF Society & Social Clubs - Private Invitations",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Ben Holfeld",
+     "verified": false,
+     "bio": "AI & Agent Architect by Day, \nCreator of SF Society | Agents & Robots at Night"
+    },
+    {
+     "name": "Robert the Robot",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "SF Social Clubs",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Joshua Kaplowitz",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Federico Bucchi",
+     "verified": false,
+     "bio": "Coding & DJing"
+    },
+    {
+     "name": "SFPlayground",
+     "verified": false,
+     "bio": "Connecting founders, investors, & customers through live experiences"
+    }
+   ],
+   "free": false,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 175,
+   "cover": "https://images.lumacdn.com/uploads/ws/cf25ea30-c629-47c8-9b02-bb6140546b75.png",
+   "feeds": [
+    "cat-tech"
    ]
   },
   {
@@ -819,7 +864,7 @@
    "address": "The Walt Disney Family Museum",
    "lat": 37.801378299999996,
    "lon": -122.45864309999999,
-   "guests": 38,
+   "guests": 41,
    "calendar": "Founders Running Club",
    "calendarVerified": false,
    "hosts": [
@@ -846,6 +891,40 @@
    ]
   },
   {
+   "id": "evt-hdEFzfEQvVO0Btd",
+   "title": "chat-snack-demo! Come try our new AI phone!!",
+   "url": "https://lu.ma/8hc59mnz",
+   "start": "2027-01-02T22:00:00.000Z",
+   "end": "2027-01-03T00:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.773092449738186,
+   "lon": -122.44159587378641,
+   "guests": 13,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Mila Laub",
+     "verified": false,
+     "bio": "professional event planner @ quietcomputing.com"
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/55/ffe151ea-886b-4f91-9083-4cab272461f1.jpg",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
    "id": "evt-4SVNcdgBcGDXBQp",
    "title": "Breaking Models 🚨 AI Security",
    "url": "https://lu.ma/wjptvz5v",
@@ -858,7 +937,7 @@
    "address": "3200 Patrick Henry Dr suite 260",
    "lat": 37.451017,
    "lon": -121.9210195,
-   "guests": 23,
+   "guests": 25,
    "calendar": "Breaking Models 🚨 AI Security",
    "calendarVerified": false,
    "hosts": [
@@ -965,15 +1044,10 @@
    "address": "Museum of Art and Digital Entertainment - (MADE)",
    "lat": 37.8019902,
    "lon": -122.2743559,
-   "guests": 114,
+   "guests": 128,
    "calendar": "the MADE (museum of art and digital entertainment)",
    "calendarVerified": false,
    "hosts": [
-    {
-     "name": "the MADE (museum of art and digital entertainment)",
-     "verified": false,
-     "bio": "building the future of playable culture in oakland  ‧₊˚"
-    },
     {
      "name": "Rachel Heleva",
      "verified": false,
@@ -1190,7 +1264,7 @@
    "address": "Convene 100 Stockton",
    "lat": 37.786975,
    "lon": -122.405704,
-   "guests": 24,
+   "guests": 25,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -1212,6 +1286,34 @@
    ]
   },
   {
+   "id": "evt-vHdeVXsSyE7Z8Ov",
+   "title": "Imagine Space #2: Free Office Day at ImagineArt SF",
+   "url": "https://lu.ma/kfix92t6",
+   "start": "2027-01-05T18:00:00.000Z",
+   "end": "2027-01-06T02:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "45 Belden Pl",
+   "lat": 37.791557,
+   "lon": -122.4039998,
+   "guests": 6,
+   "calendar": "ImagineArt",
+   "calendarVerified": false,
+   "hosts": [],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": true,
+   "nearCapacity": false,
+   "spotsRemaining": 0,
+   "cover": "https://images.lumacdn.com/uploads/bx/db172236-4736-40d0-978f-e09096bd0639.jpg",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
    "id": "evt-QMgxFFT32h1iOVi",
    "title": "indie game dev coworking <3",
    "url": "https://lu.ma/gpw3d0ll",
@@ -1228,11 +1330,6 @@
    "calendar": "the MADE (museum of art and digital entertainment)",
    "calendarVerified": false,
    "hosts": [
-    {
-     "name": "the MADE (museum of art and digital entertainment)",
-     "verified": false,
-     "bio": "building the future of playable culture in oakland  ‧₊˚"
-    },
     {
      "name": "Kev Zettler",
      "verified": false,
@@ -1268,7 +1365,7 @@
    "address": null,
    "lat": 37.42775490627123,
    "lon": -122.1781256291524,
-   "guests": 210,
+   "guests": 216,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -1289,7 +1386,7 @@
    "waitlist": true,
    "nearCapacity": false,
    "spotsRemaining": 0,
-   "cover": "https://images.lumacdn.com/uploads/vl/4fa305cc-452e-492c-8372-af1a52df4b49.png",
+   "cover": "https://images.lumacdn.com/uploads/ks/7f3bf821-b4ff-45ad-961a-39a1be8b8087.png",
    "feeds": [
     "cat-ai"
    ]
@@ -1307,7 +1404,7 @@
    "address": "Sports Basement Bryant Street",
    "lat": 37.767020699999996,
    "lon": -122.4109325,
-   "guests": 28,
+   "guests": 29,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -1346,7 +1443,7 @@
    "address": "Fire Truck House",
    "lat": 37.4250853,
    "lon": -122.17168230000001,
-   "guests": 22,
+   "guests": 23,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -1400,7 +1497,7 @@
    "address": "W San Francisco",
    "lat": 37.7854161,
    "lon": -122.4002069,
-   "guests": 154,
+   "guests": 159,
    "calendar": "Silicon Zombies",
    "calendarVerified": false,
    "hosts": [
@@ -1420,7 +1517,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 96,
+   "spotsRemaining": 91,
    "cover": "https://images.lumacdn.com/uploads/o2/0c3100bd-143e-4d41-9bf2-3d5a89459692.jpg",
    "feeds": [
     "cat-ai"
@@ -1454,7 +1551,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 52,
+   "spotsRemaining": 50,
    "cover": "https://images.lumacdn.com/uploads/jt/2a1a5ff7-9c14-459d-9b6c-0aabe1777dca.jpg",
    "feeds": [
     "cat-tech"
@@ -1492,6 +1589,68 @@
    "cover": "https://images.lumacdn.com/uploads/aw/2e444af2-fb79-488b-8825-4d8be94b658f.jpg",
    "feeds": [
     "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-IakauzjBPDEAGm9",
+   "title": "SF × Korea: Tech & Business Networking",
+   "url": "https://lu.ma/1jpnd8se",
+   "start": "2027-01-06T06:00:00.000Z",
+   "end": "2027-01-06T08:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Convene 100 Stockton",
+   "lat": 37.786975,
+   "lon": -122.405704,
+   "guests": 6,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Suwon Special City",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/qr/924463ff-4ed6-48e4-bb7e-6724e83e8160.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-zBERo4GdEkUon4K",
+   "title": "Imagine Space #3: Free Office Day at ImagineArt SF",
+   "url": "https://lu.ma/dotprb0z",
+   "start": "2027-01-06T18:00:00.000Z",
+   "end": "2027-01-07T02:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "45 Belden Pl",
+   "lat": 37.791557,
+   "lon": -122.4039998,
+   "guests": 5,
+   "calendar": "ImagineArt",
+   "calendarVerified": false,
+   "hosts": [],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": true,
+   "nearCapacity": false,
+   "spotsRemaining": 0,
+   "cover": "https://images.lumacdn.com/uploads/lm/0ada62c3-c4a2-484d-a166-0c262d41dfdd.jpg",
+   "feeds": [
+    "cat-ai"
    ]
   },
   {
@@ -1541,7 +1700,7 @@
    "address": null,
    "lat": 37.445741236660126,
    "lon": -122.15976740966357,
-   "guests": 39,
+   "guests": 40,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -1614,7 +1773,7 @@
    "address": null,
    "lat": 37.78388424797153,
    "lon": -122.39189804278561,
-   "guests": 92,
+   "guests": 101,
    "calendar": "The Frontier Syndicate",
    "calendarVerified": false,
    "hosts": [
@@ -1639,7 +1798,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 158,
+   "spotsRemaining": 149,
    "cover": "https://images.lumacdn.com/uploads/s8/94468442-1928-4d0e-900f-7191649151aa.png",
    "feeds": [
     "cat-ai"
@@ -1692,7 +1851,7 @@
    "address": "505 Howard St",
    "lat": 37.7882676,
    "lon": -122.3961811,
-   "guests": 278,
+   "guests": 289,
    "calendar": "dana",
    "calendarVerified": false,
    "hosts": [
@@ -1737,7 +1896,7 @@
    "address": null,
    "lat": 37.76949518366041,
    "lon": -122.42175254083025,
-   "guests": 19,
+   "guests": 20,
    "calendar": "Stop The AI Race",
    "calendarVerified": false,
    "hosts": [
@@ -1844,7 +2003,7 @@
    "address": "AI Start Academy",
    "lat": 37.766359099999995,
    "lon": -122.42353539999999,
-   "guests": 53,
+   "guests": 54,
    "calendar": "Startup Valley",
    "calendarVerified": false,
    "hosts": [
@@ -1859,7 +2018,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 94,
+   "spotsRemaining": 93,
    "cover": "https://images.lumacdn.com/api-uploads/vo/a7035e89-c278-4833-9625-e546f320c139",
    "feeds": [
     "cat-tech"
@@ -1907,6 +2066,348 @@
    "cover": "https://images.lumacdn.com/uploads/jg/448a9d65-d3b8-4ac2-ab67-23b7a4ac6e8f.png",
    "feeds": [
     "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-W0zqDGjvac2ZcC8",
+   "title": "AI Security Meetup: LLM Jacking + Happy Hour",
+   "url": "https://lu.ma/t6hjjvt2",
+   "start": "2027-01-07T23:00:00.000Z",
+   "end": "2027-01-08T01:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "525 Market St",
+   "lat": 37.7906639,
+   "lon": -122.39912749999999,
+   "guests": 114,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Kilian Congard",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/6z/383eb26b-6f6c-44f9-98ec-641df093e3a8.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-zGmWQGvEtCsHYMK",
+   "title": "Circuit Launch Run Club #6",
+   "url": "https://lu.ma/zvyjl4b4",
+   "start": "2027-01-08T00:00:00.000Z",
+   "end": "2027-01-08T01:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Mountain View",
+   "venueHidden": false,
+   "address": "599 Fairchild Dr",
+   "lat": 37.4029431,
+   "lon": -122.049944,
+   "guests": 5,
+   "calendar": "Circuit Launch Calendar",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Circuit Launch",
+     "verified": false,
+     "bio": "Circuit Launch is a community of robotics, AI, hardware electronics entrepreneurs."
+    },
+    {
+     "name": "Johnny Koo",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Leon K",
+     "verified": false,
+     "bio": "RBLabs.ai | COO"
+    },
+    {
+     "name": "Shermie Zhang",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 345,
+   "cover": "https://images.lumacdn.com/uploads/je/38e5f843-03df-4431-a832-81dff902bd13.jpg",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-jtmmNq3VJla1CHd",
+   "title": "Cooking with Workato",
+   "url": "https://lu.ma/tb8rxyv9",
+   "start": "2027-01-08T00:30:00.000Z",
+   "end": "2027-01-08T04:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.765897917582635,
+   "lon": -122.38825968247548,
+   "guests": 0,
+   "calendar": "Workato Community",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Nathan Calkin",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Leila Rishniw, Workato",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 208,
+   "cover": "https://images.lumacdn.com/uploads/7u/384b3c59-c13c-4556-8661-25f80a896b08.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-5Syq3ksQlNuTEXq",
+   "title": "January Orange Whip",
+   "url": "https://lu.ma/wv232duz",
+   "start": "2027-01-08T01:00:00.000Z",
+   "end": "2027-01-08T03:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "140 New Montgomery St",
+   "lat": 37.786702,
+   "lon": -122.400136,
+   "guests": 20,
+   "calendar": "super{set}",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Super{set} Office",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/event-covers/g8/b125e0fb-479a-4461-8c3b-91dd488275c1",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-xgHsphwMDMqvF34",
+   "title": "Bring Your Task: Free Hands-On AI Automation Workshop for Professionals, Founders and Business Owners",
+   "url": "https://lu.ma/48utt8jc",
+   "start": "2027-01-08T02:00:00.000Z",
+   "end": "2027-01-08T03:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "AI Start Academy",
+   "lat": 37.766359099999995,
+   "lon": -122.42353539999999,
+   "guests": 30,
+   "calendar": "AI START Academy",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Lex Mustafin",
+     "verified": false,
+     "bio": "Founder. Startup Mentor. Created a small R&D space in SF to keep up with AI."
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": true,
+   "nearCapacity": false,
+   "spotsRemaining": 0,
+   "cover": "https://images.lumacdn.com/uploads/am/6804a49f-8269-4abe-9801-1dd273a5bc9c.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-l8Tr7ROO8qOHXTx",
+   "title": "DIY Bracelet & Stress Ball Night for Women in AI",
+   "url": "https://lu.ma/emergent-3009",
+   "start": "2027-01-08T02:00:00.000Z",
+   "end": "2027-01-08T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.794676046204884,
+   "lon": -122.39754176097925,
+   "guests": 72,
+   "calendar": "Emergent",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Emergent Team",
+     "verified": false,
+     "bio": "The first agentic vibe coding platform for serious builders."
+    },
+    {
+     "name": "VisibleBuilders",
+     "verified": false,
+     "bio": "A community for AI builders turning ideas into real projects through focus, connection, and play."
+    },
+    {
+     "name": "Women in AI Team",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": true,
+   "nearCapacity": false,
+   "spotsRemaining": 0,
+   "cover": "https://images.lumacdn.com/uploads/pp/8dbb784b-503b-4a2e-afc8-928065cd2a1a.png",
+   "feeds": [
+    "cat-ai",
+    "discplace-BDj7GNbGlsF7Cka"
+   ]
+  },
+  {
+   "id": "evt-20ho9VkRXNWB9yL",
+   "title": "EdTech Founders Dinner - Dogpatch, SF",
+   "url": "https://lu.ma/j7l2hklt",
+   "start": "2027-01-08T02:30:00.000Z",
+   "end": "2027-01-08T05:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.75870338542707,
+   "lon": -122.38425662609487,
+   "guests": 11,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "josefina@bel.community",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": false,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": true,
+   "spotsRemaining": 1,
+   "cover": "https://images.lumacdn.com/uploads/xu/5af9d804-4264-4205-819e-6a3a5c8ff036.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-hXoZ2aiPTHbhBia",
+   "title": "AI Automation Agency Meetup: builders demo AI automations",
+   "url": "https://lu.ma/cqxyhby2",
+   "start": "2027-01-08T03:30:00.000Z",
+   "end": "2027-01-08T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "AI Start Academy",
+   "lat": 37.766359099999995,
+   "lon": -122.42353539999999,
+   "guests": 54,
+   "calendar": "AI START Academy",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Lex Mustafin",
+     "verified": false,
+     "bio": "Founder. Startup Mentor. Created a small R&D space in SF to keep up with AI."
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 6,
+   "cover": "https://images.lumacdn.com/uploads/c1/89d17ad9-4b31-4387-9964-96247b03e77c.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-4cN9ejO1WvrOjR7",
+   "title": "Agentic AI Hackathon 3.0",
+   "url": "https://lu.ma/4yopi5px",
+   "start": "2027-01-08T17:30:00.000Z",
+   "end": "2027-01-09T03:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.791078780127094,
+   "lon": -122.40045520642346,
+   "guests": 167,
+   "calendar": "Devnovate",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Aviral",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "AWS Builder Loft",
+     "verified": false,
+     "bio": "https://builder.aws.com/connect/events?tab=discover&tag=builder-loft-SF\nRequired: 18+, Valid Physical ID, Non-ADA vehicles NOT allowed."
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/r4/5c65b319-8b26-4a5e-87ee-1ac92e788ddf.png",
+   "feeds": [
+    "cat-ai"
    ]
   }
  ]
