@@ -1,114 +1,7 @@
 {
- "fetchedAt": "2026-12-29T20:41:41.752Z",
- "count": 147,
+ "fetchedAt": "2026-12-30T23:33:13.477Z",
+ "count": 210,
  "events": [
-  {
-   "id": "evt-GnLSPwUqi4rmBw9",
-   "title": "Coffee with SecondLaw · Robotics, Research & Investment",
-   "url": "https://lu.ma/qrn82p71",
-   "start": "2026-12-29T00:30:00.000Z",
-   "end": "2027-01-04T23:00:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "Palo Alto",
-   "venueHidden": false,
-   "address": "Coupa Cafe - Ramona",
-   "lat": 37.444609199999995,
-   "lon": -122.16152839999998,
-   "guests": 0,
-   "calendar": null,
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Al Liu",
-     "verified": false,
-     "bio": null
-    }
-   ],
-   "free": true,
-   "requireApproval": true,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": null,
-   "cover": "https://images.lumacdn.com/uploads/38/ec691f73-1a12-4e65-af32-67c52c577511.png",
-   "feeds": [
-    "cat-tech"
-   ]
-  },
-  {
-   "id": "evt-2bftOlubfFomYqC",
-   "title": "Identity Security When AI Agents Pay",
-   "url": "https://lu.ma/teou3wag",
-   "start": "2026-12-30T02:30:00.000Z",
-   "end": "2026-12-30T05:30:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "Palo Alto",
-   "venueHidden": true,
-   "address": null,
-   "lat": 37.445741236660126,
-   "lon": -122.15976740966357,
-   "guests": 0,
-   "calendar": "The Identity Frontier",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Rinzin",
-     "verified": false,
-     "bio": "Founder"
-    },
-    {
-     "name": "Daniel Nelms",
-     "verified": false,
-     "bio": null
-    }
-   ],
-   "free": true,
-   "requireApproval": true,
-   "soldOut": false,
-   "waitlist": true,
-   "nearCapacity": false,
-   "spotsRemaining": 0,
-   "cover": "https://images.lumacdn.com/uploads/n7/ef966372-36be-41f2-84fa-2a55d5a6223e.jpg",
-   "feeds": [
-    "cat-ai"
-   ]
-  },
-  {
-   "id": "evt-KUdfJrYwlFFDqWJ",
-   "title": "Hardware Hack Night & Fixit Clinic",
-   "url": "https://lu.ma/08tivqwt",
-   "start": "2026-12-30T03:30:00.000Z",
-   "end": "2026-12-30T07:45:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "Oakland",
-   "venueHidden": false,
-   "address": "sudoroom",
-   "lat": 37.8350548,
-   "lon": -122.2642563,
-   "guests": 31,
-   "calendar": "SudoRoom",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Romy Ilano",
-     "verified": false,
-     "bio": "Let’s build!"
-    }
-   ],
-   "free": true,
-   "requireApproval": false,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": null,
-   "cover": "https://images.lumacdn.com/uploads/aw/2e444af2-fb79-488b-8825-4d8be94b658f.jpg",
-   "feeds": [
-    "cat-tech"
-   ]
-  },
   {
    "id": "evt-eFRKxU48WKDleN7",
    "title": "Beyond Chatbots: Building AI Agents with Long-Term Memory",
@@ -122,7 +15,7 @@
    "address": "Sports Basement Bryant Street",
    "lat": 37.767020699999996,
    "lon": -122.4109325,
-   "guests": 20,
+   "guests": 26,
    "calendar": "Second Brain",
    "calendarVerified": false,
    "hosts": [
@@ -156,7 +49,7 @@
    "address": null,
    "lat": 37.78748151404932,
    "lon": -122.40792019117703,
-   "guests": 69,
+   "guests": 141,
    "calendar": "SF Personal AI Agents",
    "calendarVerified": false,
    "hosts": [
@@ -190,7 +83,7 @@
    "address": "260 Church St",
    "lat": 37.766464299999996,
    "lon": -122.4291031,
-   "guests": 40,
+   "guests": 65,
    "calendar": "Corgi",
    "calendarVerified": false,
    "hosts": [
@@ -224,7 +117,7 @@
    "address": "Willie Mays Gate",
    "lat": 37.7781411,
    "lon": -122.3909379,
-   "guests": 56,
+   "guests": 53,
    "calendar": "Viviana Hurtado Pitch & Run SF",
    "calendarVerified": false,
    "hosts": [
@@ -258,7 +151,7 @@
    "address": "3200 Patrick Henry Dr suite 260",
    "lat": 37.451017,
    "lon": -121.9210195,
-   "guests": 37,
+   "guests": 35,
    "calendar": "HD Calendar",
    "calendarVerified": false,
    "hosts": [
@@ -297,7 +190,7 @@
    "address": "sudoroom",
    "lat": 37.8350548,
    "lon": -122.2642563,
-   "guests": 4,
+   "guests": 6,
    "calendar": "SudoRoom",
    "calendarVerified": false,
    "hosts": [
@@ -331,7 +224,7 @@
    "address": "Music Concourse",
    "lat": 37.7698834,
    "lon": -122.46856729999999,
-   "guests": 26,
+   "guests": 27,
    "calendar": "Women in Product, San Francisco Chapter",
    "calendarVerified": false,
    "hosts": [
@@ -353,55 +246,6 @@
    ]
   },
   {
-   "id": "evt-rC9f8PHrROHJ0v3",
-   "title": "Circuit Launch Run Club #5",
-   "url": "https://lu.ma/qa5fxvkd",
-   "start": "2027-01-01T00:00:00.000Z",
-   "end": "2027-01-01T01:00:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "Mountain View",
-   "venueHidden": false,
-   "address": "599 Fairchild Dr",
-   "lat": 37.4029431,
-   "lon": -122.049944,
-   "guests": 12,
-   "calendar": "Circuit Launch Calendar",
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Circuit Launch",
-     "verified": false,
-     "bio": "Circuit Launch is a community of robotics, AI, hardware electronics entrepreneurs."
-    },
-    {
-     "name": "Johnny Koo",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "Leon K",
-     "verified": false,
-     "bio": "RBLabs.ai | COO"
-    },
-    {
-     "name": "Shermie Zhang",
-     "verified": false,
-     "bio": ""
-    }
-   ],
-   "free": true,
-   "requireApproval": false,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": 338,
-   "cover": "https://images.lumacdn.com/uploads/je/38e5f843-03df-4431-a832-81dff902bd13.jpg",
-   "feeds": [
-    "cat-tech"
-   ]
-  },
-  {
    "id": "evt-M6W1TYniTh2YkKZ",
    "title": "Free New Years Eve Dinner Party-Capital After Hours",
    "url": "https://lu.ma/angellaunchdec31",
@@ -414,7 +258,7 @@
    "address": null,
    "lat": 37.40257404372676,
    "lon": -122.04832765192015,
-   "guests": 220,
+   "guests": 249,
    "calendar": "Angel Launch",
    "calendarVerified": false,
    "hosts": [
@@ -448,7 +292,7 @@
    "address": null,
    "lat": 37.74431432111595,
    "lon": -122.44139761167625,
-   "guests": 26,
+   "guests": 32,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -487,7 +331,7 @@
    "address": "3200 Patrick Henry Dr suite 250",
    "lat": 37.395817799999996,
    "lon": -121.98578330000001,
-   "guests": 161,
+   "guests": 186,
    "calendar": "HD Calendar",
    "calendarVerified": false,
    "hosts": [
@@ -527,7 +371,7 @@
    "lat": 37.797835899999995,
    "lon": -122.40596450000001,
    "guests": 0,
-   "calendar": "SF Society",
+   "calendar": "SF Society & Social Clubs",
    "calendarVerified": false,
    "hosts": [
     {
@@ -537,11 +381,6 @@
     },
     {
      "name": "Robert the Robot",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "SF Social Clubs",
      "verified": false,
      "bio": ""
     },
@@ -556,14 +395,14 @@
      "bio": "Coding & DJing"
     },
     {
-     "name": "SFPlayground",
-     "verified": false,
-     "bio": "Connecting founders, investors, & customers through live experiences"
-    },
-    {
      "name": "Houseof434",
      "verified": false,
      "bio": "A curated community bringing together founders, investors, operators, and researchers through gatherings and meaningful conversations."
+    },
+    {
+     "name": "Xenia Bulatov",
+     "verified": false,
+     "bio": "Co-founder and CEO @ Ultimate Bots"
     }
    ],
    "free": false,
@@ -571,7 +410,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 226,
+   "spotsRemaining": 181,
    "cover": "https://images.lumacdn.com/uploads/ws/cf25ea30-c629-47c8-9b02-bb6140546b75.png",
    "feeds": [
     "cat-tech"
@@ -590,7 +429,7 @@
    "address": "1 Ferry Building",
    "lat": 37.7954739,
    "lon": -122.3935764,
-   "guests": 12,
+   "guests": 25,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -663,7 +502,7 @@
    "address": "The Walt Disney Family Museum",
    "lat": 37.801378299999996,
    "lon": -122.45864309999999,
-   "guests": 71,
+   "guests": 77,
    "calendar": "Founders Running Club",
    "calendarVerified": false,
    "hosts": [
@@ -702,7 +541,7 @@
    "address": null,
    "lat": 37.773092449738186,
    "lon": -122.44159587378641,
-   "guests": 50,
+   "guests": 59,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -736,7 +575,7 @@
    "address": "3200 Patrick Henry Dr",
    "lat": 37.395817799999996,
    "lon": -121.98578330000001,
-   "guests": 66,
+   "guests": 96,
    "calendar": "Breaking Models 🚨 AI Security",
    "calendarVerified": false,
    "hosts": [
@@ -754,7 +593,8 @@
    "spotsRemaining": null,
    "cover": "https://images.lumacdn.com/api-uploads/nv/9cb8673a-4e49-4224-b57c-6df7c18074ed.png",
    "feeds": [
-    "cat-ai"
+    "cat-ai",
+    "discplace-BDj7GNbGlsF7Cka"
    ]
   },
   {
@@ -809,7 +649,7 @@
    "address": "26109 Elena Rd",
    "lat": 37.3662801,
    "lon": -122.13901929999999,
-   "guests": 6,
+   "guests": 11,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -887,7 +727,7 @@
    "address": "Museum of Art and Digital Entertainment - (MADE)",
    "lat": 37.8019902,
    "lon": -122.2743559,
-   "guests": 220,
+   "guests": 240,
    "calendar": "the MADE (museum of art and digital entertainment)",
    "calendarVerified": false,
    "hosts": [
@@ -960,6 +800,11 @@
      "name": "Paola Villanueva",
      "verified": false,
      "bio": "Startup Marketing Lead @ Deel"
+    },
+    {
+     "name": "Vanta",
+     "verified": false,
+     "bio": "Vanta is the leading Trust Platform helping 16k+ companies, like Snowflake and Ramp, start and scale their security programs and build trust"
     }
    ],
    "free": true,
@@ -967,7 +812,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 33,
+   "spotsRemaining": 22,
    "cover": "https://images.lumacdn.com/uploads/u1/227b8a5d-5972-44ba-bcd0-f8d366d0001a.png",
    "feeds": [
     "cat-tech"
@@ -1171,7 +1016,7 @@
    "address": "Convene 100 Stockton",
    "lat": 37.786975,
    "lon": -122.405704,
-   "guests": 29,
+   "guests": 32,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -1205,7 +1050,7 @@
    "address": "Convene 100 Stockton",
    "lat": 37.786975,
    "lon": -122.405704,
-   "guests": 12,
+   "guests": 19,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -1255,6 +1100,40 @@
    ]
   },
   {
+   "id": "evt-hn88ADzHV08mkaT",
+   "title": "@starOS Labs' Presents VibeCode: BuildDeployWin Lab \"Google\" - Learn how to use AI",
+   "url": "https://lu.ma/j37p1vmm",
+   "start": "2027-01-05T19:00:00.000Z",
+   "end": "2027-01-05T20:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Mountain View",
+   "venueHidden": false,
+   "address": "Googleplex",
+   "lat": 37.4220541,
+   "lon": -122.08532419999999,
+   "guests": 4,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "starOS labs.",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/gallery-images/image-gen/invites/campsite-2026-11-09-invite-13.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
    "id": "evt-QMgxFFT32h1iOVi",
    "title": "indie game dev coworking <3",
    "url": "https://lu.ma/gpw3d0ll",
@@ -1267,7 +1146,7 @@
    "address": "Museum of Art and Digital Entertainment - (MADE)",
    "lat": 37.8019902,
    "lon": -122.2743559,
-   "guests": 16,
+   "guests": 20,
    "calendar": "the MADE (museum of art and digital entertainment)",
    "calendarVerified": false,
    "hosts": [
@@ -1306,7 +1185,7 @@
    "address": null,
    "lat": 37.42775490627123,
    "lon": -122.1781256291524,
-   "guests": 217,
+   "guests": 0,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -1345,14 +1224,14 @@
    "address": "Sports Basement Bryant Street",
    "lat": 37.767020699999996,
    "lon": -122.4109325,
-   "guests": 47,
+   "guests": 53,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
     {
      "name": "Redd",
      "verified": false,
-     "bio": "AI Saas Builder； SEO； Vibe Coding"
+     "bio": "Founder @ SmartCited | SEO & GEO Strategist | Event Ambassador @ Pollo AI | Johns Hopkins Alum | San Francisco"
     },
     {
      "name": "Pollo AI",
@@ -1384,7 +1263,7 @@
    "address": "Fire Truck House",
    "lat": 37.4250853,
    "lon": -122.17168230000001,
-   "guests": 32,
+   "guests": 38,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -1438,7 +1317,7 @@
    "address": "W San Francisco",
    "lat": 37.7854161,
    "lon": -122.4002069,
-   "guests": 200,
+   "guests": 215,
    "calendar": "Silicon Zombies",
    "calendarVerified": false,
    "hosts": [
@@ -1458,7 +1337,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 50,
+   "spotsRemaining": 35,
    "cover": "https://images.lumacdn.com/uploads/o2/0c3100bd-143e-4d41-9bf2-3d5a89459692.jpg",
    "feeds": [
     "cat-ai"
@@ -1492,7 +1371,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 46,
+   "spotsRemaining": 45,
    "cover": "https://images.lumacdn.com/uploads/jt/2a1a5ff7-9c14-459d-9b6c-0aabe1777dca.jpg",
    "feeds": [
     "cat-tech"
@@ -1511,7 +1390,7 @@
    "address": "sudoroom",
    "lat": 37.8350548,
    "lon": -122.2642563,
-   "guests": 13,
+   "guests": 14,
    "calendar": "SudoRoom",
    "calendarVerified": false,
    "hosts": [
@@ -1607,7 +1486,7 @@
    "address": null,
    "lat": 37.445741236660126,
    "lon": -122.15976740966357,
-   "guests": 43,
+   "guests": 46,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -1646,7 +1525,7 @@
    "address": null,
    "lat": 37.78748151404932,
    "lon": -122.40792019117703,
-   "guests": 19,
+   "guests": 24,
    "calendar": "SF Personal AI Agents",
    "calendarVerified": false,
    "hosts": [
@@ -1705,7 +1584,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 27,
+   "spotsRemaining": 21,
    "cover": "https://images.lumacdn.com/uploads/s8/94468442-1928-4d0e-900f-7191649151aa.png",
    "feeds": [
     "cat-ai"
@@ -1758,7 +1637,7 @@
    "address": "505 Howard St",
    "lat": 37.7882676,
    "lon": -122.3961811,
-   "guests": 404,
+   "guests": 436,
    "calendar": "dana",
    "calendarVerified": false,
    "hosts": [
@@ -1803,7 +1682,7 @@
    "address": null,
    "lat": 37.76949518366041,
    "lon": -122.42175254083025,
-   "guests": 27,
+   "guests": 30,
    "calendar": "Stop The AI Race",
    "calendarVerified": false,
    "hosts": [
@@ -1871,7 +1750,7 @@
    "address": "Thriller Social Club",
    "lat": 37.779212199999996,
    "lon": -122.39810030000001,
-   "guests": 34,
+   "guests": 35,
    "calendar": "Ascent Valley Community Events",
    "calendarVerified": false,
    "hosts": [
@@ -1910,7 +1789,7 @@
    "address": "AI Start Academy",
    "lat": 37.766359099999995,
    "lon": -122.42353539999999,
-   "guests": 60,
+   "guests": 69,
    "calendar": "Startup Valley",
    "calendarVerified": false,
    "hosts": [
@@ -1925,7 +1804,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 87,
+   "spotsRemaining": 78,
    "cover": "https://images.lumacdn.com/api-uploads/vo/a7035e89-c278-4833-9625-e546f320c139",
    "feeds": [
     "cat-tech"
@@ -2016,7 +1895,7 @@
    "address": "525 Market St",
    "lat": 37.7906639,
    "lon": -122.39912749999999,
-   "guests": 164,
+   "guests": 173,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -2158,7 +2037,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 208,
+   "spotsRemaining": 207,
    "cover": "https://images.lumacdn.com/uploads/7u/384b3c59-c13c-4556-8661-25f80a896b08.png",
    "feeds": [
     "cat-tech"
@@ -2177,7 +2056,7 @@
    "address": "140 New Montgomery St",
    "lat": 37.786702,
    "lon": -122.400136,
-   "guests": 42,
+   "guests": 44,
    "calendar": "super{set}",
    "calendarVerified": false,
    "hosts": [
@@ -2231,7 +2110,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 26,
+   "spotsRemaining": 24,
    "cover": "https://images.lumacdn.com/uploads/4y/cc97e528-5481-4a89-be03-4069cf65b5d9.png",
    "feeds": [
     "cat-tech"
@@ -2250,7 +2129,7 @@
    "address": "Local Economy",
    "lat": 37.848835799999996,
    "lon": -122.25205740000001,
-   "guests": 40,
+   "guests": 41,
    "calendar": "Local Economy",
    "calendarVerified": false,
    "hosts": [
@@ -2270,7 +2149,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 70,
+   "spotsRemaining": 69,
    "cover": "https://images.lumacdn.com/uploads/ly/6abbe7d8-692b-4472-a22f-c48adae5beee.png",
    "feeds": [
     "discplace-BDj7GNbGlsF7Cka"
@@ -2298,7 +2177,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 20,
+   "spotsRemaining": 7,
    "cover": "https://images.lumacdn.com/uploads/l7/377d033e-a043-4cea-9f2f-09aff8afd183.png",
    "feeds": [
     "cat-ai"
@@ -2351,14 +2230,14 @@
    "address": null,
    "lat": 37.794676046204884,
    "lon": -122.39754176097925,
-   "guests": 109,
+   "guests": 0,
    "calendar": "Emergent",
    "calendarVerified": false,
    "hosts": [
     {
      "name": "Emergent Team",
      "verified": false,
-     "bio": "The first agentic vibe coding platform for serious builders."
+     "bio": "The only AI platform that can build your full business."
     },
     {
      "name": "VisibleBuilders",
@@ -2367,6 +2246,16 @@
     },
     {
      "name": "Women in AI Team",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Kyle Morrison",
+     "verified": false,
+     "bio": "AI Community Lead @ Emergent"
+    },
+    {
+     "name": "Tina Park",
      "verified": false,
      "bio": ""
     }
@@ -2464,7 +2353,7 @@
    "address": "AI Start Academy",
    "lat": 37.766359099999995,
    "lon": -122.42353539999999,
-   "guests": 60,
+   "guests": 83,
    "calendar": "AI START Academy",
    "calendarVerified": false,
    "hosts": [
@@ -2477,9 +2366,9 @@
    "free": true,
    "requireApproval": false,
    "soldOut": false,
-   "waitlist": true,
+   "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 0,
+   "spotsRemaining": 7,
    "cover": "https://images.lumacdn.com/uploads/c1/89d17ad9-4b31-4387-9964-96247b03e77c.png",
    "feeds": [
     "cat-ai"
@@ -2498,7 +2387,7 @@
    "address": null,
    "lat": 37.791078780127094,
    "lon": -122.40045520642346,
-   "guests": 250,
+   "guests": 305,
    "calendar": "Devnovate",
    "calendarVerified": false,
    "hosts": [
@@ -2511,6 +2400,16 @@
      "name": "AWS Builder Loft",
      "verified": false,
      "bio": "https://builder.aws.com/connect/events?tab=discover&tag=builder-loft-SF\nRequired: 18+, Valid Physical ID, Non-ADA vehicles NOT allowed."
+    },
+    {
+     "name": "Javier Garza",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "John Lins",
+     "verified": false,
+     "bio": "Co-pres of showerhacks.org\nI run meets.chat"
     }
    ],
    "free": true,
@@ -2519,7 +2418,7 @@
    "waitlist": false,
    "nearCapacity": false,
    "spotsRemaining": null,
-   "cover": "https://images.lumacdn.com/uploads/sw/1a3afd2b-b0c0-4552-820f-a47e0ca2d0c5.png",
+   "cover": "https://images.lumacdn.com/uploads/dc/78e8818f-db61-4ce8-a7ef-ab07312a331e.png",
    "feeds": [
     "cat-ai"
    ]
@@ -2687,7 +2586,7 @@
    "address": "The Faight Collective",
    "lat": 37.7719923,
    "lon": -122.42996919999999,
-   "guests": 166,
+   "guests": 180,
    "calendar": "Anchor Events",
    "calendarVerified": false,
    "hosts": [
@@ -2717,10 +2616,44 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 49,
+   "spotsRemaining": 35,
    "cover": "https://images.lumacdn.com/uploads/d8/9eb12d86-beff-42ac-a0cd-a0b3e7e6c598.png",
    "feeds": [
     "discplace-BDj7GNbGlsF7Cka"
+   ]
+  },
+  {
+   "id": "evt-kX0eVt6H5WMvjue",
+   "title": "Bay Area Nix Meetup second Fridays at SudoRoom on January 8th 6PM to 11PM 🕚",
+   "url": "https://lu.ma/o0y0izmh",
+   "start": "2027-01-09T02:00:00.000Z",
+   "end": "2027-01-09T07:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Oakland",
+   "venueHidden": false,
+   "address": "sudoroom",
+   "lat": 37.8350548,
+   "lon": -122.2642563,
+   "guests": 6,
+   "calendar": "Bay Area Nix/NixOS User Group",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Louis Opter",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/event-covers/sk/d74e97ac-dfa8-402c-aa66-f7dc9c9fe86e.png",
+   "feeds": [
+    "cat-tech"
    ]
   },
   {
@@ -2758,6 +2691,60 @@
    ]
   },
   {
+   "id": "evt-oVVYO9wx1KXiHEq",
+   "title": "Ukraine for Investors | SF",
+   "url": "https://lu.ma/8wos0sdj",
+   "start": "2027-01-09T02:00:00.000Z",
+   "end": "2027-01-09T06:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Code 380 at C Ukraine",
+   "lat": 37.798238,
+   "lon": -122.40249499999999,
+   "guests": 3,
+   "calendar": "Victoria",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Samuel Cook",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Nazar Gulyk",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Yevgeniy Drobot",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Ira Hughes",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Sasha",
+     "verified": false,
+     "bio": "Corporate VC/startup attorney, film photographer, traveler, chef"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 197,
+   "cover": "https://images.lumacdn.com/uploads/y7/47ba34cd-1798-4dc3-94ea-02189295be95.webp",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
    "id": "evt-cXNgRL80NX5i42v",
    "title": "The Dollmaker ENCORE Show + Party feat. DJ Clavae",
    "url": "https://lu.ma/1gq9ar38",
@@ -2770,7 +2757,7 @@
    "address": "The Oakland Grove",
    "lat": 37.8251263,
    "lon": -122.2650786,
-   "guests": 54,
+   "guests": 58,
    "calendar": "The Dollmaker - An Immersive Musical",
    "calendarVerified": false,
    "hosts": [
@@ -2937,7 +2924,7 @@
    "soldOut": true,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 169,
+   "spotsRemaining": 171,
    "cover": "https://images.lumacdn.com/uploads/mr/75bfbee5-369e-4941-bb09-2d45aed0fbb5.png",
    "feeds": [
     "cat-ai"
@@ -2956,16 +2943,16 @@
    "address": null,
    "lat": 37.409768575882325,
    "lon": -121.93833264143112,
-   "guests": 67,
+   "guests": 72,
    "calendar": "HUST Alumni Entrepreneurs Association of North America",
    "calendarVerified": false,
    "hosts": [],
    "free": false,
-   "requireApproval": false,
+   "requireApproval": true,
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 133,
+   "spotsRemaining": 128,
    "cover": "https://images.lumacdn.com/uploads/3k/5fe39250-fdcf-4484-b39e-bda527bfb82e.png",
    "feeds": [
     "cat-ai"
@@ -2984,7 +2971,7 @@
    "address": "425 2nd St",
    "lat": 37.784118,
    "lon": -122.394421,
-   "guests": 73,
+   "guests": 74,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -3089,6 +3076,40 @@
    ]
   },
   {
+   "id": "evt-QnuEjTkC5J17jhC",
+   "title": "BAD Collective Game Devs Gathering",
+   "url": "https://lu.ma/mqa0sis1",
+   "start": "2027-01-09T19:00:00.000Z",
+   "end": "2027-01-10T03:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Saluhall SF",
+   "lat": 37.7829915,
+   "lon": -122.4090678,
+   "guests": 20,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "BAD Collective",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/yq/1ce09936-afd4-41aa-9862-152e388d17da.jpg",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
    "id": "evt-33vzIVuARFEScwB",
    "title": "Junbi Mountain View Matcha Omakase Experience",
    "url": "https://lu.ma/0rsh0b1b",
@@ -3129,7 +3150,7 @@
    "address": "Central Park Library",
    "lat": 37.3404221,
    "lon": -121.97343199999997,
-   "guests": 3,
+   "guests": 5,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -3252,7 +3273,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 169,
+   "spotsRemaining": 142,
    "cover": "https://images.lumacdn.com/uploads/q8/ca632a6d-cc6e-47a4-9c19-158c165e83d3.png",
    "feeds": [
     "cat-ai"
@@ -3286,7 +3307,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 65,
+   "spotsRemaining": 63,
    "cover": "https://images.lumacdn.com/uploads/6b/d2773967-e68d-4412-927b-1b23bf243c2a.png",
    "feeds": [
     "cat-tech"
@@ -3305,7 +3326,7 @@
    "address": "3200 Patrick Henry Dr",
    "lat": 37.395817799999996,
    "lon": -121.98578330000001,
-   "guests": 11,
+   "guests": 15,
    "calendar": "Breaking Models 🚨 AI Security",
    "calendarVerified": false,
    "hosts": [
@@ -3339,7 +3360,7 @@
    "address": "3200 Patrick Henry Dr",
    "lat": 37.395817799999996,
    "lon": -121.98578330000001,
-   "guests": 3,
+   "guests": 4,
    "calendar": "HD Calendar",
    "calendarVerified": false,
    "hosts": [
@@ -3412,7 +3433,7 @@
    "address": "20 Park Rd",
    "lat": 37.575662099999995,
    "lon": -122.3433207,
-   "guests": 55,
+   "guests": 77,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -3427,7 +3448,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 95,
+   "spotsRemaining": 73,
    "cover": "https://images.lumacdn.com/uploads/3u/3139ee4b-9769-4a95-b4f7-f75a45f5797a.png",
    "feeds": [
     "cat-tech"
@@ -3446,7 +3467,7 @@
    "address": "2665 N First St",
    "lat": 37.3876565,
    "lon": -121.93002440000001,
-   "guests": 7,
+   "guests": 8,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -3461,7 +3482,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 73,
+   "spotsRemaining": 22,
    "cover": "https://images.lumacdn.com/uploads/o0/414c4b9d-2d8d-4608-8051-ff2a84b5ab6c.jpg",
    "feeds": [
     "cat-ai"
@@ -3480,7 +3501,7 @@
    "address": null,
    "lat": 37.78388424797153,
    "lon": -122.4055530268548,
-   "guests": 5,
+   "guests": 20,
    "calendar": "Press Club",
    "calendarVerified": false,
    "hosts": [
@@ -3500,7 +3521,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 75,
+   "spotsRemaining": 106,
    "cover": "https://images.lumacdn.com/uploads/v2/18c3f4b8-1121-44a9-95de-bfc6fcbf3194.png",
    "feeds": [
     "cat-ai"
@@ -3578,7 +3599,7 @@
    "address": null,
    "lat": 37.409768575882325,
    "lon": -121.93833264143112,
-   "guests": 9,
+   "guests": 23,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -3598,7 +3619,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 170,
+   "spotsRemaining": 152,
    "cover": "https://images.lumacdn.com/uploads/3h/15879a17-2d2e-40e5-b864-c3711b0a495c.png",
    "feeds": [
     "cat-tech"
@@ -3617,7 +3638,7 @@
    "address": "Cupid's Span",
    "lat": 37.791583300000006,
    "lon": -122.39,
-   "guests": 372,
+   "guests": 394,
    "calendar": "Bio-Health Athletic Club",
    "calendarVerified": false,
    "hosts": [
@@ -3666,7 +3687,7 @@
    "address": "1217 Dolores St",
    "lat": 37.7499143,
    "lon": -122.4246848,
-   "guests": 44,
+   "guests": 47,
    "calendar": "ControlAI San Francisco Citizen Group",
    "calendarVerified": false,
    "hosts": [
@@ -3759,7 +3780,7 @@
    "address": null,
    "lat": 37.78028698189375,
    "lon": -122.27192272681299,
-   "guests": 303,
+   "guests": 332,
    "calendar": "Persian Bioconnect",
    "calendarVerified": false,
    "hosts": [
@@ -3789,8 +3810,8 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 97,
-   "cover": "https://images.lumacdn.com/uploads/uv/cd85339b-7d06-447c-bfb6-2f593b3391b1.png",
+   "spotsRemaining": 68,
+   "cover": "https://images.lumacdn.com/uploads/gj/bbeb6767-58ba-466e-beee-065bbb4ddf30.jpg",
    "feeds": [
     "cat-tech"
    ]
@@ -3830,45 +3851,6 @@
    ]
   },
   {
-   "id": "evt-wnZXhnIcRu1wfqF",
-   "title": "JPM Kick-Off: Funding Early Technical Risk",
-   "url": "https://lu.ma/9oamciy7",
-   "start": "2027-01-10T21:30:00.000Z",
-   "end": "2027-01-11T00:30:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": false,
-   "address": "Pebblebed",
-   "lat": 37.7666648,
-   "lon": -122.4161551,
-   "guests": 24,
-   "calendar": null,
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Robert H Lee",
-     "verified": false,
-     "bio": "https://tiny.cc/bfsp001"
-    },
-    {
-     "name": "NeuroSpike",
-     "verified": false,
-     "bio": null
-    }
-   ],
-   "free": true,
-   "requireApproval": true,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": 76,
-   "cover": "https://images.lumacdn.com/uploads/ax/5d6927b0-7564-44ba-9bad-4ae0fb59ebbf.png",
-   "feeds": [
-    "cat-tech"
-   ]
-  },
-  {
    "id": "evt-2prKvNFDagKd6mg",
    "title": "Femtech Investor Warm Up for JPM Healthcare Week",
    "url": "https://lu.ma/nhfkux11",
@@ -3901,7 +3883,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 39,
+   "spotsRemaining": 32,
    "cover": "https://images.lumacdn.com/uploads/d9/954bf6ad-f45f-4c7b-b09a-8aa245b88b1f.png",
    "feeds": [
     "cat-tech"
@@ -3920,7 +3902,7 @@
    "address": null,
    "lat": 37.39178224549342,
    "lon": -122.07898377562572,
-   "guests": 7,
+   "guests": 9,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -3935,7 +3917,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 93,
+   "spotsRemaining": 21,
    "cover": "https://images.lumacdn.com/uploads/66/7b06eaa3-3c48-413e-8b59-bfc22626caff.jpg",
    "feeds": [
     "cat-ai"
@@ -3988,7 +3970,7 @@
    "address": null,
    "lat": 37.39537951157119,
    "lon": -121.98098256735341,
-   "guests": 386,
+   "guests": 397,
    "calendar": "Physical AI Builders",
    "calendarVerified": false,
    "hosts": [
@@ -4037,7 +4019,7 @@
    "address": "Bakar Fitness & Recreation Center at UCSF Mission Bay",
    "lat": 37.768121199999996,
    "lon": -122.3930817,
-   "guests": 55,
+   "guests": 57,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -4101,7 +4083,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 11,
+   "spotsRemaining": 10,
    "cover": "https://images.lumacdn.com/uploads/7s/3d344b5e-70de-43dc-b13c-43023c89b689.png",
    "feeds": [
     "cat-tech"
@@ -4148,7 +4130,7 @@
    "address": "Computer History Museum",
    "lat": 37.4142744,
    "lon": -122.077409,
-   "guests": 123,
+   "guests": 132,
    "calendar": "K-PAI & DLA Piper",
    "calendarVerified": false,
    "hosts": [
@@ -4168,7 +4150,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 127,
+   "spotsRemaining": 118,
    "cover": "https://images.lumacdn.com/uploads/cl/6e18c083-1c62-4f85-9054-c802219ad55f.png",
    "feeds": [
     "cat-ai"
@@ -4221,7 +4203,7 @@
    "address": "Museum of Art and Digital Entertainment - (MADE)",
    "lat": 37.8019902,
    "lon": -122.2743559,
-   "guests": 14,
+   "guests": 16,
    "calendar": "the MADE (museum of art and digital entertainment)",
    "calendarVerified": false,
    "hosts": [
@@ -4241,7 +4223,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 31,
+   "spotsRemaining": 29,
    "cover": "https://images.lumacdn.com/uploads/w9/0d1bf7ce-8e23-4103-8025-a4c68cb5a66e.png",
    "feeds": [
     "cat-tech"
@@ -4309,7 +4291,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 174,
+   "spotsRemaining": 170,
    "cover": "https://images.lumacdn.com/uploads/5d/b3047639-596d-4625-ae39-129f98071f5a.png",
    "feeds": [
     "cat-ai"
@@ -4385,7 +4367,7 @@
    "free": true,
    "requireApproval": true,
    "soldOut": false,
-   "waitlist": false,
+   "waitlist": true,
    "nearCapacity": false,
    "spotsRemaining": null,
    "cover": "https://images.lumacdn.com/uploads/0y/31b533ba-b7e9-4129-b908-7936022a0d0e.jpg",
@@ -4406,7 +4388,7 @@
    "address": "512 2nd St",
    "lat": 37.782731,
    "lon": -122.3936748,
-   "guests": 225,
+   "guests": 235,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -4483,7 +4465,7 @@
    "address": null,
    "lat": 37.78748151404932,
    "lon": -122.41247202518682,
-   "guests": 146,
+   "guests": 160,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -4503,7 +4485,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 354,
+   "spotsRemaining": 340,
    "cover": "https://images.lumacdn.com/uploads/o9/3d967936-e4b7-4e98-811f-0d2d53fed8fc.jpg",
    "feeds": [
     "cat-tech"
@@ -4522,7 +4504,7 @@
    "address": "Hanwha AI Center",
    "lat": 37.7898731,
    "lon": -122.4053026,
-   "guests": 195,
+   "guests": 231,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -4547,7 +4529,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 105,
+   "spotsRemaining": 69,
    "cover": "https://images.lumacdn.com/uploads/zh/d7d5e52b-cc74-4b03-8706-bc97c9451296.png",
    "feeds": [
     "cat-tech"
@@ -4605,7 +4587,7 @@
    "address": null,
    "lat": 37.791078780127094,
    "lon": -122.40955933489283,
-   "guests": 12,
+   "guests": 0,
    "calendar": "Alterra Labs",
    "calendarVerified": false,
    "hosts": [
@@ -4633,6 +4615,11 @@
      "name": "Margaret Davidson",
      "verified": false,
      "bio": "Chief of Staff @ Alterra Labs"
+    },
+    {
+     "name": "Morgan Jeffries",
+     "verified": false,
+     "bio": ""
     }
    ],
    "free": true,
@@ -4640,7 +4627,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 38,
+   "spotsRemaining": 36,
    "cover": "https://images.lumacdn.com/uploads/x5/235e5607-e866-47a2-893d-256321cb10f4.png",
    "feeds": [
     "cat-ai"
@@ -4777,7 +4764,7 @@
    "address": null,
    "lat": 37.78388424797153,
    "lon": -122.4146563495676,
-   "guests": 21,
+   "guests": 30,
    "calendar": "Circe Calendar",
    "calendarVerified": false,
    "hosts": [
@@ -4810,9 +4797,9 @@
    "free": true,
    "requireApproval": true,
    "soldOut": false,
-   "waitlist": false,
+   "waitlist": true,
    "nearCapacity": false,
-   "spotsRemaining": 9,
+   "spotsRemaining": 0,
    "cover": "https://images.lumacdn.com/uploads/o1/f23d6070-9ad1-4d1c-bd01-18307b51c677.png",
    "feeds": [
     "cat-tech"
@@ -4893,6 +4880,11 @@
      "name": "Piotr Byrski",
      "verified": false,
      "bio": null
+    },
+    {
+     "name": "Ian  Quigley",
+     "verified": false,
+     "bio": null
     }
    ],
    "free": true,
@@ -4900,94 +4892,10 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 132,
+   "spotsRemaining": 118,
    "cover": "https://images.lumacdn.com/uploads/yc/68e8a00f-2ec5-4872-a8fc-379e7cc8b61a.png",
    "feeds": [
     "cat-ai"
-   ]
-  },
-  {
-   "id": "evt-AuiD6zVxJVG6wFa",
-   "title": "Healthcare Abundance Happy Hour",
-   "url": "https://lu.ma/6f1b8n39",
-   "start": "2027-01-12T00:30:00.000Z",
-   "end": "2027-01-12T02:00:00.000Z",
-   "timezone": "America/Los_Angeles",
-   "online": false,
-   "city": "San Francisco",
-   "venueHidden": true,
-   "address": null,
-   "lat": 37.79827331228266,
-   "lon": -122.39462802078987,
-   "guests": 86,
-   "calendar": null,
-   "calendarVerified": false,
-   "hosts": [
-    {
-     "name": "Arthur MacWaters",
-     "verified": false,
-     "bio": null
-    },
-    {
-     "name": "Healthcare AI Guy Media",
-     "verified": false,
-     "bio": "Get smarter about AI in healthcare in just 5 minutes. Trusted by 60,000+ readers from Google, a16z, & more."
-    },
-    {
-     "name": "Yash Patel",
-     "verified": false,
-     "bio": "Co-Founder and CEO of Legion Health (YC S21)"
-    },
-    {
-     "name": "Don Dao",
-     "verified": false,
-     "bio": "COO at Nolla Health"
-    },
-    {
-     "name": "Andrew Arruda",
-     "verified": false,
-     "bio": null
-    },
-    {
-     "name": "Daniel G Wilson",
-     "verified": false,
-     "bio": "Mental health + AI founder—\n@LegionHealth\n (YC S21) | ex-MSFT | Join my startup and mental health journey and hear the lessons I've learned "
-    },
-    {
-     "name": "Sean Geiger",
-     "verified": false,
-     "bio": null
-    },
-    {
-     "name": "Sebastian Caliri",
-     "verified": false,
-     "bio": ""
-    },
-    {
-     "name": "8VC Events",
-     "verified": false,
-     "bio": null
-    },
-    {
-     "name": "Adam Meier",
-     "verified": false,
-     "bio": null
-    },
-    {
-     "name": "Drew Oetting",
-     "verified": false,
-     "bio": null
-    }
-   ],
-   "free": true,
-   "requireApproval": true,
-   "soldOut": false,
-   "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": null,
-   "cover": "https://images.lumacdn.com/uploads/9p/ef5e8e13-2108-4eb7-823f-b70cd2f3bf9f.jpg",
-   "feeds": [
-    "cat-tech"
    ]
   },
   {
@@ -5077,8 +4985,8 @@
    "requireApproval": true,
    "soldOut": false,
    "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": 12,
+   "nearCapacity": true,
+   "spotsRemaining": 2,
    "cover": "https://images.lumacdn.com/uploads/2z/ac4fee9e-3af3-4f0e-a8b3-c15eb7b7d7ac.png",
    "feeds": [
     "cat-tech"
@@ -5097,7 +5005,7 @@
    "address": "House of AI",
    "lat": 37.774522999999995,
    "lon": -122.40312300000001,
-   "guests": 473,
+   "guests": 476,
    "calendar": "Mito Health Events",
    "calendarVerified": false,
    "hosts": [
@@ -5132,7 +5040,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 527,
+   "spotsRemaining": 524,
    "cover": "https://images.lumacdn.com/uploads/0j/ec089159-55c0-4b7d-95b7-80abc00148b9.jpg",
    "feeds": [
     "cat-ai",
@@ -5152,7 +5060,7 @@
    "address": null,
    "lat": 37.78748151404932,
    "lon": -122.40336835716724,
-   "guests": 510,
+   "guests": 521,
    "calendar": null,
    "calendarVerified": false,
    "hosts": [
@@ -5186,7 +5094,7 @@
    "address": "599 Fairchild Dr",
    "lat": 37.4029431,
    "lon": -122.049944,
-   "guests": 240,
+   "guests": 268,
    "calendar": "Circuit Launch Calendar",
    "calendarVerified": false,
    "hosts": [
@@ -5206,7 +5114,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 110,
+   "spotsRemaining": 132,
    "cover": "https://images.lumacdn.com/uploads/oh/9bce4eba-787c-4eed-bbec-da9e3e78c2cc.jpg",
    "feeds": [
     "cat-ai"
@@ -5225,7 +5133,7 @@
    "address": null,
    "lat": 37.801870578360436,
    "lon": -122.41447776105623,
-   "guests": 219,
+   "guests": 232,
    "calendar": "exe.dev",
    "calendarVerified": false,
    "hosts": [
@@ -5292,6 +5200,40 @@
    ]
   },
   {
+   "id": "evt-Rm31xHu7lLTaZFN",
+   "title": "Nebius LIFT: AI Dinner",
+   "url": "https://lu.ma/zynig8z3",
+   "start": "2027-01-12T02:00:00.000Z",
+   "end": "2027-01-12T04:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.79827331228266,
+   "lon": -122.45836336735081,
+   "guests": 0,
+   "calendar": "Nebius for Startups",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Nebius for Startups",
+     "verified": false,
+     "bio": "Nebius for Startups helps AI startups scale with ease through AI infra and growth partnership. Apply today at www.nebius.com/startups"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 36,
+   "cover": "https://images.lumacdn.com/gallery-images/uk/866279ef-86c3-45a5-bdaf-816eb6d3754f.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
    "id": "evt-FP58x3WNvYoAjdi",
    "title": "Scaling AI-Native Healthcare Companies with Allen Lu, Head of AI at Assort Health & Ash Bhat, VP R&D at Commure",
    "url": "https://lu.ma/bizx2m6p",
@@ -5338,7 +5280,7 @@
    "address": "Sequoia Fabrica Community Workshop",
    "lat": 37.762549299999996,
    "lon": -122.399717,
-   "guests": 15,
+   "guests": 18,
    "calendar": "Open Circuit SF",
    "calendarVerified": false,
    "hosts": [
@@ -5421,7 +5363,7 @@
    "address": "sudoroom",
    "lat": 37.8350548,
    "lon": -122.2642563,
-   "guests": 5,
+   "guests": 6,
    "calendar": "SudoRoom",
    "calendarVerified": false,
    "hosts": [
@@ -5511,6 +5453,84 @@
    "nearCapacity": false,
    "spotsRemaining": null,
    "cover": "https://images.lumacdn.com/uploads/8e/7b092425-3262-4669-b35c-7025108f2a0c.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-W2AgrVyNDtEcGh1",
+   "title": "Berkeley SkyDeck Founders & Investors: JPM Morning Networking Bagels & Coffee",
+   "url": "https://lu.ma/SkyDeckJPMbreakfast2027",
+   "start": "2027-01-12T16:00:00.000Z",
+   "end": "2027-01-12T18:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.794676046204884,
+   "lon": -122.39754176097925,
+   "guests": 0,
+   "calendar": "Berkeley SkyDeck",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Berkeley SkyDeck",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Sanjay Velappan",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Heather",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 13,
+   "cover": "https://images.lumacdn.com/gallery-images/9m/cc9994de-f46e-4128-a763-3803f9b9059a",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-LxxMkNtIXTVU1Xx",
+   "title": "Explore AI Store Street & Get a New Year Red Envelope at Smart Living 2027",
+   "url": "https://lu.ma/8xzzd5w5",
+   "start": "2027-01-12T16:30:00.000Z",
+   "end": "2027-01-13T02:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Mountain View",
+   "venueHidden": false,
+   "address": "Computer History Museum",
+   "lat": 37.4142744,
+   "lon": -122.077409,
+   "guests": 6,
+   "calendar": "Aitizen Event",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Christy Crouse",
+     "verified": false,
+     "bio": "Co-Founder of Center of the Universe"
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/r9/8de9fe1c-43b4-4eee-854d-44ccfaf54c75.png",
    "feeds": [
     "cat-ai"
    ]
@@ -5650,7 +5670,7 @@
    "address": "135 Constitution Dr",
    "lat": 37.4850527,
    "lon": -122.1762167,
-   "guests": 69,
+   "guests": 72,
    "calendar": "Equitech AI - Silicon Valley",
    "calendarVerified": false,
    "hosts": [
@@ -5685,7 +5705,7 @@
    "soldOut": false,
    "waitlist": false,
    "nearCapacity": false,
-   "spotsRemaining": 231,
+   "spotsRemaining": 228,
    "cover": "https://images.lumacdn.com/uploads/e8/98dc667a-eba1-48cc-a836-8d8f36cc1b1a.png",
    "feeds": [
     "cat-ai"
@@ -5748,6 +5768,45 @@
    "cover": "https://images.lumacdn.com/uploads/my/1259ac6f-cf9c-4491-82f5-39dcf3139de0.png",
    "feeds": [
     "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-1ym5FsUWSYLXela",
+   "title": "YC for Rare at JPM: Founder Showcase with Boom Capital and Global Genes",
+   "url": "https://lu.ma/gl8391ww",
+   "start": "2027-01-12T18:00:00.000Z",
+   "end": "2027-01-12T19:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.78028698189375,
+   "lon": -122.40391423080813,
+   "guests": 0,
+   "calendar": "Boom House by Boom Capital",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Boom Capital",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Charlene Son Rigby",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/6k/982b2225-5429-4871-bad1-1705593d92e5.png",
+   "feeds": [
+    "cat-tech"
    ]
   },
   {
@@ -5852,10 +5911,10 @@
    "timezone": "America/Los_Angeles",
    "online": false,
    "city": "San Francisco",
-   "venueHidden": false,
-   "address": "Bay Club San Francisco",
-   "lat": 37.8034776,
-   "lon": -122.40270840000001,
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.801870578360436,
+   "lon": -122.40081949590885,
    "guests": 0,
    "calendar": "Women Tech Meetup",
    "calendarVerified": false,
@@ -5863,7 +5922,7 @@
     {
      "name": "Dasha Shunina",
      "verified": false,
-     "bio": "Events @OpenRouter"
+     "bio": ""
     },
     {
      "name": "Katherine Sakovich",
@@ -5890,6 +5949,50 @@
    "cover": "https://images.lumacdn.com/uploads/eh/5b816653-00df-4a4e-ab2e-7f8be93213d9.png",
    "feeds": [
     "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-tvR6Za5KGJVY0vH",
+   "title": "Early-Stage Investing in Longevity, AgeTech and AI: 2027 Outlook",
+   "url": "https://lu.ma/nfkkfamc",
+   "start": "2027-01-12T20:00:00.000Z",
+   "end": "2027-01-12T22:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Hanwha AI Center",
+   "lat": 37.7898731,
+   "lon": -122.4053026,
+   "guests": 0,
+   "calendar": "AgeTech SF",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "AgeTech SF",
+     "verified": false,
+     "bio": "AgeTech SF"
+    },
+    {
+     "name": "Dan Jung",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Mari Branzuela",
+     "verified": false,
+     "bio": "Co-Founder, AgeWell Innovators"
+    }
+   ],
+   "free": false,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 35,
+   "cover": "https://images.lumacdn.com/event-covers/55/5ba3d079-d34b-4a03-85d3-cb6061935643.png",
+   "feeds": [
+    "cat-ai"
    ]
   },
   {
@@ -5929,10 +6032,2518 @@
    "requireApproval": true,
    "soldOut": false,
    "waitlist": false,
-   "nearCapacity": false,
-   "spotsRemaining": 7,
+   "nearCapacity": true,
+   "spotsRemaining": 5,
    "cover": "https://images.lumacdn.com/uploads/lx/8df32b3a-73a7-4e28-9e2c-498fd11f576b.png",
    "feeds": [
+    "discplace-BDj7GNbGlsF7Cka"
+   ]
+  },
+  {
+   "id": "evt-PwWXZZ8BQ2kVcd6",
+   "title": "JPM Innovation Networking Lounge",
+   "url": "https://lu.ma/5ruyhy2l",
+   "start": "2027-01-12T21:00:00.000Z",
+   "end": "2027-01-13T00:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Hawthorn SF Nightclub and Lounge",
+   "lat": 37.787991999999996,
+   "lon": -122.40429400000001,
+   "guests": 459,
+   "calendar": "ScaleSpark.ai",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Katie Whitcraft",
+     "verified": false,
+     "bio": "Ops Rebel with a Cause 💥 | Slashing Waste, Fixing Chaos & Making Systems Sing | Biz Ops for Startups, Giants & Do-Gooders Alike"
+    },
+    {
+     "name": "Charla Triplett",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Maria Pienaar",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Kim Fisher",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 141,
+   "cover": "https://images.lumacdn.com/uploads/y3/b162524f-a97b-4200-9f44-cf5e683829ca.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-ebeQb8CirDm0Zo6",
+   "title": "10th Future & Health Summit: Investment in the Age of AI",
+   "url": "https://lu.ma/g6awn8gy",
+   "start": "2027-01-12T21:00:00.000Z",
+   "end": "2027-01-13T01:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "360 Spear St suite 300",
+   "lat": 37.7890924,
+   "lon": -122.3899824,
+   "guests": 0,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Future and Health",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Ashish Atreja",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Shuchi Rana",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Ritesh Patel",
+     "verified": false,
+     "bio": "25 + years experience in tech, marketing, ad and healthcare"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/xu/e5e92f9a-2aa4-4957-8b15-0e540d1f1853.jpg",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-btrgtoiOkWJXFql",
+   "title": "Biotech & AI Coffee with Cycore",
+   "url": "https://lu.ma/329nl7jx",
+   "start": "2027-01-12T21:30:00.000Z",
+   "end": "2027-01-12T22:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "The Grove Restaurant & Bar",
+   "lat": 37.786542399999995,
+   "lon": -122.40198620000001,
+   "guests": 54,
+   "calendar": "Cycore",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Kevin Barona",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Michelle (Sasha) Hunt",
+     "verified": false,
+     "bio": "Sr Director of Growth @ Cycore"
+    },
+    {
+     "name": "Matt Plisky",
+     "verified": false,
+     "bio": "Partner Marketing Manager @ Cycore"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/gallery-images/ac/f40df4af-1ac7-4e8b-b5c5-b015bcaa795a.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-6JqxxX7a4KjRUAf",
+   "title": "Monthly Hackathon: AI Agent Hackathon Series",
+   "url": "https://lu.ma/equitech-hackathon-01-12-27",
+   "start": "2027-01-12T21:30:00.000Z",
+   "end": "2027-01-13T01:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Menlo Park",
+   "venueHidden": false,
+   "address": "135 Constitution Dr",
+   "lat": 37.4850527,
+   "lon": -122.1762167,
+   "guests": 102,
+   "calendar": "Equitech AI - Silicon Valley",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Equitech AI",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Sheena Tu",
+     "verified": false,
+     "bio": "Co-founder at Equitech AI (Formerly TechEquity Ai)"
+    },
+    {
+     "name": "Mahan Soltanzadeh",
+     "verified": false,
+     "bio": "Co-founder at Equitech AI (Formerly TechEquity Ai)"
+    },
+    {
+     "name": "Dave Nielsen",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Silicon Valley AI Hub",
+     "verified": false,
+     "bio": "The Silicon Valley AI Hub is a community space in Menlo Park where developers, founders and AI leaders come together to build what's next!"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 498,
+   "cover": "https://images.lumacdn.com/uploads/kb/37066236-f90d-4e05-9c7a-b26af584a49d.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-h5mbXB1ewYvWtB1",
+   "title": "VC Village + Bonneville Labs @ JPM",
+   "url": "https://lu.ma/JPMStartupInvestors",
+   "start": "2027-01-12T21:30:00.000Z",
+   "end": "2027-01-13T00:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.78748151404932,
+   "lon": -122.39426468914768,
+   "guests": 0,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Bonneville Labs",
+     "verified": false,
+     "bio": "Bonneville Labs gives biotech builders flexible lab space and the support to move faster."
+    },
+    {
+     "name": "Ash Kumra",
+     "verified": false,
+     "bio": "Inc Magazine Columnist\nAixBio Community Bonneville Labs\nAi Collective SF Chapter Leader"
+    },
+    {
+     "name": "Luke Blauch",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Ivan Smiljanic",
+     "verified": false,
+     "bio": "Co-founder and investor"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 239,
+   "cover": "https://images.lumacdn.com/uploads/ps/6c92aa2b-01b4-4b0b-b44c-abe4c8cb7a6f.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-C3NwCsUFiF2ndFI",
+   "title": "Neurotech X Cancer Forum @ JPM27, Presented by Kindred Ventures, Brain Gardener's Club, and Neurotech Futures",
+   "url": "https://lu.ma/o0yzdbvx",
+   "start": "2027-01-12T22:00:00.000Z",
+   "end": "2027-01-13T01:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.794676046204884,
+   "lon": -122.40209405546213,
+   "guests": 0,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Naveen Rao",
+     "verified": false,
+     "bio": "Neurotech Futurist. Writer, Analyst, Ecosystem Builder. Also: Dad, Runner, Reader. Where's the coffee?"
+    },
+    {
+     "name": "Kindred Ventures",
+     "verified": false,
+     "bio": "Kindred Ventures backs visionary and relentless founders building the future."
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 16,
+   "cover": "https://images.lumacdn.com/uploads/7m/bcf9b6be-11a1-48ea-88ef-d4c1b18681f1.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-4fkHh87zbEAfNZ2",
+   "title": "Vegas to Valley: CES Edition",
+   "url": "https://lu.ma/owymeslz",
+   "start": "2027-01-12T22:30:00.000Z",
+   "end": "2027-01-13T02:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Palo Alto",
+   "venueHidden": false,
+   "address": "Venture Dock",
+   "lat": 37.4492166,
+   "lon": -122.15877200000001,
+   "guests": 0,
+   "calendar": "Venture Dock's Calendar",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Venture Dock",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Sangbae Jung",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Rex Yoo",
+     "verified": false,
+     "bio": "IBK Changgong Silicon Valley"
+    },
+    {
+     "name": "Jihun Yeon",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Vinod Paniker",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 108,
+   "cover": "https://images.lumacdn.com/uploads/ca/88fcb6d7-8fcb-4204-9b7c-fc9b1b235a86.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-lBpnVBEN5VjWD5D",
+   "title": "AI Native Startups - Silicon Valley Entrepreneurs",
+   "url": "https://lu.ma/4c4kys1u",
+   "start": "2027-01-12T23:30:00.000Z",
+   "end": "2027-01-13T03:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Jose",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.38818497941564,
+   "lon": -121.9279623714063,
+   "guests": 213,
+   "calendar": "Silicon Valley Entrepreneurs & AI Startups",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Physical AI Builders & Entrepreneurs",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "SVE Silicon Valley Entrepreneurs",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "David Cao",
+     "verified": false,
+     "bio": "Venture Capital Investor, Community Builder.  Long 100 Capital.\nUxV, Drone, SupplyChain, SpaceTech\nPhysical AI Builders."
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/qh/1e37d81f-ccb2-4eef-9163-88a63568d1cd.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-Oj3JplRbhvbKTon",
+   "title": "Build for Impact Startup Showcase + Reception at JPM27",
+   "url": "https://lu.ma/q3437hjq",
+   "start": "2027-01-13T00:00:00.000Z",
+   "end": "2027-01-13T02:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Wharton San Francisco",
+   "lat": 37.7894934,
+   "lon": -122.38925680000001,
+   "guests": 0,
+   "calendar": "Bessel",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Chris danek",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 267,
+   "cover": "https://images.lumacdn.com/uploads/yf/2821bb0e-d031-49c6-a50f-90f29feea163.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-DgyNLvjbcOySO2E",
+   "title": "Center for Innovation Launch @ JPM (ACEP x EMIC)",
+   "url": "https://lu.ma/dwuo6qh6",
+   "start": "2027-01-13T00:00:00.000Z",
+   "end": "2027-01-13T02:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Toy Soldier",
+   "lat": 37.791432199999996,
+   "lon": -122.40369820000001,
+   "guests": 124,
+   "calendar": "ACEP x EMIC",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Nick Stark",
+     "verified": false,
+     "bio": "ER Doc & Chair + Healthcare AI @ Lotus"
+    },
+    {
+     "name": "Tim Stephens",
+     "verified": false,
+     "bio": "Emergency Medicine Business Relationships. Serial Innovator."
+    },
+    {
+     "name": "Zaid Altawil",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": true,
+   "nearCapacity": false,
+   "spotsRemaining": 0,
+   "cover": "https://images.lumacdn.com/uploads/8h/1a2132ef-35ae-4baf-a3f6-50f3bae1d247.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-CbANfSzhv7zYNlc",
+   "title": "MD+ Rooftop Social @ JPM",
+   "url": "https://lu.ma/edfa4i4z",
+   "start": "2027-01-13T00:00:00.000Z",
+   "end": "2027-01-13T01:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Doximity",
+   "lat": 37.7809179,
+   "lon": -122.39557359999998,
+   "guests": 4,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Arvind",
+     "verified": false,
+     "bio": "Clinical AI @ doximity.com/ask | Founder @ debriefapp.co | Co-Chair @ mdplus.community | MD @ UNC"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/b8/f942a57f-e16c-4824-9c66-8424cecf1d0b.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-cgBrvXBpvCw6UD6",
+   "title": "The BioMed Summit - JPM 2027",
+   "url": "https://lu.ma/LSEJPM27",
+   "start": "2027-01-13T00:00:00.000Z",
+   "end": "2027-01-13T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.78388424797153,
+   "lon": -122.41010468821119,
+   "guests": 0,
+   "calendar": "Life Science Entreprenuers",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Life Science Entrepreneurs",
+     "verified": false,
+     "bio": "Welcome to LSE, Silicon Valley's premier community dedicated to advancing Bio-Tech, MedTech, HealthTech, and Pharma sectors!"
+    },
+    {
+     "name": "asan",
+     "verified": false,
+     "bio": "ASAN is the national platform connecting South Asians in the U.S. to mentors, investors, employers, customers, opportunities."
+    },
+    {
+     "name": "Cythika Bopearachchi",
+     "verified": false,
+     "bio": "Founder @ Life Science Entrepreneurs"
+    },
+    {
+     "name": "Mohini",
+     "verified": false,
+     "bio": "Co-founder, American South Asian Network (ASAN)\n\nCommunity Builder. DevRel. Mapper."
+    },
+    {
+     "name": "nitin bajaj",
+     "verified": false,
+     "bio": "impacting millions. one life, one story, one product, one life lesson at a time. https://www.theindustryshow.org/"
+    }
+   ],
+   "free": false,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 269,
+   "cover": "https://images.lumacdn.com/uploads/ni/bcdde538-eb44-49d1-955b-a2670dd6c618.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-86MZe8JxIjFIMLh",
+   "title": "The Spotlight: A Celebration of MBC BioLabs Founders",
+   "url": "https://lu.ma/mbc-9yhr",
+   "start": "2027-01-13T00:00:00.000Z",
+   "end": "2027-01-13T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.78388424797153,
+   "lon": -122.40100136549842,
+   "guests": 0,
+   "calendar": "MBC BioLabs - Events",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Rachel Hatano",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Maya Lockwood",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Paddy O'Leary",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Leah Makley",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Alexandra Sesi  ",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/w3/8c39b104-3a1c-4e4f-bbda-9c74365fff02.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-W2M9LA8ahBHXwBg",
+   "title": "From Models to Medicine: Shaping the Future of Drug Discovery & Development (AI4S)",
+   "url": "https://lu.ma/jni2esp9",
+   "start": "2027-01-13T00:00:00.000Z",
+   "end": "2027-01-13T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.78748151404932,
+   "lon": -122.40792019117703,
+   "guests": 0,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Alvin Jogasuria",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Sahar Mor (Bond AI)",
+     "verified": false,
+     "bio": "-> Running Bond AI - 150k AI operators and founders across SF, NY, SEA, and Europe bondcommunity.ai\n-> Writing @ aitidbits.ai\n-> ex-Stripe"
+    },
+    {
+     "name": "Lori Ellis",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Patrick Zhang",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 4820,
+   "cover": "https://images.lumacdn.com/uploads/u3/7c9a70e2-e9bc-4133-88f2-8837a4a18a3d.jpg",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-CYWvPq3gt0K0b04",
+   "title": "TechBrews x JPM Mixer",
+   "url": "https://lu.ma/wrwq00zl",
+   "start": "2027-01-13T00:00:00.000Z",
+   "end": "2027-01-13T03:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "527 Bryant St",
+   "lat": 37.7805874,
+   "lon": -122.39641619999999,
+   "guests": 0,
+   "calendar": "Tech Brews",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Charleston Wong",
+     "verified": false,
+     "bio": "Benchling: Biotech Enablement Rep.\nTechbio Transformers: SF Lead\nTechBrews: SF Lead"
+    },
+    {
+     "name": "Samantha Lee",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Vincent Song",
+     "verified": false,
+     "bio": "Based in San Francisco. Building communities across the Pacific."
+    },
+    {
+     "name": "Sophia McDaniel",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 781,
+   "cover": "https://images.lumacdn.com/gallery-images/57/5f38f81b-f8da-4cb2-80ce-f954cdad54f3.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-XEPnhXE3SN9xgpR",
+   "title": "🩺 Health Tech Breakthrough Summit | JPM Week SF",
+   "url": "https://lu.ma/fblhealth",
+   "start": "2027-01-13T01:00:00.000Z",
+   "end": "2027-01-13T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "CRI (Coordinated Resources Inc. of San Francisco)",
+   "lat": 37.7869806,
+   "lon": -122.39754250000001,
+   "guests": 81,
+   "calendar": "Breakthrough Lab",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Natalie",
+     "verified": false,
+     "bio": "Fully funded selective SF pre-accelerator for top community oriented founders. Curating high quality events for serious founders."
+    },
+    {
+     "name": "Natalie Pan",
+     "verified": false,
+     "bio": "Founder of SF pre-accelerator Funding Breakthrough Lab. Supporting exceptional founders."
+    },
+    {
+     "name": "Vanloan Nguyen",
+     "verified": false,
+     "bio": "Connecting scientists, founders, investors & industry leaders. Building stronger pathways for biotech innovation."
+    },
+    {
+     "name": "Ruby nahal",
+     "verified": false,
+     "bio": "CEO | Founder @ LOOP8"
+    }
+   ],
+   "free": false,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/uv/be5701a4-c000-425f-a7e6-897e14705c0a.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-uppcRB62AWg1ZSj",
+   "title": "JPM 2027 Amplify Funding Summit - Special Invitation For Investors!",
+   "url": "https://lu.ma/8toet7mr",
+   "start": "2027-01-13T01:00:00.000Z",
+   "end": "2027-01-13T03:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Hilton San Francisco Union Square",
+   "lat": 37.7857306,
+   "lon": -122.41011719999999,
+   "guests": 0,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Sebastien Torre",
+     "verified": false,
+     "bio": "Sebastien Torre is a cross-Atlantic entrepreneur, innovation ecosystem builder, & capital access strategist."
+    },
+    {
+     "name": "Lucien",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Rayhana Meftah",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": false,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 9,
+   "cover": "https://images.lumacdn.com/uploads/on/cd7dc8ca-e91e-44d5-89f5-c44c28ac1899.jpg",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-l2fs7PzD9lX3mxK",
+   "title": "Robots on the surgical team",
+   "url": "https://lu.ma/k91k964b",
+   "start": "2027-01-13T01:00:00.000Z",
+   "end": "2027-01-13T03:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Mind the Bridge",
+   "lat": 37.7745604,
+   "lon": -122.39847379999999,
+   "guests": 195,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Mind the Bridge",
+     "verified": false,
+     "bio": "We are global open innovation platform based in Silicon Valley, specialized in bridging startups and corporations worldwide."
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/u2/bb8ecd96-ce50-4f51-a932-4e212be6a109.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-8KbBw6W6xt9hgmW",
+   "title": "AI Hardware: Beyond the GPU and Across the Stack",
+   "url": "https://lu.ma/f4l98mfd",
+   "start": "2027-01-13T01:00:00.000Z",
+   "end": "2027-01-13T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Palo Alto",
+   "venueHidden": false,
+   "address": "Startup Island TAIWAN - Silicon Valley Hub",
+   "lat": 37.427426,
+   "lon": -122.14372209999999,
+   "guests": 0,
+   "calendar": "Startup Island TAIWAN - Silicon Valley Hub",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Startup Island TAIWAN - Silicon Valley Hub",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Uly Su",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Jenny Hsueh",
+     "verified": false,
+     "bio": "Operations Manager at Startup Island TAIWAN - Silicon Valley Hub"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 95,
+   "cover": "https://images.lumacdn.com/uploads/kd/8dc6f4ca-d315-465e-90aa-2bde26d31f7c.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-3AT35kF9yFyDPuu",
+   "title": "Apollo House 2027",
+   "url": "https://lu.ma/apollohouse2027",
+   "start": "2027-01-13T01:00:00.000Z",
+   "end": "2027-01-13T04:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "532 Market St",
+   "lat": 37.7905863,
+   "lon": -122.40033319999998,
+   "guests": 267,
+   "calendar": "StartUp Health Events",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "StartUp Health",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/uj/db0f1b81-6b65-4fcc-8339-93b86454baf4.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-zQlWauNcYl4Ymbs",
+   "title": "Hard Things 7 - Les Karpas, Global Head of Physical AI, Nvidia Inception",
+   "url": "https://lu.ma/mavka-cevq",
+   "start": "2027-01-13T01:00:00.000Z",
+   "end": "2027-01-13T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Redwood City",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.49610296174906,
+   "lon": -122.23831534402197,
+   "guests": 124,
+   "calendar": "Mavka Capital Events",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Brian Hubbard",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Kateryna Mamyko",
+     "verified": false,
+     "bio": "Strategic Business & Marketing Leader | CMO @Mavka Capital | GTM Advisor to Frontier Tech Founders @Mavka Growth"
+    },
+    {
+     "name": "Vitaly Golomb",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Tiaan De Nysschen",
+     "verified": false,
+     "bio": "Business Development Lead for Foley in California. I help make introductions between founders and investors to help startups get funded."
+    },
+    {
+     "name": "Erika Wu",
+     "verified": false,
+     "bio": "Business Development & Marketing at Foley & Lardner LLP."
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/96/b1a8f8b8-6de7-4639-af04-923b1dae16ce.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-QNHpDVlABtFE2GA",
+   "title": "JPM 2027 After Hours: Conversations on AI",
+   "url": "https://lu.ma/gusaz6kl",
+   "start": "2027-01-13T01:00:00.000Z",
+   "end": "2027-01-13T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "The Green Room",
+   "lat": 37.7796522,
+   "lon": -122.4206406,
+   "guests": 0,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Team_Innovaccer",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "WestBridge Capital",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/6k/a2b3be9f-b759-42df-a5c2-3ad248cf7faa.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-GYnoYTmvPAleedI",
+   "title": "Proof over Promise: AI-Driven Scientific Discovery, Measured in Outcomes",
+   "url": "https://lu.ma/j0z80mw7",
+   "start": "2027-01-13T01:00:00.000Z",
+   "end": "2027-01-13T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.78388424797153,
+   "lon": -122.40100136549842,
+   "guests": 0,
+   "calendar": "Mithrl",
+   "calendarVerified": false,
+   "hosts": [],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 1743,
+   "cover": "https://images.lumacdn.com/uploads/ah/a46796bf-d09a-4a62-9723-ae90437619e6.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-VSXu4tOdNHDl5IW",
+   "title": "The Self-Driving Lab: When AI Agents Meet the Wet Lab (JPM Healthcare Week)",
+   "url": "https://lu.ma/BVLJPM2027",
+   "start": "2027-01-13T01:00:00.000Z",
+   "end": "2027-01-13T04:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "FOCUS Innovation Studio",
+   "lat": 37.7871956,
+   "lon": -122.39839939999999,
+   "guests": 146,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Bonneville Labs",
+     "verified": false,
+     "bio": "Bonneville Labs gives biotech builders flexible lab space and the support to move faster."
+    },
+    {
+     "name": "Ivan Smiljanic",
+     "verified": false,
+     "bio": "Co-founder and investor"
+    },
+    {
+     "name": "Gayathri Vijayakumar",
+     "verified": false,
+     "bio": "Founder, BioPioneers | Gene editor | Virologist | Delivery Engineering | Programming, SF Women In Bio"
+    },
+    {
+     "name": "Ash Kumra",
+     "verified": false,
+     "bio": "Inc Magazine Columnist\nAixBio Community Bonneville Labs\nAi Collective SF Chapter Leader"
+    },
+    {
+     "name": "The AI Collective",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Luke Blauch",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/hp/81a321f7-0529-4df9-b9ac-ba9aee1529ea.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-v3iQl2PPHS58WP1",
+   "title": "ONE·SF at JPM Week: Oxonians in Health & Life Sciences",
+   "url": "https://lu.ma/obocvzy4",
+   "start": "2027-01-13T01:30:00.000Z",
+   "end": "2027-01-13T04:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.791078780127094,
+   "lon": -122.40045520642346,
+   "guests": 0,
+   "calendar": "ONE-SF",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "ONE-SF",
+     "verified": false,
+     "bio": "Account contact for ONE-SF.com"
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.unsplash.com/photo-1690310279719-043be447e2f2?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHwzNXx8b3hmb3JkfGVufDF8fHx8MTc5NjAwMjM4M3ww&ixlib=rb-4.1.0&q=80&w=1080",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-xQ2JsFfkWUzrM5P",
+   "title": "The Next Frontier in Women's Brain Health",
+   "url": "https://lu.ma/womensbrainhealth",
+   "start": "2027-01-13T01:30:00.000Z",
+   "end": "2027-01-13T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Frontier Tower 🧑‍🚀",
+   "lat": 37.7822672,
+   "lon": -122.4099607,
+   "guests": 223,
+   "calendar": "MelanInScience",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "MelanInScience",
+     "verified": false,
+     "bio": "MelanInScience is a leading platform for driving access, innovation, and collaboration across the life sciences."
+    },
+    {
+     "name": "Frontier Tower",
+     "verified": false,
+     "bio": "A 16-floor vertical village at 995 Market St, San Francisco. Purpose-built for frontier-tech founders, citizens, and event hosts."
+    },
+    {
+     "name": "Olai Neuro",
+     "verified": false,
+     "bio": "Subana is the founder of Olai Neuro and an entrepreneurial PhD researcher at UTS, exploring midlife women cognitive and hormonal health."
+    },
+    {
+     "name": "Hillary Lin, MD",
+     "verified": false,
+     "bio": "Dr. Hillary Lin, MD is a Stanford-trained physician entrepreneur shaping the future of longevity and consumer-driven health."
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/c6/6f3ee7fc-4fdd-49d4-b487-5a43c6bb6492.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-EUUB5MvBXbrqO0I",
+   "title": "Beyond the Bottleneck - What Separates Real Regulatory AI from the Crowd",
+   "url": "https://lu.ma/owmoabej",
+   "start": "2027-01-13T01:30:00.000Z",
+   "end": "2027-01-13T04:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.78748151404932,
+   "lon": -122.39881652315745,
+   "guests": 38,
+   "calendar": "Sanai",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "John Walters",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Zachary Betts",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Magic Madrigal",
+     "verified": false,
+     "bio": "Co-Founder and CTO @ Sanai.ai"
+    }
+   ],
+   "free": false,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 162,
+   "cover": "https://images.lumacdn.com/uploads/o2/b6461c41-1520-40d9-9b44-a24b800453da.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-r8mU3lyjH9AtdQy",
+   "title": "Daytona AI Builders - SF, January 2026",
+   "url": "https://lu.ma/ai-builders-sf-jan",
+   "start": "2027-01-13T01:30:00.000Z",
+   "end": "2027-01-13T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.791078780127094,
+   "lon": -122.40045520642346,
+   "guests": 427,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Daytona",
+     "verified": false,
+     "bio": "Daytona is secure and elastic cloud infrastructure built for autonomous agents."
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 173,
+   "cover": "https://images.lumacdn.com/uploads/2s/13362429-ca0b-422a-8022-73c94d88cdba.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-7rwgMOlJz1wJ0SW",
+   "title": "Longitude Labs AI × Drug Discovery Happy Hour",
+   "url": "https://lu.ma/4acfxl8l",
+   "start": "2027-01-13T01:30:00.000Z",
+   "end": "2027-01-13T03:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.78748151404932,
+   "lon": -122.39426468914768,
+   "guests": 76,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Colton Moraine",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "John Ling",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Remington Gack",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": true,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/b3/e2f9b88e-095d-48e2-affb-5ced0570109a.png",
+   "feeds": [
+    "cat-ai",
+    "discplace-BDj7GNbGlsF7Cka"
+   ]
+  },
+  {
+   "id": "evt-M0tMIxrYADJBemL",
+   "title": "Multiplayer AI for Healthcare | JPM 2027",
+   "url": "https://lu.ma/promptql-multiplayer-healthcare",
+   "start": "2027-01-13T01:30:00.000Z",
+   "end": "2027-01-13T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.78748151404932,
+   "lon": -122.39426468914768,
+   "guests": 15,
+   "calendar": "PromptQL Events",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Laura Cruickshanks",
+     "verified": false,
+     "bio": "Ex-Salesforce, Ex-Pendo, now PromptQL."
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/api-uploads/he/300d905c-3f3d-435c-b697-d64c40f9b233.png",
+   "feeds": [
+    "cat-ai",
+    "discplace-BDj7GNbGlsF7Cka"
+   ]
+  },
+  {
+   "id": "evt-A5LSXu2uTpICA3K",
+   "title": "Your AI Second Brain Is Only Half the Battle: Scaling Adoption Across the Org",
+   "url": "https://lu.ma/9w51uy5s",
+   "start": "2027-01-13T01:30:00.000Z",
+   "end": "2027-01-13T03:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Palo Alto",
+   "venueHidden": false,
+   "address": "ERGO NEXT (NEXT Insurance)",
+   "lat": 37.421174799999996,
+   "lon": -122.1480823,
+   "guests": 0,
+   "calendar": "Product Leadership in the Age of AI",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Shay Mandel",
+     "verified": false,
+     "bio": "Product Architect @ Ergo Next - leading AI Enablement initiatives."
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 48,
+   "cover": "https://images.lumacdn.com/gallery-images/75/75d79659-77e8-415f-aafd-a6c63d243d2b.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-Q3nKEu3RpObEjYi",
+   "title": "Sergey Levine: Long Horizon Sessions",
+   "url": "https://lu.ma/artifi-lwfv",
+   "start": "2027-01-13T01:30:00.000Z",
+   "end": "2027-01-13T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Founders, Inc. | San Francisco Lab",
+   "lat": 37.8069129,
+   "lon": -122.4318963,
+   "guests": 0,
+   "calendar": "Artificially Intelligent",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Tom Kennedy",
+     "verified": false,
+     "bio": "Encord"
+    },
+    {
+     "name": "Jack Henchy",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/dr/f3d1f78d-cb1b-4424-a3f6-90bffc1144bf.png",
+   "feeds": [
+    "discplace-BDj7GNbGlsF7Cka"
+   ]
+  },
+  {
+   "id": "evt-2DUPTHbAJzzok4W",
+   "title": "Bay Area - Aphinia CISO Mastermind Dinner",
+   "url": "https://lu.ma/fhcn74do",
+   "start": "2027-01-13T02:00:00.000Z",
+   "end": "2027-01-13T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Palo Alto",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.40617130980455,
+   "lon": -122.1223976350714,
+   "guests": 4,
+   "calendar": "Aphinia",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Lacey Rose",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Laura Kashenider",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Misha Sobolev",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 46,
+   "cover": "https://images.lumacdn.com/uploads/pg/b4caac4e-bba9-4ab4-ad4f-16d6e3589acc.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-qfuz8CWffjhzUze",
+   "title": "SF Beer at Trick Dog",
+   "url": "https://lu.ma/zudztlh4",
+   "start": "2027-01-13T02:00:00.000Z",
+   "end": "2027-01-13T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Trick Dog",
+   "lat": 37.7592244,
+   "lon": -122.41119270000002,
+   "guests": 7,
+   "calendar": "SF Beer",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Brennan S",
+     "verified": false,
+     "bio": "SF, ESP32, C/C++, LEDs"
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/4k/fd330608-76f2-4d35-b15c-dc55447733eb.jpg",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-e1XGcz5aDcxu6N5",
+   "title": "> the programmable brain @ JPM Healthcare 2027",
+   "url": "https://lu.ma/jqzr6dw6",
+   "start": "2027-01-13T02:00:00.000Z",
+   "end": "2027-01-13T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Marines' Memorial Club & Hotel",
+   "lat": 37.788844,
+   "lon": -122.41047499999999,
+   "guests": 0,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Marko Tvrdic",
+     "verified": false,
+     "bio": "Co-founder @ Exin Tx"
+    },
+    {
+     "name": "Gabriel Ocana Santero",
+     "verified": false,
+     "bio": "Working on brains 24/7"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": true,
+   "nearCapacity": false,
+   "spotsRemaining": 0,
+   "cover": "https://images.lumacdn.com/uploads/pq/fb5fbef4-4326-4be8-aaaf-3492085dbcf7.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-aAUOz6qD6YYh10G",
+   "title": "YC O1 Panel - Shor x LegalOS",
+   "url": "https://lu.ma/i059onix",
+   "start": "2027-01-13T02:00:00.000Z",
+   "end": "2027-01-13T03:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "944 Market St",
+   "lat": 37.783692099999996,
+   "lon": -122.40892199999998,
+   "guests": 5,
+   "calendar": "Shor Community",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Paulina Laba",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Daivik Goel",
+     "verified": false,
+     "bio": "CEO of Shor (YC S25) | 🌉 SF"
+    },
+    {
+     "name": "Jay",
+     "verified": false,
+     "bio": "Head of GTM @ LegalOS"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/nj/0ee59f65-2997-4fd6-8be0-f5cf7ef868af.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-vQXmTk5ikxwbGX8",
+   "title": "硅谷清华校友会 2027 JPM 连接会",
+   "url": "https://lu.ma/r795y6fo",
+   "start": "2027-01-13T02:00:00.000Z",
+   "end": "2027-01-13T04:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.791078780127094,
+   "lon": -122.39590314218879,
+   "guests": 19,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "硅谷清华校友会",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Shuo Chen",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Andy Liu",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Phillip Qi（清华）",
+     "verified": false,
+     "bio": "Phillip Qi,  硅谷老七，硅谷清华校友会付会长/秘书长，期望链接更多校友。寻找AI，Marketing 有专长的伙伴，打造AI-Powered Social Networking Platform with 超级独角兽的潜力。\nWechat: 15110265780"
+    },
+    {
+     "name": "Bo Ci",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": false,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 61,
+   "cover": "https://images.lumacdn.com/uploads/3h/15879a17-2d2e-40e5-b864-c3711b0a495c.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-OQZt2r1YG2IXQKN",
+   "title": "AI Build Night with Box, DigitalOcean & Nous Research",
+   "url": "https://lu.ma/ai-build-box-do-nous",
+   "start": "2027-01-13T02:00:00.000Z",
+   "end": "2027-01-13T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Digital Jungle SF",
+   "lat": 37.781715399999996,
+   "lon": -122.40836660000001,
+   "guests": 38,
+   "calendar": "Box Devs",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Box Developers",
+     "verified": false,
+     "bio": "Box is the intelligent content layer for AI, helping developers securely connect enterprise content to the apps and agents they build."
+    },
+    {
+     "name": "DigitalOcean",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Nous Research",
+     "verified": false,
+     "bio": "Hermes Agent"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 62,
+   "cover": "https://images.lumacdn.com/uploads/8r/a7fc6171-af00-4657-b7e4-5f1a8de019f5.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-kSlqhJHQA587vMs",
+   "title": "Live Lab | Protege x Evidation",
+   "url": "https://lu.ma/protege-evidation-reception",
+   "start": "2027-01-13T02:00:00.000Z",
+   "end": "2027-01-13T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.77668971581598,
+   "lon": -122.4204804045512,
+   "guests": 0,
+   "calendar": "Protege",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Amy Puliafito",
+     "verified": false,
+     "bio": "Director of Strategic Partnerships @ Evidation"
+    },
+    {
+     "name": "Greg Bowyer",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Caleb Lee",
+     "verified": false,
+     "bio": "Head of Special Projects, Protege"
+    },
+    {
+     "name": "Melissa Lang",
+     "verified": false,
+     "bio": "I help women and small businesses not get left behind with Ai"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 130,
+   "cover": "https://images.lumacdn.com/uploads/p6/1a7bb792-5f05-47dd-8a5d-18319dce4547.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-VvWRLlrwFRaF0jI",
+   "title": "Physical AI Lab · Workshop 1: Build your first robot",
+   "url": "https://lu.ma/jpasko0b",
+   "start": "2027-01-13T02:00:00.000Z",
+   "end": "2027-01-13T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "505 Howard St",
+   "lat": 37.7882676,
+   "lon": -122.3961811,
+   "guests": 0,
+   "calendar": "dana",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "dana",
+     "verified": false,
+     "bio": "Sr. Community Dev Rel @Deepgram. I host labs and workshops multiple times a week at 505 Howard."
+    },
+    {
+     "name": "Deepgram Events",
+     "verified": false,
+     "bio": "Speak to what's possible."
+    },
+    {
+     "name": "Revati Naik",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": false,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/jo/6f7c34f5-ff4a-4395-ac36-388e689d41f6.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-xyw5fJaZsicfb0O",
+   "title": "OpenOakland - Civic Tech for the Community",
+   "url": "https://lu.ma/b7evgwm2",
+   "start": "2027-01-13T02:30:00.000Z",
+   "end": "2027-01-13T04:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Oakland",
+   "venueHidden": false,
+   "address": "1 Frank H. Ogawa Plaza",
+   "lat": 37.8050974,
+   "lon": -122.2718614,
+   "guests": 14,
+   "calendar": "OpenOakland",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Cristy Rowley",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 36,
+   "cover": "https://images.lumacdn.com/event-covers/43/a0127245-2045-48f0-a011-1db66f0f44b2.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-G8Y5DDtac1eRmT0",
+   "title": "JPM 27 - Safe Agents for Patients",
+   "url": "https://lu.ma/jpm27-safe-agents-for-patients",
+   "start": "2027-01-13T02:30:00.000Z",
+   "end": "2027-01-13T05:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.78028698189375,
+   "lon": -122.39481136846364,
+   "guests": 199,
+   "calendar": "Basion",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Mohsen Hejrati",
+     "verified": false,
+     "bio": "Co-founder and CEO of Basion.ai"
+    },
+    {
+     "name": "mahdi abbaspour",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Ali Moin",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": true,
+   "nearCapacity": true,
+   "spotsRemaining": 1,
+   "cover": "https://images.lumacdn.com/uploads/yp/07d3e0f1-9fc3-4a08-8b29-0126519a15c7.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-HSG4JCv8N8CWamg",
+   "title": "The New DIY World of Prosthetics and Assistive Robotics",
+   "url": "https://lu.ma/onmf01nr",
+   "start": "2027-01-13T03:00:00.000Z",
+   "end": "2027-01-13T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Decentered Arts Studio",
+   "lat": 37.7753416,
+   "lon": -122.40921320000001,
+   "guests": 12,
+   "calendar": "Big Brain Lectures - Bay Area",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Big Brain Bay Area",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": false,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 52,
+   "cover": "https://images.lumacdn.com/uploads/3h/1ef33687-1556-47a7-a0b9-de7bf928f549.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-jocvbrdSnW1zIdA",
+   "title": "YC W27 Batch Kickoff Party 🍻",
+   "url": "https://lu.ma/omb72shn",
+   "start": "2027-01-13T03:00:00.000Z",
+   "end": "2027-01-13T05:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Standard Deviant Brewing Pier 70",
+   "lat": 37.758668899999996,
+   "lon": -122.3839131,
+   "guests": 45,
+   "calendar": "Manufact Events",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Meg Hildreth",
+     "verified": false,
+     "bio": "founding marketing & events @ manufact (mcp-use)"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/25/904add8b-93d3-47e0-8226-66b4c9e75449.gif",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-Szs5ki02Qqh8oV7",
+   "title": "Healthcare Data Economy Happy Hour",
+   "url": "https://lu.ma/ufbvjl5o",
+   "start": "2027-01-13T03:00:00.000Z",
+   "end": "2027-01-13T05:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.77668971581598,
+   "lon": -122.41592920353983,
+   "guests": 0,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Healthcare AI Guy Media",
+     "verified": false,
+     "bio": "Get smarter about AI in healthcare in just 5 minutes. Trusted by 60,000+ readers from Google, a16z, & more."
+    },
+    {
+     "name": "Jeff Tang",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/na/abdceea0-e573-4507-9548-7c790cfdaca1.jpg",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-YGS63I8XezGV4hF",
+   "title": "Hardware Hack Night & Fixit Clinic",
+   "url": "https://lu.ma/6cbuveea",
+   "start": "2027-01-13T03:30:00.000Z",
+   "end": "2027-01-13T07:45:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Oakland",
+   "venueHidden": false,
+   "address": "sudoroom",
+   "lat": 37.8350548,
+   "lon": -122.2642563,
+   "guests": 12,
+   "calendar": "SudoRoom",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Romy Ilano",
+     "verified": false,
+     "bio": "Let’s build!"
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/aw/2e444af2-fb79-488b-8825-4d8be94b658f.jpg",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-HWAPj5txZIIloPN",
+   "title": "AI, Drug Discovery🧬, Precision Med 💊 , French 🥐 Breakfast Startup Pitch Session 🎤",
+   "url": "https://lu.ma/4we07wix",
+   "start": "2027-01-13T15:00:00.000Z",
+   "end": "2027-01-13T17:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "Cathay Innovation",
+   "lat": 37.7922,
+   "lon": -122.39414819999998,
+   "guests": 37,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Arnaud Auger",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 13,
+   "cover": "https://images.lumacdn.com/uploads/7f/6bdd80d9-2778-490c-8696-0e928b98dfe4.jpg",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-eqn5Jray73RdP9b",
+   "title": "Outrun the JPM Chaos: San Francisco Run & Walk hosted by Stifel Bank & MBC BioLabs",
+   "url": "https://lu.ma/mbc-v6v3",
+   "start": "2027-01-13T15:30:00.000Z",
+   "end": "2027-01-13T17:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "52 Post St",
+   "lat": 37.78922000000001,
+   "lon": -122.4031481,
+   "guests": 0,
+   "calendar": "MBC BioLabs - Events",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Paddy O'Leary",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Tim Lew",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Rachel Hatano",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Lauren Buonomo",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/12/54af0c9a-dcad-4040-b5b7-e293f167d16b.jpg",
+   "feeds": [
+    "discplace-BDj7GNbGlsF7Cka"
+   ]
+  },
+  {
+   "id": "evt-ixbIqYoItHomzk4",
+   "title": "From Incubator to Independent Lab: Making Capital-Efficient Space Decisions for Biotech Founders",
+   "url": "https://lu.ma/hmjoxlhg",
+   "start": "2027-01-13T16:00:00.000Z",
+   "end": "2027-01-13T19:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "181 2nd St",
+   "lat": 37.8018837,
+   "lon": -122.275358,
+   "guests": 31,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Wasteless Bio",
+     "verified": false,
+     "bio": "Wasteless Bio is an online marketplace for surplus lab equipment, consumables and reagents, helping labs stretch funding and reduce waste."
+    },
+    {
+     "name": "Ivan Smiljanic",
+     "verified": false,
+     "bio": "Co-founder and investor"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 69,
+   "cover": "https://images.lumacdn.com/uploads/52/37e3c98d-f553-435e-8950-ee901d07fed0.jpg",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-BNVWFuQK3d8R4x0",
+   "title": "Building American Biotech in the Age of AI",
+   "url": "https://lu.ma/amha43yl",
+   "start": "2027-01-13T16:00:00.000Z",
+   "end": "2027-01-13T16:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.794676046204884,
+   "lon": -122.40209405546213,
+   "guests": 0,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Sam Davis",
+     "verified": false,
+     "bio": "Building AI x Bio for Immunology in LA."
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/8e/77b608c5-4cb4-402b-b2b5-49858f5696b8.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-myrGGj7BkywPhw1",
+   "title": "EF & Friends: JPM Breakfast + Basecamp",
+   "url": "https://lu.ma/tvqp78oo",
+   "start": "2027-01-13T16:30:00.000Z",
+   "end": "2027-01-13T18:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.78748151404932,
+   "lon": -122.38971285513789,
+   "guests": 0,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Felix To",
+     "verified": false,
+     "bio": "VC (bio/healthcare/deeptech)"
+    },
+    {
+     "name": "Entrepreneurs First",
+     "verified": false,
+     "bio": "Entrepreneurs First invests in exceptional individuals to build startups from scratch."
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/vq/0b189857-7508-4a84-9b6f-214164254289.png",
+   "feeds": [
+    "cat-tech",
+    "discplace-BDj7GNbGlsF7Cka"
+   ]
+  },
+  {
+   "id": "evt-jDtMGGqKpYrFTSu",
+   "title": "JPM Health TechBio Breakfast with Kindred Ventures",
+   "url": "https://lu.ma/t46vw6v2",
+   "start": "2027-01-13T16:30:00.000Z",
+   "end": "2027-01-13T18:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.794676046204884,
+   "lon": -122.40209405546213,
+   "guests": 0,
+   "calendar": "Kindred Ventures Events",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Kindred Ventures",
+     "verified": false,
+     "bio": "Kindred Ventures backs visionary and relentless founders building the future."
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/pz/952b2190-1c6c-4e4b-885b-122ab38f1c9d.png",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-D6kUtFthRbCfjyd",
+   "title": "Physical AI Meets Bio & Health | SOSV × First Citizens (JPM 2027)",
+   "url": "https://lu.ma/r6spplro",
+   "start": "2027-01-13T17:00:00.000Z",
+   "end": "2027-01-13T19:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.791078780127094,
+   "lon": -122.39590314218879,
+   "guests": 85,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Philipp Sander",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Sylvia Marton",
+     "verified": false,
+     "bio": "Life Sciences & Healthcare at First Citizens Innovation Banking"
+    },
+    {
+     "name": "Ryan Eddy",
+     "verified": false,
+     "bio": "GTM Coordinator First Citizens Innovation Banking"
+    },
+    {
+     "name": "Parikshit Sharma",
+     "verified": false,
+     "bio": "Company building at SOSV SF"
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": true,
+   "nearCapacity": false,
+   "spotsRemaining": 0,
+   "cover": "https://images.lumacdn.com/uploads/0e/d1c308dd-55c3-44b3-abcd-9ed05282b022.jpg",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-ZWXS9HhAs4a6ar6",
+   "title": "Silicon Valley Healthtech Forum-Partners",
+   "url": "https://lu.ma/angellaunchjan11",
+   "start": "2027-01-13T19:30:00.000Z",
+   "end": "2027-01-14T02:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.78748151404932,
+   "lon": -122.39426468914768,
+   "guests": 67,
+   "calendar": "Angel Launch",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Zahava Stroud",
+     "verified": false,
+     "bio": "Based in Silicon Valley, I produce venture forums, summits, dinners and programs for startups, investors, tech and corporate professionals."
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 933,
+   "cover": "https://images.lumacdn.com/uploads/8t/ed61575b-ef17-432f-8abd-89ea7ff5ab99.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-XTF6XLuDB6L2CTi",
+   "title": "The Founders Table",
+   "url": "https://lu.ma/qo8zms19",
+   "start": "2027-01-13T19:30:00.000Z",
+   "end": "2027-01-13T22:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.794676046204884,
+   "lon": -122.39754176097925,
+   "guests": 18,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Clifton Tam",
+     "verified": false,
+     "bio": "Business Development, Sr. Private Banker @ Citizens Private Bank.\n\nEngaging in new partnerships and finding financial soltuions."
+    },
+    {
+     "name": "Una Ryan",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 32,
+   "cover": "https://images.lumacdn.com/uploads/qg/7175a165-7b84-4a27-93fb-38012f3dd76e.jpg",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-7Fuo7i3ymeVeh9B",
+   "title": "Powering the AI Revolution: Retrofitting and Upgrading Existing Data Centers",
+   "url": "https://lu.ma/b6m011d2",
+   "start": "2027-01-13T19:45:00.000Z",
+   "end": "2027-01-13T20:45:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Stanford",
+   "venueHidden": false,
+   "address": "Paul G. Allen Building",
+   "lat": 37.4298898,
+   "lon": -122.17483739999999,
+   "guests": 145,
+   "calendar": "IEEE @ Stanford",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Fabian Cornejo",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.unsplash.com/photo-1782094673136-5198a372980c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3wxMjQyMjF8MHwxfHNlYXJjaHw2fHxkYXRhJTIwY2VudGVyfGVufDB8fHx8MTc5MzExOTEzM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-mL5Bb5JCnvbAF2v",
+   "title": "Silicon Valley Healthtech Forum",
+   "url": "https://lu.ma/angellaunchjan13",
+   "start": "2027-01-13T20:00:00.000Z",
+   "end": "2027-01-14T01:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.78748151404932,
+   "lon": -122.39426468914768,
+   "guests": 689,
+   "calendar": "Angel Launch",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Zahava Stroud",
+     "verified": false,
+     "bio": "Based in Silicon Valley, I produce venture forums, summits, dinners and programs for startups, investors, tech and corporate professionals."
+    },
+    {
+     "name": "Ivan Smiljanic",
+     "verified": false,
+     "bio": "Co-founder and investor"
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 811,
+   "cover": "https://images.lumacdn.com/uploads/8o/b800aef9-26fd-489f-8d1e-048d70968f52.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-KSXKmYOHEmCvo5G",
+   "title": "Present to HEALTH/Deeptech/AI CVC's/VC's/Angels @City College (Chinatown)",
+   "url": "https://lu.ma/l9dswuiw",
+   "start": "2027-01-13T20:30:00.000Z",
+   "end": "2027-01-14T01:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": false,
+   "address": "City College of San Francisco - Chinatown Center",
+   "lat": 37.7956036,
+   "lon": -122.4047237,
+   "guests": 0,
+   "calendar": "Pitch Global Investor Events",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Axel Tillmann",
+     "verified": false,
+     "bio": "Mr. Axel Tillmann brings a rare, multi-perspective vantage point forged over more than three decades sitting on every side of the table."
+    }
+   ],
+   "free": true,
+   "requireApproval": false,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 189,
+   "cover": "https://images.lumacdn.com/uploads/36/71f11066-2c0c-4ced-9897-253bd3ad90c9.jpg",
+   "feeds": [
+    "cat-ai"
+   ]
+  },
+  {
+   "id": "evt-y0cEoUe7ulC2hJR",
+   "title": "CES Decompression | Hardware Founders at Stanford",
+   "url": "https://lu.ma/w2ik3mg8",
+   "start": "2027-01-13T21:30:00.000Z",
+   "end": "2027-01-13T22:30:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "Stanford",
+   "venueHidden": false,
+   "address": "Stanford University",
+   "lat": 37.427659999999996,
+   "lon": -122.17005999999999,
+   "guests": 10,
+   "calendar": "Hardware Founders at Stanford",
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Vinyl乙烯",
+     "verified": false,
+     "bio": null
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": null,
+   "cover": "https://images.lumacdn.com/uploads/g6/b95698d2-5b78-4c20-aedc-ee75a43d0e98.png",
+   "feeds": [
+    "cat-tech"
+   ]
+  },
+  {
+   "id": "evt-Ty4fJl3fIfncM9k",
+   "title": "Compound x Benchling - Data Factories Today and Tomorrow",
+   "url": "https://lu.ma/6izmo2nt",
+   "start": "2027-01-13T22:00:00.000Z",
+   "end": "2027-01-14T01:00:00.000Z",
+   "timezone": "America/Los_Angeles",
+   "online": false,
+   "city": "San Francisco",
+   "venueHidden": true,
+   "address": null,
+   "lat": 37.78388424797153,
+   "lon": -122.39644970414201,
+   "guests": 0,
+   "calendar": null,
+   "calendarVerified": false,
+   "hosts": [
+    {
+     "name": "Shelby Newsad",
+     "verified": false,
+     "bio": null
+    },
+    {
+     "name": "Shantenu Agarwal",
+     "verified": false,
+     "bio": ""
+    },
+    {
+     "name": "Lauren DeVos",
+     "verified": false,
+     "bio": ""
+    }
+   ],
+   "free": true,
+   "requireApproval": true,
+   "soldOut": false,
+   "waitlist": false,
+   "nearCapacity": false,
+   "spotsRemaining": 154,
+   "cover": "https://images.lumacdn.com/gallery-images/qw/1c7bb42b-888c-41f3-96a5-ee76cc37b9ef.png",
+   "feeds": [
+    "cat-tech",
     "discplace-BDj7GNbGlsF7Cka"
    ]
   }
